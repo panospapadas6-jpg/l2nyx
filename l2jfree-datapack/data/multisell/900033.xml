@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns="http://www.l2jfree.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.l2jfree.com ../templates/exchange.xsd">
+  <!-- L2Nyx: Mysterious Merchant - Dread Weapons -->
+  <!-- Dread Slayer -->
+  <item id="1">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90000" count="1"/>
+  </item>
+  <!-- Dread Zanbato -->
+  <item id="2">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90003" count="1"/>
+  </item>
+  <!-- Dread Banshee -->
+  <item id="3">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90002" count="1"/>
+  </item>
+  <!-- Dread Shot -->
+  <item id="4">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90008" count="1"/>
+  </item>
+  <!-- Dread Talon -->
+  <item id="5">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90001" count="1"/>
+  </item>
+  <!-- Dread Lance -->
+  <item id="6">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90004" count="1"/>
+  </item>
+  <!-- Dread Crusher -->
+  <item id="7">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90005" count="1"/>
+  </item>
+  <!-- Dread Scepter -->
+  <item id="8">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90007" count="1"/>
+  </item>
+  <!-- Dread Claws -->
+  <item id="9">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90006" count="1"/>
+  </item>
+  <!-- Dread Sins -->
+  <item id="10">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90014" count="1"/>
+  </item>
+  <!-- Dread Staff -->
+  <item id="11">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90010" count="1"/>
+  </item>
+  <!-- Dread Warmace -->
+  <item id="12">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90009" count="1"/>
+  </item>
+  <!-- Dread Rapier -->
+  <item id="13">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90011" count="1"/>
+  </item>
+  <!-- Dread Nagan -->
+  <item id="14">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90012" count="1"/>
+  </item>
+  <!-- Dread Bowgun -->
+  <item id="15">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90013" count="1"/>
+  </item>
+  <!-- Dread Twisters -->
+  <item id="16">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90017" count="1"/>
+  </item>
+  <!-- Dread Shield -->
+  <item id="17">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90015" count="1"/>
+  </item>
+  <!-- Dread Sigil -->
+  <item id="18">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90016" count="1"/>
+  </item>
+</list>

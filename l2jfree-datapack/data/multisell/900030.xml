@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns="http://www.l2jfree.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.l2jfree.com ../templates/exchange.xsd">
+  <!-- L2Nyx: Mysterious Merchant - Dynasty Weapons -->
+  <!-- Dynasty Sword -->
+  <item id="1">
+    <ingredient id="4357" count="400"/>
+    <ingredient id="4355" count="150"/>
+    <production id="9442" count="1"/>
+  </item>
+  <!-- Dynasty Blade -->
+  <item id="2">
+    <ingredient id="4357" count="400"/>
+    <ingredient id="4355" count="150"/>
+    <production id="9443" count="1"/>
+  </item>
+  <!-- Dynasty Phantom -->
+  <item id="3">
+    <ingredient id="4357" count="400"/>
+    <ingredient id="4355" count="150"/>
+    <production id="9444" count="1"/>
+  </item>
+  <!-- Dynasty Bow -->
+  <item id="4">
+    <ingredient id="4357" count="400"/>
+    <ingredient id="4355" count="150"/>
+    <production id="9445" count="1"/>
+  </item>
+  <!-- Dynasty Knife -->
+  <item id="5">
+    <ingredient id="4357" count="400"/>
+    <ingredient id="4355" count="150"/>
+    <production id="9446" count="1"/>
+  </item>
+  <!-- Dynasty Halberd -->
+  <item id="6">
+    <ingredient id="4357" count="400"/>
+    <ingredient id="4355" count="150"/>
+    <production id="9447" count="1"/>
+  </item>
+  <!-- Dynasty Cudgel -->
+  <item id="7">
+    <ingredient id="4357" count="400"/>
+    <ingredient id="4355" count="150"/>
+    <production id="9448" count="1"/>
+  </item>
+  <!-- Dynasty Mace -->
+  <item id="8">
+    <ingredient id="4357" count="400"/>
+    <ingredient id="4355" count="150"/>
+    <production id="9449" count="1"/>
+  </item>
+  <!-- Dynasty Bagh-Nakh -->
+  <item id="9">
+    <ingredient id="4357" count="400"/>
+    <ingredient id="4355" count="150"/>
+    <production id="9450" count="1"/>
+  </item>
+  <!-- Dynasty Dual Sword -->
+  <item id="10">
+    <ingredient id="4357" count="400"/>
+    <ingredient id="4355" count="150"/>
+    <production id="10004" count="1"/>
+  </item>
+  <!-- Dynasty Staff -->
+  <item id="11">
+    <ingredient id="4357" count="400"/>
+    <ingredient id="4355" count="150"/>
+    <production id="10252" count="1"/>
+  </item>
+  <!-- Dynasty Crusher -->
+  <item id="12">
+    <ingredient id="4357" count="400"/>
+    <ingredient id="4355" count="150"/>
+    <production id="10253" count="1"/>
+  </item>
+  <!-- Dynasty Rapier -->
+  <item id="13">
+    <ingredient id="4357" count="400"/>
+    <ingredient id="4355" count="150"/>
+    <production id="9376" count="1"/>
+  </item>
+  <!-- Dynasty Ancient Sword -->
+  <item id="14">
+    <ingredient id="4357" count="400"/>
+    <ingredient id="4355" count="150"/>
+    <production id="9380" count="1"/>
+  </item>
+  <!-- Dynasty Crossbow -->
+  <item id="15">
+    <ingredient id="4357" count="400"/>
+    <ingredient id="4355" count="150"/>
+    <production id="9384" count="1"/>
+  </item>
+  <!-- Dynasty Dual Daggers -->
+  <item id="16">
+    <ingredient id="4357" count="400"/>
+    <ingredient id="4355" count="150"/>
+    <production id="13882" count="1"/>
+  </item>
+  <!-- Dynasty Shield -->
+  <item id="17">
+    <ingredient id="4357" count="400"/>
+    <ingredient id="4355" count="150"/>
+    <production id="9441" count="1"/>
+  </item>
+  <!-- Dynasty Sigil -->
+  <item id="18">
+    <ingredient id="4357" count="400"/>
+    <ingredient id="4355" count="150"/>
+    <production id="10119" count="1"/>
+  </item>
+</list>

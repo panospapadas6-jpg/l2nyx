@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns="http://www.l2jfree.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.l2jfree.com ../templates/exchange.xsd">
+  <!-- L2Nyx: Mysterious Merchant - Dread Armors -->
+  <!-- Dread Breastplate -->
+  <item id="1">
+    <ingredient id="4357" count="14400"/>
+    <ingredient id="4355" count="7100"/>
+    <ingredient id="4356" count="8"/>
+    <production id="71001" count="1"/>
+  </item>
+  <!-- Dread Gaiters -->
+  <item id="2">
+    <ingredient id="4357" count="14200"/>
+    <ingredient id="4355" count="7050"/>
+    <ingredient id="4356" count="8"/>
+    <production id="71002" count="1"/>
+  </item>
+  <!-- Dread Helmet -->
+  <item id="3">
+    <ingredient id="4357" count="14200"/>
+    <ingredient id="4355" count="7050"/>
+    <ingredient id="4356" count="8"/>
+    <production id="71000" count="1"/>
+  </item>
+  <!-- Dread Gauntlets -->
+  <item id="4">
+    <ingredient id="4357" count="14200"/>
+    <ingredient id="4355" count="7050"/>
+    <ingredient id="4356" count="8"/>
+    <production id="71003" count="1"/>
+  </item>
+  <!-- Dread Greaves -->
+  <item id="5">
+    <ingredient id="4357" count="14200"/>
+    <ingredient id="4355" count="7050"/>
+    <ingredient id="4356" count="8"/>
+    <production id="71004" count="1"/>
+  </item>
+  <!-- Dread Chain Cuirass -->
+  <item id="6">
+    <ingredient id="4357" count="14400"/>
+    <ingredient id="4355" count="7100"/>
+    <ingredient id="4356" count="8"/>
+    <production id="71011" count="1"/>
+  </item>
+  <!-- Dread Chain Pants -->
+  <item id="7">
+    <ingredient id="4357" count="14200"/>
+    <ingredient id="4355" count="7050"/>
+    <ingredient id="4356" count="8"/>
+    <production id="71012" count="1"/>
+  </item>
+  <!-- Dread Chain Coif -->
+  <item id="8">
+    <ingredient id="4357" count="14200"/>
+    <ingredient id="4355" count="7050"/>
+    <ingredient id="4356" count="8"/>
+    <production id="71010" count="1"/>
+  </item>
+  <!-- Dread Gloves -->
+  <item id="9">
+    <ingredient id="4357" count="14200"/>
+    <ingredient id="4355" count="7050"/>
+    <ingredient id="4356" count="8"/>
+    <production id="71013" count="1"/>
+  </item>
+  <!-- Dread Boots -->
+  <item id="10">
+    <ingredient id="4357" count="14200"/>
+    <ingredient id="4355" count="7050"/>
+    <ingredient id="4356" count="8"/>
+    <production id="71014" count="1"/>
+  </item>
+  <!-- Dread Tunic -->
+  <item id="11">
+    <ingredient id="4357" count="14400"/>
+    <ingredient id="4355" count="7100"/>
+    <ingredient id="4356" count="8"/>
+    <production id="71021" count="1"/>
+  </item>
+  <!-- Dread Stockings -->
+  <item id="12">
+    <ingredient id="4357" count="14200"/>
+    <ingredient id="4355" count="7050"/>
+    <ingredient id="4356" count="8"/>
+    <production id="71022" count="1"/>
+  </item>
+  <!-- Dread Cap -->
+  <item id="13">
+    <ingredient id="4357" count="14200"/>
+    <ingredient id="4355" count="7050"/>
+    <ingredient id="4356" count="8"/>
+    <production id="71020" count="1"/>
+  </item>
+  <!-- Dread Mittens -->
+  <item id="14">
+    <ingredient id="4357" count="14200"/>
+    <ingredient id="4355" count="7050"/>
+    <ingredient id="4356" count="8"/>
+    <production id="71023" count="1"/>
+  </item>
+  <!-- Dread Shoes -->
+  <item id="15">
+    <ingredient id="4357" count="14200"/>
+    <ingredient id="4355" count="7050"/>
+    <ingredient id="4356" count="8"/>
+    <production id="71024" count="1"/>
+  </item>
+</list>

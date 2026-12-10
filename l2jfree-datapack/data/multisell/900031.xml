@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns="http://www.l2jfree.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.l2jfree.com ../templates/exchange.xsd">
+  <!-- L2Nyx: Mysterious Merchant - Vesper Weapons -->
+  <!-- Vesper Cutter -->
+  <item id="1">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13457" count="1"/>
+  </item>
+  <!-- Vesper Slasher -->
+  <item id="2">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13458" count="1"/>
+  </item>
+  <!-- Vesper Buster -->
+  <item id="3">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13459" count="1"/>
+  </item>
+  <!-- Vesper Thrower -->
+  <item id="4">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13467" count="1"/>
+  </item>
+  <!-- Vesper Shaper -->
+  <item id="5">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13460" count="1"/>
+  </item>
+  <!-- Vesper Stormer -->
+  <item id="6">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13462" count="1"/>
+  </item>
+  <!-- Vesper Avenger -->
+  <item id="7">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13463" count="1"/>
+  </item>
+  <!-- Vesper Caster -->
+  <item id="8">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13465" count="1"/>
+  </item>
+  <!-- Vesper Fighter -->
+  <item id="9">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13461" count="1"/>
+  </item>
+  <!-- Vesper Dual Sword -->
+  <item id="10">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="52" count="1"/>
+  </item>
+  <!-- Vesper Singer -->
+  <item id="11">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13466" count="1"/>
+  </item>
+  <!-- Vesper Retributer -->
+  <item id="12">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13464" count="1"/>
+  </item>
+  <!-- Vesper Pincer -->
+  <item id="13">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13468" count="1"/>
+  </item>
+  <!-- Vesper Nagan -->
+  <item id="14">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13470" count="1"/>
+  </item>
+  <!-- Vesper Sheutjeh -->
+  <item id="15">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13469" count="1"/>
+  </item>
+  <!-- Vesper Dual Daggers -->
+  <item id="16">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13884" count="1"/>
+  </item>
+  <!-- Vesper Shield -->
+  <item id="17">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13471" count="1"/>
+  </item>
+  <!-- Vesper Sigil -->
+  <item id="18">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="12813" count="1"/>
+  </item>
+</list>

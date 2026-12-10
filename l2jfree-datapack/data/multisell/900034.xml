@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns="http://www.l2jfree.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.l2jfree.com ../templates/exchange.xsd">
+  <!-- L2Nyx: Mysterious Merchant - Dynasty Armors -->
+  <!-- Dynasty Breast Plate -->
+  <item id="1">
+    <ingredient id="4357" count="400"/>
+    <ingredient id="4355" count="100"/>
+    <production id="9416" count="1"/>
+  </item>
+  <!-- Dynasty Gaiter -->
+  <item id="2">
+    <ingredient id="4357" count="200"/>
+    <ingredient id="4355" count="50"/>
+    <production id="9421" count="1"/>
+  </item>
+  <!-- Dynasty Helmet -->
+  <item id="3">
+    <ingredient id="4357" count="200"/>
+    <ingredient id="4355" count="50"/>
+    <production id="9422" count="1"/>
+  </item>
+  <!-- Dynasty Gauntlet - Heavy Armor -->
+  <item id="4">
+    <ingredient id="4357" count="200"/>
+    <ingredient id="4355" count="50"/>
+    <production id="9423" count="1"/>
+  </item>
+  <!-- Dynasty Boots - Heavy Armor -->
+  <item id="5">
+    <ingredient id="4357" count="200"/>
+    <ingredient id="4355" count="50"/>
+    <production id="9424" count="1"/>
+  </item>
+  <!-- Dynasty Leather Armor -->
+  <item id="6">
+    <ingredient id="4357" count="400"/>
+    <ingredient id="4355" count="100"/>
+    <production id="9425" count="1"/>
+  </item>
+  <!-- Dynasty Leather Leggings -->
+  <item id="7">
+    <ingredient id="4357" count="200"/>
+    <ingredient id="4355" count="50"/>
+    <production id="9428" count="1"/>
+  </item>
+  <!-- Dynasty Leather Helmet -->
+  <item id="8">
+    <ingredient id="4357" count="200"/>
+    <ingredient id="4355" count="50"/>
+    <production id="9429" count="1"/>
+  </item>
+  <!-- Dynasty Leather Gloves - Light Armor -->
+  <item id="9">
+    <ingredient id="4357" count="200"/>
+    <ingredient id="4355" count="50"/>
+    <production id="9430" count="1"/>
+  </item>
+  <!-- Dynasty Leather Boots - Light Armor -->
+  <item id="10">
+    <ingredient id="4357" count="200"/>
+    <ingredient id="4355" count="50"/>
+    <production id="9431" count="1"/>
+  </item>
+  <!-- Dynasty Tunic -->
+  <item id="11">
+    <ingredient id="4357" count="400"/>
+    <ingredient id="4355" count="100"/>
+    <production id="9432" count="1"/>
+  </item>
+  <!-- Dynasty Stockings -->
+  <item id="12">
+    <ingredient id="4357" count="200"/>
+    <ingredient id="4355" count="50"/>
+    <production id="9437" count="1"/>
+  </item>
+  <!-- Dynasty Circlet -->
+  <item id="13">
+    <ingredient id="4357" count="200"/>
+    <ingredient id="4355" count="50"/>
+    <production id="9438" count="1"/>
+  </item>
+  <!-- Dynasty Gloves - Robe -->
+  <item id="14">
+    <ingredient id="4357" count="200"/>
+    <ingredient id="4355" count="50"/>
+    <production id="9439" count="1"/>
+  </item>
+  <!-- Dynasty Shoes - Robe -->
+  <item id="15">
+    <ingredient id="4357" count="200"/>
+    <ingredient id="4355" count="50"/>
+    <production id="9440" count="1"/>
+  </item>
+</list>
