@@ -20,6 +20,9 @@ TELEPORTS = [
  ("Hunters Village", 116819, 76994, -2714),
  ("Forge of the Gods", 169178, -116244, -2421),
  ("Nyx Farm Zone (Cemetery)", 172136, 20325, -3326),
+ ("Ruins of Despair", -20057, 137618, -3897),
+ ("PvP: Gludin Village", -80826, 149775, -3043),
+ ("Newbie PvP: Orc Village", -44836, -112524, -235),
 ]
 
 # Same buffs and levels as the Nyx Prophet.
