@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list maintainEnchantment="true" xmlns="http://www.l2jfree.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.l2jfree.com ../templates/exchange.xsd">
+  <!-- L2Nyx: Mysterious Merchant - Armor upgrade Dynasty to Vesper, keeps half the enchant -->
+  <!-- Vesper Breastplate -->
+  <item id="1">
+    <ingredient id="9416" count="1"/>
+    <ingredient id="4357" count="2000"/>
+    <ingredient id="4355" count="1000"/>
+    <production id="13432" count="1"/>
+  </item>
+  <!-- Vesper Gaiters -->
+  <item id="2">
+    <ingredient id="9421" count="1"/>
+    <ingredient id="4357" count="2000"/>
+    <ingredient id="4355" count="1000"/>
+    <production id="13438" count="1"/>
+  </item>
+  <!-- Vesper Helmet -->
+  <item id="3">
+    <ingredient id="9422" count="1"/>
+    <ingredient id="4357" count="2000"/>
+    <ingredient id="4355" count="1000"/>
+    <production id="13137" count="1"/>
+  </item>
+  <!-- Vesper Gauntlet -->
+  <item id="4">
+    <ingredient id="9423" count="1"/>
+    <ingredient id="4357" count="2000"/>
+    <ingredient id="4355" count="1000"/>
+    <production id="13439" count="1"/>
+  </item>
+  <!-- Vesper Boots -->
+  <item id="5">
+    <ingredient id="9424" count="1"/>
+    <ingredient id="4357" count="2000"/>
+    <ingredient id="4355" count="1000"/>
+    <production id="13440" count="1"/>
+  </item>
+  <!-- Vesper Leather Breastplate -->
+  <item id="6">
+    <ingredient id="9425" count="1"/>
+    <ingredient id="4357" count="2000"/>
+    <ingredient id="4355" count="1000"/>
+    <production id="13433" count="1"/>
+  </item>
+  <!-- Vesper Leather Leggings -->
+  <item id="7">
+    <ingredient id="9428" count="1"/>
+    <ingredient id="4357" count="2000"/>
+    <ingredient id="4355" count="1000"/>
+    <production id="13441" count="1"/>
+  </item>
+  <!-- Vesper Leather Helmet -->
+  <item id="8">
+    <ingredient id="9429" count="1"/>
+    <ingredient id="4357" count="2000"/>
+    <ingredient id="4355" count="1000"/>
+    <production id="13138" count="1"/>
+  </item>
+  <!-- Vesper Leather Gloves -->
+  <item id="9">
+    <ingredient id="9430" count="1"/>
+    <ingredient id="4357" count="2000"/>
+    <ingredient id="4355" count="1000"/>
+    <production id="13442" count="1"/>
+  </item>
+  <!-- Vesper Leather Boots -->
+  <item id="10">
+    <ingredient id="9431" count="1"/>
+    <ingredient id="4357" count="2000"/>
+    <ingredient id="4355" count="1000"/>
+    <production id="13443" count="1"/>
+  </item>
+  <!-- Vesper Tunic -->
+  <item id="11">
+    <ingredient id="9432" count="1"/>
+    <ingredient id="4357" count="2000"/>
+    <ingredient id="4355" count="1000"/>
+    <production id="13434" count="1"/>
+  </item>
+  <!-- Vesper Stockings -->
+  <item id="12">
+    <ingredient id="9437" count="1"/>
+    <ingredient id="4357" count="2000"/>
+    <ingredient id="4355" count="1000"/>
+    <production id="13444" count="1"/>
+  </item>
+  <!-- Vesper Circlet -->
+  <item id="13">
+    <ingredient id="9438" count="1"/>
+    <ingredient id="4357" count="2000"/>
+    <ingredient id="4355" count="1000"/>
+    <production id="13139" count="1"/>
+  </item>
+  <!-- Vesper Gloves -->
+  <item id="14">
+    <ingredient id="9439" count="1"/>
+    <ingredient id="4357" count="2000"/>
+    <ingredient id="4355" count="1000"/>
+    <production id="13445" count="1"/>
+  </item>
+  <!-- Vesper Shoes -->
+  <item id="15">
+    <ingredient id="9440" count="1"/>
+    <ingredient id="4357" count="2000"/>
+    <ingredient id="4355" count="1000"/>
+    <production id="13446" count="1"/>
+  </item>
+</list>

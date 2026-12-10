@@ -40276,3 +40276,4 @@ spawn_group,id,area_name,npc_count,npc_template_id,x,y,z,heading,respawn_delay_s
 "WORLD",81178,"l2nyx_farm_cemetery",1,90102,172586,21225,-3326,16384,250,,"ALWAYS"
 "WORLD",81179,"l2nyx_farm_cemetery",1,90101,173036,19875,-3326,24576,250,,"ALWAYS"
 "WORLD",81180,"l2nyx_farm_cemetery",1,90102,173036,20775,-3326,32768,250,,"ALWAYS"
+"WORLD",81181,"l2nyx_giran",1,90003,83520,149050,-3400,32768,60,,"ALWAYS"

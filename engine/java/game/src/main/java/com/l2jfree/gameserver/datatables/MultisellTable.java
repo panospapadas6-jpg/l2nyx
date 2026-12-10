@@ -27,6 +27,7 @@ import org.slf4j.LoggerFactory;
 import org.w3c.dom.Document;
 import org.w3c.dom.Node;
 
+import com.l2jfree.Config;
 import com.l2jfree.gameserver.gameobjects.L2Player;
 import com.l2jfree.gameserver.gameobjects.itemcontainer.PlayerInventory;
 import com.l2jfree.gameserver.model.Elementals;
@@ -159,7 +160,10 @@ public final class MultisellTable
 						// i.e: Assign enchant levels and/or apply taxes as needed.
 						if (doInclude)
 							list.addEntry(prepareEntry(ent, listTemplate.getApplyTaxes(),
-									listTemplate.getMaintainEnchantment(), enchantLevel, augmentId, elementId,
+									listTemplate.getMaintainEnchantment(), enchantLevel,
+									// L2Nyx: the Mysterious Merchant's upgrades keep only half the enchant level.
+									Config.isL2NyxHalfEnchantMultisell(listId) ? enchantLevel / 2 : enchantLevel,
+									augmentId, elementId,
 									elementValue, fireVal, waterVal, windVal, earthVal, holyVal, darkVal, mana, taxRate));
 					}
 				}
@@ -170,7 +174,7 @@ public final class MultisellTable
 		{
 			// if no taxes are applied, no modifications are needed
 			for (MultiSellEntry ent : listTemplate.getEntries())
-				list.addEntry(prepareEntry(ent, listTemplate.getApplyTaxes(), false, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0,
+				list.addEntry(prepareEntry(ent, listTemplate.getApplyTaxes(), false, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0,
 						0/*guess*/, taxRate));
 		}
 		
@@ -184,7 +188,8 @@ public final class MultisellTable
 	// c) If the entry already has adena as an entry, the taxIngredient is used in order to increase
 	//	  the count for the existing adena ingredient
 	private MultiSellEntry prepareEntry(MultiSellEntry templateEntry, boolean applyTaxes, boolean maintainEnchantment,
-			int enchantLevel, int augmentId, int elementId, int elementValue, int fireValue, int waterValue,
+			int enchantLevel, int productEnchantLevel, int augmentId, int elementId, int elementValue, int fireValue,
+			int waterValue,
 			int windValue, int earthValue, int holyValue, int darkValue, int mana, double taxRate)
 	{
 		MultiSellEntry newEntry = new MultiSellEntry(templateEntry.getEntryId() * 100000 + enchantLevel);
@@ -251,7 +256,7 @@ public final class MultisellTable
 				L2Item tempItem = ItemTable.getInstance().getTemplate(ing.getItemId());
 				if (tempItem instanceof L2Armor || tempItem instanceof L2Weapon)
 				{
-					newIngredient.setEnchantmentLevel(enchantLevel);
+					newIngredient.setEnchantmentLevel(productEnchantLevel);
 					newIngredient.setAugmentId(augmentId);
 					newIngredient.setElementId(elementId);
 					newIngredient.setElementValue(elementValue);

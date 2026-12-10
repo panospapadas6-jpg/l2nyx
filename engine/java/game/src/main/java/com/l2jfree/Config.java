@@ -3840,6 +3840,7 @@ public final class Config
 			L2NYX_PVP_REWARD_SAME_IP =
 					Boolean.parseBoolean(customSettings.getProperty("L2NyxPvpRewardSameIp", "false"));
 			L2NYX_MAX_BOXES_PER_IP = Integer.parseInt(customSettings.getProperty("L2NyxMaxBoxesPerIp", "0"));
+			L2NYX_HALF_ENCHANT_MULTISELLS = parseIdList(customSettings.getProperty("L2NyxHalfEnchantMultisells", ""));
 		}
 	}
 	
@@ -3849,6 +3850,17 @@ public final class Config
 	public static boolean L2NYX_PVP_REWARD_SAME_IP;
 	/** L2Nyx: the most characters one IP address may have in the world at once; 0 means no limit. */
 	public static int L2NYX_MAX_BOXES_PER_IP;
+	/** L2Nyx: multisell lists whose upgraded product keeps only half the enchant level of the item given. */
+	public static int[] L2NYX_HALF_ENCHANT_MULTISELLS = new int[0];
+	
+	/** L2Nyx: whether the given multisell list keeps only half the enchant level on an upgrade. */
+	public static boolean isL2NyxHalfEnchantMultisell(int listId)
+	{
+		for (int id : L2NYX_HALF_ENCHANT_MULTISELLS)
+			if (id == listId)
+				return true;
+		return false;
+	}
 	
 	/** Parses "itemId,count;itemId,count" into {itemId, count} pairs; an empty value gives no pairs. */
 	static int[][] parseItemList(String value)
@@ -3865,6 +3877,22 @@ public final class Config
 			list.add(new int[] { Integer.parseInt(parts[0].trim()), Integer.parseInt(parts[1].trim()) });
 		}
 		return list.toArray(new int[list.size()][]);
+	}
+	
+	/** Parses "id,id,id" into ids; an empty value gives no ids. */
+	static int[] parseIdList(String value)
+	{
+		final ArrayList<Integer> list = new ArrayList<Integer>();
+		for (String entry : value.trim().split(","))
+		{
+			entry = entry.trim();
+			if (!entry.isEmpty())
+				list.add(Integer.parseInt(entry));
+		}
+		final int[] ids = new int[list.size()];
+		for (int i = 0; i < ids.length; i++)
+			ids[i] = list.get(i);
+		return ids;
 	}
 	
 	public static class ClassMasterSettings

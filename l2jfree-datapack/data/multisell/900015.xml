@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list maintainEnchantment="true" xmlns="http://www.l2jfree.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.l2jfree.com ../templates/exchange.xsd">
+  <!-- L2Nyx: Mysterious Merchant - Jewelry upgrade Dynasty to Vesper, keeps half the enchant -->
+  <!-- Vesper Earring -->
+  <item id="1">
+    <ingredient id="9455" count="1"/>
+    <ingredient id="4357" count="4000"/>
+    <ingredient id="4355" count="2000"/>
+    <ingredient id="4356" count="3"/>
+    <production id="14163" count="1"/>
+  </item>
+  <!-- Vesper Necklace -->
+  <item id="2">
+    <ingredient id="9456" count="1"/>
+    <ingredient id="4357" count="4000"/>
+    <ingredient id="4355" count="2000"/>
+    <ingredient id="4356" count="3"/>
+    <production id="14164" count="1"/>
+  </item>
+  <!-- Vesper Ring -->
+  <item id="3">
+    <ingredient id="9457" count="1"/>
+    <ingredient id="4357" count="4000"/>
+    <ingredient id="4355" count="2000"/>
+    <ingredient id="4356" count="3"/>
+    <production id="14165" count="1"/>
+  </item>
+</list>

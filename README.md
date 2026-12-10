@@ -42,6 +42,8 @@ Lineage 2 **Gracia Final (CT2.3)** PvP server, σε στυλ «Pride» (σαν �
 ### NPC
 - **Buffer (Cat Prophet):** Heal, Dispel, General Buffs 1/2, Dances, Songs, Resists, Summon Buffs, Special, προσωπικά schemes, έτοιμα πακέτα Fighter / Evasion / Shield / Mage, όριο buffs ανά class
 - **Advanced Items merchant (Mysterious Merchant):**
+  - ✅ **Στο L2Nyx (11/12):** NPC 90003 στο Giran. Αγορά Dynasty όπλων/πανοπλιών/κοσμημάτων με Silver και Blue Eva. Upgrade Dynasty → Vesper με το μισό enchant (`L2NyxHalfEnchantMultisells`), Scrolls, όλα τα Forgotten Scrolls (5000 Silver + 2000 Blue Eva + 1 PvP Token) και Misc (Fenrir, Dragon Bugle, Formal Wear)
+  - Τιμές του Morpheus (screenshots 11/12): Dynasty όπλο 400 Silver + 3 Silver Bar, Vesper όπλο 4000 Silver + 2000 Blue Eva + 1 Vesper Essence + 5 Iron Bar, Dynasty κομμάτι πανοπλίας 200 Silver + 1–2 Silver Bar, Forgotten Scroll 5000 Silver + 2000 Blue Eva + 1 Gold, Face/Hair accessories 50000 Silver + 3 Gold + μετάλλια
   - Weapons / Armors / Jewelry / Accessory / Bracer-Belt / Scrolls / Consumables / Misc / Forgotten Books
   - Σειρά: Dynasty → Vesper → Titanium → Dread → custom set (Morpheus: «Morpheus»)
   - Upgrade σε καλύτερο item κρατώντας το 1/2 του enchant

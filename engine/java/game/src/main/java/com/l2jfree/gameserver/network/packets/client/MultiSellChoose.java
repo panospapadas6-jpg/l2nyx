@@ -445,7 +445,9 @@ public final class MultiSellChoose extends L2ClientPacket
 				// (note, if maintain enchantment is "false" this modification will result to a +0)
 				L2Item tempItem = ItemTable.getInstance().getTemplate(newIngredient.getItemId());
 				if ((tempItem instanceof L2Armor) || (tempItem instanceof L2Weapon))
-					newIngredient.setEnchantmentLevel(enchantLevel);
+					// L2Nyx: the Mysterious Merchant's upgrades keep only half the enchant level.
+					newIngredient.setEnchantmentLevel(
+							Config.isL2NyxHalfEnchantMultisell(_listId) ? enchantLevel / 2 : enchantLevel);
 			}
 			newEntry.addProduct(newIngredient);
 		}
