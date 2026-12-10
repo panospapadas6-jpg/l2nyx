@@ -19,10 +19,19 @@ TELEPORTS = [
  ("Heine", 111409, 219364, -3545),
  ("Hunters Village", 116819, 76994, -2714),
  ("Forge of the Gods", 169178, -116244, -2421),
- ("Nyx Farm Zone (Cemetery)", 172136, 20325, -3326),
+ ("Cemetery", 172136, 20325, -3326),
  ("Ruins of Despair", -20057, 137618, -3897),
- ("PvP: Gludin Village", -80826, 149775, -3043),
- ("Newbie PvP: Orc Village", -44836, -112524, -235),
+ ("Gludin Village", -80826, 149775, -3043),
+ ("Orc Village", -44836, -112524, -235),
+]
+
+# Sections of the teleport window, like the L2Morpheus teleportation service: (title, [teleport indexes])
+TELEPORT_SECTIONS = [
+ ("Main Town", [0]),
+ ("Towns", [1, 2, 3, 4, 5, 6]),
+ ("Farming Zones", [9, 10, 8]),
+ ("Newbie PvP Area", [12]),
+ ("PvP Areas", [7, 11]),
 ]
 
 # Same buffs and levels as the Nyx Prophet.
@@ -47,17 +56,42 @@ SHOPS = [("PvP / Rare Items", 900001), ("Farm Rewards (Silver / Blue Eva)", 9000
 COLORS = [("White", 255,255,255), ("Night Purple", 170,110,255), ("Blood Red", 255,60,60), ("Ice Blue", 90,200,255),
           ("Toxic Green", 120,255,90), ("Gold", 255,210,60), ("Pink", 255,120,200), ("Black Smoke", 120,120,120)]
 
-def page(title, body) :
-   return "<html><title>Nyx Book</title><body><center><font color=\"LEVEL\">" + title + "</font><br>" + body + "<br><button value=\"Back\" action=\"bypass -h _nyx main\" width=120 height=21 back=\"L2UI_ct1.button_df\" fore=\"L2UI_ct1.button_df\"></center></body></html>"
+TITLE = "L2Nyx All-In-One Panel"
+DECO = "<img src=\"L2UI_CH3.herotower_deco\" width=256 height=32>"
+BTN = "back=\"L2UI_ct1.button_df\" fore=\"L2UI_ct1.button_df\""
 
-def button(event, text, width=200) :
-   return "<button value=\"%s\" action=\"bypass -h _nyx %s\" width=%d height=21 back=\"L2UI_ct1.button_df\" fore=\"L2UI_ct1.button_df\"><br1>" % (text, event, width)
+def frame(body) :
+   return "<html><title>" + TITLE + "</title><body><center>" + DECO + "<br>" + body + "<br>" + DECO + "</center></body></html>"
+
+def page(title, body) :
+   return frame("<font color=\"LEVEL\">" + title + "</font><br><br>" + body + "<br><button value=\"Back\" action=\"bypass -h _nyx main\" width=120 height=24 " + BTN + ">")
+
+def btn(event, text, width=230) :
+   return "<button value=\"%s\" action=\"bypass -h _nyx %s\" width=%d height=25 %s>" % (text, event, width, BTN)
+
+def bbs(bypass, text, width=230) :
+   return "<button value=\"%s\" action=\"bypass %s\" width=%d height=25 %s>" % (text, bypass, width, BTN)
+
+def row(*cells) :
+   return "<table width=240><tr>" + "".join(["<td align=center>" + c + "</td>" for c in cells]) + "</tr></table>"
+
+def button(event, text, width=230) :
+   return row(btn(event, text, width))
+
+def header(text) :
+   return "<font color=\"B09878\">" + text + "</font><br1>"
 
 def mainPage(player) :
-   body  = "<font color=\"LEVEL\">L2Nyx</font><br>Welcome, %s. The night is yours.<br><br>" % player.getName()
-   body += button("buffs", "Buffs") + button("teleport", "Teleport") + button("shop", "Shop")
-   body += button("color", "Name Color") + button("stats", "My Stats")
-   return "<html><title>Nyx Book</title><body><center>" + body + "</center></body></html>"
+   body  = "<font color=\"LEVEL\">" + TITLE + "</font><br1>"
+   body += "<font color=\"808080\">Welcome, %s. The night is yours.</font><br><br>" % player.getName()
+   body += row(btn("stats", "Stats", 112), bbs("_bbsnyx;cp", "Class Path", 112))
+   body += row(btn("teleport", "Teleport"))
+   body += row(btn("shop", "Shop"))
+   body += row(btn("buffs", "Buffs"))
+   body += row(bbs("_bbshome", "Community Board", 112), bbs("_bbsnyx;events", "Events", 112))
+   body += row(btn("color", "Name Color (Custom)"))
+   body += row(btn("col_reset", "Remove Name Color"))
+   return frame(body)
 
 def blocked(player, action) :
    if player.isDead() : return "You cannot %s while dead." % action
@@ -106,8 +140,13 @@ class Quest (JQuest) :
 
     if event == "teleport" :
        body = ""
-       for i in range(len(TELEPORTS)) : body += button("tp_%d" % i, TELEPORTS[i][0])
-       return page("Teleport", body)
+       for title, indexes in TELEPORT_SECTIONS :
+          body += header(title)
+          for k in range(0, len(indexes), 3) :
+             cells = [btn("tp_%d" % i, TELEPORTS[i][0], 76) for i in indexes[k:k+3]]
+             body += row(*cells)
+          body += "<br1>"
+       return frame("<font color=\"LEVEL\">L2Nyx Teleportation Service</font><br><br>" + body + "<br><button value=\"Back\" action=\"bypass -h _nyx main\" width=120 height=24 " + BTN + ">")
     if event.startswith("tp_") :
        reason = blocked(player, "teleport")
        if reason : return page("Teleport", reason)
@@ -134,6 +173,10 @@ class Quest (JQuest) :
        body = ""
        for i in range(len(COLORS)) : body += button("col_%d" % i, COLORS[i][0])
        return page("Name Color", body)
+    if event == "col_reset" :
+       player.getAppearance().setNameColor(255, 255, 255)
+       player.broadcastUserInfo()
+       return mainPage(player)
     if event.startswith("col_") :
        i = int(event[4:])
        if 0 <= i < len(COLORS) :
