@@ -431,6 +431,32 @@ public final class AutomatedTvT
 		}
 	}
 	
+	/** L2Nyx: the event state in words, for the Community Board. */
+	public static final String getStatusText()
+	{
+		if (!Config.AUTO_TVT_ENABLED)
+			return "Disabled";
+		switch (getInstance().status)
+		{
+			case STATUS_REGISTRATION:
+				return "Registration open (.jointvt)";
+			case STATUS_PREPARATION:
+				return "Teleporting players";
+			case STATUS_COMBAT:
+				return "Fight in progress";
+			case STATUS_REWARDS:
+				return "Rewarding the winners";
+			default:
+				return "Waiting for the next round";
+		}
+	}
+	
+	/** L2Nyx: how many players are registered or fighting. */
+	public static final int getParticipantCount()
+	{
+		return getInstance().participants.size();
+	}
+	
 	public static final boolean isInProgress()
 	{
 		switch (getInstance().status)

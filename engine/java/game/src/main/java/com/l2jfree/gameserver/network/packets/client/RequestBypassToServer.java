@@ -187,7 +187,8 @@ public class RequestBypassToServer extends L2ClientPacket
 		}
 		else if (_command.startsWith(NyxBook.BYPASS_PREFIX))
 		{
-			activeChar.validateBypass(_command);
+			// No bypass validation: the Community Board does not register its links, and every Nyx panel
+			// action checks its own conditions (peace zone, combat, PvP flag, olympiad, karma).
 			NyxBook.onBypass(activeChar, _command.substring(NyxBook.BYPASS_PREFIX.length()).trim());
 		}
 		else if (_command.startsWith("OlympiadArenaChange"))

@@ -19,6 +19,7 @@ import com.l2jfree.gameserver.communitybbs.Manager.AuctionBBSManager;
 import com.l2jfree.gameserver.communitybbs.Manager.ClanBBSManager;
 import com.l2jfree.gameserver.communitybbs.Manager.DroplocatorBBSManager;
 import com.l2jfree.gameserver.communitybbs.Manager.MailBBSManager;
+import com.l2jfree.gameserver.communitybbs.Manager.NyxBoardManager;
 import com.l2jfree.gameserver.communitybbs.Manager.PostBBSManager;
 import com.l2jfree.gameserver.communitybbs.Manager.RegionBBSManager;
 import com.l2jfree.gameserver.communitybbs.Manager.TopBBSManager;
@@ -67,9 +68,10 @@ public class CommunityBoard
 				{
 					TopBBSManager.getInstance().parsecmd(command, activeChar);
 				}
-				else if (command.startsWith("_bbshome"))
+				else if (command.startsWith("_bbshome") || command.startsWith("_bbsnyx"))
 				{
-					TopBBSManager.getInstance().parsecmd(command, activeChar);
+					// L2Nyx: our own home page (rates, online players, events, PvP ranking)
+					NyxBoardManager.getInstance().parsecmd(command, activeChar);
 				}
 				else if (command.startsWith("_bbsloc"))
 				{
