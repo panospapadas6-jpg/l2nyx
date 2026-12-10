@@ -2,110 +2,350 @@
 <list maintainEnchantment="true" xmlns="http://www.l2jfree.com"
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:schemaLocation="http://www.l2jfree.com ../templates/exchange.xsd">
-  <!-- L2Nyx: Mysterious Merchant - Armor upgrade Dynasty to Vesper, keeps half the enchant -->
-  <!-- Vesper Breastplate -->
+  <!-- L2Nyx: Mysterious Merchant - Armor upgrade Dynasty, Vesper, Titanium, Dread; keeps half the enchant -->
+  <!-- Dynasty Breast Plate to Vesper Breastplate -->
   <item id="1">
     <ingredient id="9416" count="1"/>
     <ingredient id="4357" count="2000"/>
     <ingredient id="4355" count="1000"/>
     <production id="13432" count="1"/>
   </item>
-  <!-- Vesper Gaiters -->
+  <!-- Dynasty Gaiter to Vesper Gaiters -->
   <item id="2">
     <ingredient id="9421" count="1"/>
     <ingredient id="4357" count="2000"/>
     <ingredient id="4355" count="1000"/>
     <production id="13438" count="1"/>
   </item>
-  <!-- Vesper Helmet -->
+  <!-- Dynasty Helmet to Vesper Helmet -->
   <item id="3">
     <ingredient id="9422" count="1"/>
     <ingredient id="4357" count="2000"/>
     <ingredient id="4355" count="1000"/>
     <production id="13137" count="1"/>
   </item>
-  <!-- Vesper Gauntlet -->
+  <!-- Dynasty Gauntlet - Heavy Armor to Vesper Gauntlet -->
   <item id="4">
     <ingredient id="9423" count="1"/>
     <ingredient id="4357" count="2000"/>
     <ingredient id="4355" count="1000"/>
     <production id="13439" count="1"/>
   </item>
-  <!-- Vesper Boots -->
+  <!-- Dynasty Boots - Heavy Armor to Vesper Boots -->
   <item id="5">
     <ingredient id="9424" count="1"/>
     <ingredient id="4357" count="2000"/>
     <ingredient id="4355" count="1000"/>
     <production id="13440" count="1"/>
   </item>
-  <!-- Vesper Leather Breastplate -->
+  <!-- Dynasty Leather Armor to Vesper Leather Breastplate -->
   <item id="6">
     <ingredient id="9425" count="1"/>
     <ingredient id="4357" count="2000"/>
     <ingredient id="4355" count="1000"/>
     <production id="13433" count="1"/>
   </item>
-  <!-- Vesper Leather Leggings -->
+  <!-- Dynasty Leather Leggings to Vesper Leather Leggings -->
   <item id="7">
     <ingredient id="9428" count="1"/>
     <ingredient id="4357" count="2000"/>
     <ingredient id="4355" count="1000"/>
     <production id="13441" count="1"/>
   </item>
-  <!-- Vesper Leather Helmet -->
+  <!-- Dynasty Leather Helmet to Vesper Leather Helmet -->
   <item id="8">
     <ingredient id="9429" count="1"/>
     <ingredient id="4357" count="2000"/>
     <ingredient id="4355" count="1000"/>
     <production id="13138" count="1"/>
   </item>
-  <!-- Vesper Leather Gloves -->
+  <!-- Dynasty Leather Gloves - Light Armor to Vesper Leather Gloves -->
   <item id="9">
     <ingredient id="9430" count="1"/>
     <ingredient id="4357" count="2000"/>
     <ingredient id="4355" count="1000"/>
     <production id="13442" count="1"/>
   </item>
-  <!-- Vesper Leather Boots -->
+  <!-- Dynasty Leather Boots - Light Armor to Vesper Leather Boots -->
   <item id="10">
     <ingredient id="9431" count="1"/>
     <ingredient id="4357" count="2000"/>
     <ingredient id="4355" count="1000"/>
     <production id="13443" count="1"/>
   </item>
-  <!-- Vesper Tunic -->
+  <!-- Dynasty Tunic to Vesper Tunic -->
   <item id="11">
     <ingredient id="9432" count="1"/>
     <ingredient id="4357" count="2000"/>
     <ingredient id="4355" count="1000"/>
     <production id="13434" count="1"/>
   </item>
-  <!-- Vesper Stockings -->
+  <!-- Dynasty Stockings to Vesper Stockings -->
   <item id="12">
     <ingredient id="9437" count="1"/>
     <ingredient id="4357" count="2000"/>
     <ingredient id="4355" count="1000"/>
     <production id="13444" count="1"/>
   </item>
-  <!-- Vesper Circlet -->
+  <!-- Dynasty Circlet to Vesper Circlet -->
   <item id="13">
     <ingredient id="9438" count="1"/>
     <ingredient id="4357" count="2000"/>
     <ingredient id="4355" count="1000"/>
     <production id="13139" count="1"/>
   </item>
-  <!-- Vesper Gloves -->
+  <!-- Dynasty Gloves - Robe to Vesper Gloves -->
   <item id="14">
     <ingredient id="9439" count="1"/>
     <ingredient id="4357" count="2000"/>
     <ingredient id="4355" count="1000"/>
     <production id="13445" count="1"/>
   </item>
-  <!-- Vesper Shoes -->
+  <!-- Dynasty Shoes - Robe to Vesper Shoes -->
   <item id="15">
     <ingredient id="9440" count="1"/>
     <ingredient id="4357" count="2000"/>
     <ingredient id="4355" count="1000"/>
     <production id="13446" count="1"/>
+  </item>
+  <!-- Vesper Breastplate to Vesper Noble Breastplate -->
+  <item id="16">
+    <ingredient id="13432" count="1"/>
+    <ingredient id="4357" count="4000"/>
+    <ingredient id="4355" count="2000"/>
+    <ingredient id="4356" count="2"/>
+    <production id="13435" count="1"/>
+  </item>
+  <!-- Vesper Gaiters to Vesper Noble Gaiters -->
+  <item id="17">
+    <ingredient id="13438" count="1"/>
+    <ingredient id="4357" count="4000"/>
+    <ingredient id="4355" count="2000"/>
+    <ingredient id="4356" count="2"/>
+    <production id="13448" count="1"/>
+  </item>
+  <!-- Vesper Helmet to Vesper Noble Helmet -->
+  <item id="18">
+    <ingredient id="13137" count="1"/>
+    <ingredient id="4357" count="4000"/>
+    <ingredient id="4355" count="2000"/>
+    <ingredient id="4356" count="2"/>
+    <production id="13140" count="1"/>
+  </item>
+  <!-- Vesper Gauntlet to Vesper Noble Gauntlet -->
+  <item id="19">
+    <ingredient id="13439" count="1"/>
+    <ingredient id="4357" count="4000"/>
+    <ingredient id="4355" count="2000"/>
+    <ingredient id="4356" count="2"/>
+    <production id="13449" count="1"/>
+  </item>
+  <!-- Vesper Boots to Vesper Noble Boots -->
+  <item id="20">
+    <ingredient id="13440" count="1"/>
+    <ingredient id="4357" count="4000"/>
+    <ingredient id="4355" count="2000"/>
+    <ingredient id="4356" count="2"/>
+    <production id="13450" count="1"/>
+  </item>
+  <!-- Vesper Leather Breastplate to Vesper Noble Leather Breastplate -->
+  <item id="21">
+    <ingredient id="13433" count="1"/>
+    <ingredient id="4357" count="4000"/>
+    <ingredient id="4355" count="2000"/>
+    <ingredient id="4356" count="2"/>
+    <production id="13436" count="1"/>
+  </item>
+  <!-- Vesper Leather Leggings to Vesper Noble Leather Leggings -->
+  <item id="22">
+    <ingredient id="13441" count="1"/>
+    <ingredient id="4357" count="4000"/>
+    <ingredient id="4355" count="2000"/>
+    <ingredient id="4356" count="2"/>
+    <production id="13451" count="1"/>
+  </item>
+  <!-- Vesper Leather Helmet to Vesper Noble Leather Helmet -->
+  <item id="23">
+    <ingredient id="13138" count="1"/>
+    <ingredient id="4357" count="4000"/>
+    <ingredient id="4355" count="2000"/>
+    <ingredient id="4356" count="2"/>
+    <production id="13141" count="1"/>
+  </item>
+  <!-- Vesper Leather Gloves to Vesper Noble Leather Gloves -->
+  <item id="24">
+    <ingredient id="13442" count="1"/>
+    <ingredient id="4357" count="4000"/>
+    <ingredient id="4355" count="2000"/>
+    <ingredient id="4356" count="2"/>
+    <production id="13452" count="1"/>
+  </item>
+  <!-- Vesper Leather Boots to Vesper Noble Leather Boots -->
+  <item id="25">
+    <ingredient id="13443" count="1"/>
+    <ingredient id="4357" count="4000"/>
+    <ingredient id="4355" count="2000"/>
+    <ingredient id="4356" count="2"/>
+    <production id="13453" count="1"/>
+  </item>
+  <!-- Vesper Tunic to Vesper Noble Tunic -->
+  <item id="26">
+    <ingredient id="13434" count="1"/>
+    <ingredient id="4357" count="4000"/>
+    <ingredient id="4355" count="2000"/>
+    <ingredient id="4356" count="2"/>
+    <production id="13437" count="1"/>
+  </item>
+  <!-- Vesper Stockings to Vesper Noble Stockings -->
+  <item id="27">
+    <ingredient id="13444" count="1"/>
+    <ingredient id="4357" count="4000"/>
+    <ingredient id="4355" count="2000"/>
+    <ingredient id="4356" count="2"/>
+    <production id="13454" count="1"/>
+  </item>
+  <!-- Vesper Circlet to Vesper Noble Circlet -->
+  <item id="28">
+    <ingredient id="13139" count="1"/>
+    <ingredient id="4357" count="4000"/>
+    <ingredient id="4355" count="2000"/>
+    <ingredient id="4356" count="2"/>
+    <production id="13142" count="1"/>
+  </item>
+  <!-- Vesper Gloves to Vesper Noble Gloves -->
+  <item id="29">
+    <ingredient id="13445" count="1"/>
+    <ingredient id="4357" count="4000"/>
+    <ingredient id="4355" count="2000"/>
+    <ingredient id="4356" count="2"/>
+    <production id="13455" count="1"/>
+  </item>
+  <!-- Vesper Shoes to Vesper Noble Shoes -->
+  <item id="30">
+    <ingredient id="13446" count="1"/>
+    <ingredient id="4357" count="4000"/>
+    <ingredient id="4355" count="2000"/>
+    <ingredient id="4356" count="2"/>
+    <production id="13456" count="1"/>
+  </item>
+  <!-- Vesper Noble Helmet to Dread Helmet -->
+  <item id="31">
+    <ingredient id="13140" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="6"/>
+    <production id="71000" count="1"/>
+  </item>
+  <!-- Vesper Noble Breastplate to Dread Breastplate -->
+  <item id="32">
+    <ingredient id="13435" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="6"/>
+    <production id="71001" count="1"/>
+  </item>
+  <!-- Vesper Noble Gaiters to Dread Gaiters -->
+  <item id="33">
+    <ingredient id="13448" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="6"/>
+    <production id="71002" count="1"/>
+  </item>
+  <!-- Vesper Noble Gauntlet to Dread Gauntlets -->
+  <item id="34">
+    <ingredient id="13449" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="6"/>
+    <production id="71003" count="1"/>
+  </item>
+  <!-- Vesper Noble Boots to Dread Greaves -->
+  <item id="35">
+    <ingredient id="13450" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="6"/>
+    <production id="71004" count="1"/>
+  </item>
+  <!-- Vesper Noble Leather Helmet to Dread Chain Coif -->
+  <item id="36">
+    <ingredient id="13141" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="6"/>
+    <production id="71010" count="1"/>
+  </item>
+  <!-- Vesper Noble Leather Breastplate to Dread Chain Cuirass -->
+  <item id="37">
+    <ingredient id="13436" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="6"/>
+    <production id="71011" count="1"/>
+  </item>
+  <!-- Vesper Noble Leather Leggings to Dread Chain Pants -->
+  <item id="38">
+    <ingredient id="13451" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="6"/>
+    <production id="71012" count="1"/>
+  </item>
+  <!-- Vesper Noble Leather Gloves to Dread Gloves -->
+  <item id="39">
+    <ingredient id="13452" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="6"/>
+    <production id="71013" count="1"/>
+  </item>
+  <!-- Vesper Noble Leather Boots to Dread Boots -->
+  <item id="40">
+    <ingredient id="13453" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="6"/>
+    <production id="71014" count="1"/>
+  </item>
+  <!-- Vesper Noble Circlet to Dread Cap -->
+  <item id="41">
+    <ingredient id="13142" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="6"/>
+    <production id="71020" count="1"/>
+  </item>
+  <!-- Vesper Noble Tunic to Dread Tunic -->
+  <item id="42">
+    <ingredient id="13437" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="6"/>
+    <production id="71021" count="1"/>
+  </item>
+  <!-- Vesper Noble Stockings to Dread Stockings -->
+  <item id="43">
+    <ingredient id="13454" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="6"/>
+    <production id="71022" count="1"/>
+  </item>
+  <!-- Vesper Noble Gloves to Dread Mittens -->
+  <item id="44">
+    <ingredient id="13455" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="6"/>
+    <production id="71023" count="1"/>
+  </item>
+  <!-- Vesper Noble Shoes to Dread Shoes -->
+  <item id="45">
+    <ingredient id="13456" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="6"/>
+    <production id="71024" count="1"/>
   </item>
 </list>

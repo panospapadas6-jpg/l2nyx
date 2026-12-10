@@ -2,131 +2,419 @@
 <list maintainEnchantment="true" xmlns="http://www.l2jfree.com"
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:schemaLocation="http://www.l2jfree.com ../templates/exchange.xsd">
-  <!-- L2Nyx: Mysterious Merchant - Weapon upgrade Dynasty to Vesper, keeps half the enchant -->
-  <!-- Vesper Cutter -->
+  <!-- L2Nyx: Mysterious Merchant - Weapon upgrade Dynasty, Vesper, Titanium, Dread; keeps half the enchant -->
+  <!-- Dynasty Sword to Vesper Cutter -->
   <item id="1">
     <ingredient id="9442" count="1"/>
     <ingredient id="4357" count="4000"/>
     <ingredient id="4355" count="2000"/>
     <production id="13457" count="1"/>
   </item>
-  <!-- Vesper Slasher -->
+  <!-- Dynasty Blade to Vesper Slasher -->
   <item id="2">
     <ingredient id="9443" count="1"/>
     <ingredient id="4357" count="4000"/>
     <ingredient id="4355" count="2000"/>
     <production id="13458" count="1"/>
   </item>
-  <!-- Vesper Buster -->
+  <!-- Dynasty Phantom to Vesper Buster -->
   <item id="3">
     <ingredient id="9444" count="1"/>
     <ingredient id="4357" count="4000"/>
     <ingredient id="4355" count="2000"/>
     <production id="13459" count="1"/>
   </item>
-  <!-- Vesper Thrower -->
+  <!-- Dynasty Bow to Vesper Thrower -->
   <item id="4">
     <ingredient id="9445" count="1"/>
     <ingredient id="4357" count="4000"/>
     <ingredient id="4355" count="2000"/>
     <production id="13467" count="1"/>
   </item>
-  <!-- Vesper Shaper -->
+  <!-- Dynasty Knife to Vesper Shaper -->
   <item id="5">
     <ingredient id="9446" count="1"/>
     <ingredient id="4357" count="4000"/>
     <ingredient id="4355" count="2000"/>
     <production id="13460" count="1"/>
   </item>
-  <!-- Vesper Stormer -->
+  <!-- Dynasty Halberd to Vesper Stormer -->
   <item id="6">
     <ingredient id="9447" count="1"/>
     <ingredient id="4357" count="4000"/>
     <ingredient id="4355" count="2000"/>
     <production id="13462" count="1"/>
   </item>
-  <!-- Vesper Avenger -->
+  <!-- Dynasty Cudgel to Vesper Avenger -->
   <item id="7">
     <ingredient id="9448" count="1"/>
     <ingredient id="4357" count="4000"/>
     <ingredient id="4355" count="2000"/>
     <production id="13463" count="1"/>
   </item>
-  <!-- Vesper Caster -->
+  <!-- Dynasty Mace to Vesper Caster -->
   <item id="8">
     <ingredient id="9449" count="1"/>
     <ingredient id="4357" count="4000"/>
     <ingredient id="4355" count="2000"/>
     <production id="13465" count="1"/>
   </item>
-  <!-- Vesper Fighter -->
+  <!-- Dynasty Bagh-Nakh to Vesper Fighter -->
   <item id="9">
     <ingredient id="9450" count="1"/>
     <ingredient id="4357" count="4000"/>
     <ingredient id="4355" count="2000"/>
     <production id="13461" count="1"/>
   </item>
-  <!-- Vesper Dual Sword -->
+  <!-- Dynasty Dual Sword to Vesper Dual Sword -->
   <item id="10">
     <ingredient id="10004" count="1"/>
     <ingredient id="4357" count="4000"/>
     <ingredient id="4355" count="2000"/>
     <production id="52" count="1"/>
   </item>
-  <!-- Vesper Singer -->
+  <!-- Dynasty Staff to Vesper Singer -->
   <item id="11">
     <ingredient id="10252" count="1"/>
     <ingredient id="4357" count="4000"/>
     <ingredient id="4355" count="2000"/>
     <production id="13466" count="1"/>
   </item>
-  <!-- Vesper Retributer -->
+  <!-- Dynasty Crusher to Vesper Retributer -->
   <item id="12">
     <ingredient id="10253" count="1"/>
     <ingredient id="4357" count="4000"/>
     <ingredient id="4355" count="2000"/>
     <production id="13464" count="1"/>
   </item>
-  <!-- Vesper Pincer -->
+  <!-- Dynasty Rapier to Vesper Pincer -->
   <item id="13">
     <ingredient id="9376" count="1"/>
     <ingredient id="4357" count="4000"/>
     <ingredient id="4355" count="2000"/>
     <production id="13468" count="1"/>
   </item>
-  <!-- Vesper Nagan -->
+  <!-- Dynasty Ancient Sword to Vesper Nagan -->
   <item id="14">
     <ingredient id="9380" count="1"/>
     <ingredient id="4357" count="4000"/>
     <ingredient id="4355" count="2000"/>
     <production id="13470" count="1"/>
   </item>
-  <!-- Vesper Sheutjeh -->
+  <!-- Dynasty Crossbow to Vesper Sheutjeh -->
   <item id="15">
     <ingredient id="9384" count="1"/>
     <ingredient id="4357" count="4000"/>
     <ingredient id="4355" count="2000"/>
     <production id="13469" count="1"/>
   </item>
-  <!-- Vesper Dual Daggers -->
+  <!-- Dynasty Dual Daggers to Vesper Dual Daggers -->
   <item id="16">
     <ingredient id="13882" count="1"/>
     <ingredient id="4357" count="4000"/>
     <ingredient id="4355" count="2000"/>
     <production id="13884" count="1"/>
   </item>
-  <!-- Vesper Shield -->
+  <!-- Dynasty Shield to Vesper Shield -->
   <item id="17">
     <ingredient id="9441" count="1"/>
     <ingredient id="4357" count="4000"/>
     <ingredient id="4355" count="2000"/>
     <production id="13471" count="1"/>
   </item>
-  <!-- Vesper Sigil -->
+  <!-- Dynasty Sigil to Vesper Sigil -->
   <item id="18">
     <ingredient id="10119" count="1"/>
     <ingredient id="4357" count="4000"/>
     <ingredient id="4355" count="2000"/>
     <production id="12813" count="1"/>
+  </item>
+  <!-- Vesper Dual Daggers to Titanium Razors -->
+  <item id="19">
+    <ingredient id="13884" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80175" count="1"/>
+  </item>
+  <!-- Vesper Dual Sword to Titanium Blades -->
+  <item id="20">
+    <ingredient id="52" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80176" count="1"/>
+  </item>
+  <!-- Vesper Cutter to Titanium Cutter -->
+  <item id="21">
+    <ingredient id="13457" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80177" count="1"/>
+  </item>
+  <!-- Vesper Shaper to Titanium Dagger -->
+  <item id="22">
+    <ingredient id="13460" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80178" count="1"/>
+  </item>
+  <!-- Vesper Avenger to Titanium Hammer -->
+  <item id="23">
+    <ingredient id="13463" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80179" count="1"/>
+  </item>
+  <!-- Vesper Retributer to Titanium Maul -->
+  <item id="24">
+    <ingredient id="13464" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80180" count="1"/>
+  </item>
+  <!-- Vesper Slasher to Titanium Destroyer -->
+  <item id="25">
+    <ingredient id="13458" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80181" count="1"/>
+  </item>
+  <!-- Vesper Fighter to Titanium Knuckles -->
+  <item id="26">
+    <ingredient id="13461" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80182" count="1"/>
+  </item>
+  <!-- Vesper Stormer to Titanium Spear -->
+  <item id="27">
+    <ingredient id="13462" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80183" count="1"/>
+  </item>
+  <!-- Vesper Caster to Titanium Baton -->
+  <item id="28">
+    <ingredient id="13465" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80184" count="1"/>
+  </item>
+  <!-- Vesper Singer to Titanium Cane -->
+  <item id="29">
+    <ingredient id="13466" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80185" count="1"/>
+  </item>
+  <!-- Vesper Buster to Titanium Phantom -->
+  <item id="30">
+    <ingredient id="13459" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80186" count="1"/>
+  </item>
+  <!-- Vesper Thrower to Titanium Hawk -->
+  <item id="31">
+    <ingredient id="13467" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80187" count="1"/>
+  </item>
+  <!-- Vesper Pincer to Titanium Saber -->
+  <item id="32">
+    <ingredient id="13468" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80188" count="1"/>
+  </item>
+  <!-- Vesper Nagan to Titanium Charger -->
+  <item id="33">
+    <ingredient id="13470" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80189" count="1"/>
+  </item>
+  <!-- Vesper Sheutjeh to Titanium Raven -->
+  <item id="34">
+    <ingredient id="13469" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80190" count="1"/>
+  </item>
+  <!-- Vesper Shield to Titanium Shield -->
+  <item id="35">
+    <ingredient id="13471" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80232" count="1"/>
+  </item>
+  <!-- Vesper Sigil to Titanium Sigil -->
+  <item id="36">
+    <ingredient id="12813" count="1"/>
+    <ingredient id="4357" count="8000"/>
+    <ingredient id="4355" count="4000"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80230" count="1"/>
+  </item>
+  <!-- Titanium Cutter to Dread Slayer -->
+  <item id="37">
+    <ingredient id="80177" count="1"/>
+    <ingredient id="4357" count="15000"/>
+    <ingredient id="4355" count="8000"/>
+    <ingredient id="4356" count="15"/>
+    <production id="90000" count="1"/>
+  </item>
+  <!-- Titanium Dagger to Dread Talon -->
+  <item id="38">
+    <ingredient id="80178" count="1"/>
+    <ingredient id="4357" count="15000"/>
+    <ingredient id="4355" count="8000"/>
+    <ingredient id="4356" count="15"/>
+    <production id="90001" count="1"/>
+  </item>
+  <!-- Titanium Phantom to Dread Banshee -->
+  <item id="39">
+    <ingredient id="80186" count="1"/>
+    <ingredient id="4357" count="15000"/>
+    <ingredient id="4355" count="8000"/>
+    <ingredient id="4356" count="15"/>
+    <production id="90002" count="1"/>
+  </item>
+  <!-- Titanium Destroyer to Dread Zanbato -->
+  <item id="40">
+    <ingredient id="80181" count="1"/>
+    <ingredient id="4357" count="15000"/>
+    <ingredient id="4355" count="8000"/>
+    <ingredient id="4356" count="15"/>
+    <production id="90003" count="1"/>
+  </item>
+  <!-- Titanium Spear to Dread Lance -->
+  <item id="41">
+    <ingredient id="80183" count="1"/>
+    <ingredient id="4357" count="15000"/>
+    <ingredient id="4355" count="8000"/>
+    <ingredient id="4356" count="15"/>
+    <production id="90004" count="1"/>
+  </item>
+  <!-- Titanium Hammer to Dread Crusher -->
+  <item id="42">
+    <ingredient id="80179" count="1"/>
+    <ingredient id="4357" count="15000"/>
+    <ingredient id="4355" count="8000"/>
+    <ingredient id="4356" count="15"/>
+    <production id="90005" count="1"/>
+  </item>
+  <!-- Titanium Knuckles to Dread Claws -->
+  <item id="43">
+    <ingredient id="80182" count="1"/>
+    <ingredient id="4357" count="15000"/>
+    <ingredient id="4355" count="8000"/>
+    <ingredient id="4356" count="15"/>
+    <production id="90006" count="1"/>
+  </item>
+  <!-- Titanium Baton to Dread Scepter -->
+  <item id="44">
+    <ingredient id="80184" count="1"/>
+    <ingredient id="4357" count="15000"/>
+    <ingredient id="4355" count="8000"/>
+    <ingredient id="4356" count="15"/>
+    <production id="90007" count="1"/>
+  </item>
+  <!-- Titanium Hawk to Dread Shot -->
+  <item id="45">
+    <ingredient id="80187" count="1"/>
+    <ingredient id="4357" count="15000"/>
+    <ingredient id="4355" count="8000"/>
+    <ingredient id="4356" count="15"/>
+    <production id="90008" count="1"/>
+  </item>
+  <!-- Titanium Maul to Dread Warmace -->
+  <item id="46">
+    <ingredient id="80180" count="1"/>
+    <ingredient id="4357" count="15000"/>
+    <ingredient id="4355" count="8000"/>
+    <ingredient id="4356" count="15"/>
+    <production id="90009" count="1"/>
+  </item>
+  <!-- Titanium Cane to Dread Staff -->
+  <item id="47">
+    <ingredient id="80185" count="1"/>
+    <ingredient id="4357" count="15000"/>
+    <ingredient id="4355" count="8000"/>
+    <ingredient id="4356" count="15"/>
+    <production id="90010" count="1"/>
+  </item>
+  <!-- Titanium Saber to Dread Rapier -->
+  <item id="48">
+    <ingredient id="80188" count="1"/>
+    <ingredient id="4357" count="15000"/>
+    <ingredient id="4355" count="8000"/>
+    <ingredient id="4356" count="15"/>
+    <production id="90011" count="1"/>
+  </item>
+  <!-- Titanium Charger to Dread Nagan -->
+  <item id="49">
+    <ingredient id="80189" count="1"/>
+    <ingredient id="4357" count="15000"/>
+    <ingredient id="4355" count="8000"/>
+    <ingredient id="4356" count="15"/>
+    <production id="90012" count="1"/>
+  </item>
+  <!-- Titanium Raven to Dread Bowgun -->
+  <item id="50">
+    <ingredient id="80190" count="1"/>
+    <ingredient id="4357" count="15000"/>
+    <ingredient id="4355" count="8000"/>
+    <ingredient id="4356" count="15"/>
+    <production id="90013" count="1"/>
+  </item>
+  <!-- Titanium Blades to Dread Sins -->
+  <item id="51">
+    <ingredient id="80176" count="1"/>
+    <ingredient id="4357" count="15000"/>
+    <ingredient id="4355" count="8000"/>
+    <ingredient id="4356" count="15"/>
+    <production id="90014" count="1"/>
+  </item>
+  <!-- Titanium Razors to Dread Twisters -->
+  <item id="52">
+    <ingredient id="80175" count="1"/>
+    <ingredient id="4357" count="15000"/>
+    <ingredient id="4355" count="8000"/>
+    <ingredient id="4356" count="15"/>
+    <production id="90017" count="1"/>
+  </item>
+  <!-- Titanium Shield to Dread Shield -->
+  <item id="53">
+    <ingredient id="80232" count="1"/>
+    <ingredient id="4357" count="15000"/>
+    <ingredient id="4355" count="8000"/>
+    <ingredient id="4356" count="15"/>
+    <production id="90015" count="1"/>
+  </item>
+  <!-- Titanium Sigil to Dread Sigil -->
+  <item id="54">
+    <ingredient id="80230" count="1"/>
+    <ingredient id="4357" count="15000"/>
+    <ingredient id="4355" count="8000"/>
+    <ingredient id="4356" count="15"/>
+    <production id="90016" count="1"/>
   </item>
 </list>
