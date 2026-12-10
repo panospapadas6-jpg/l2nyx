@@ -23,6 +23,7 @@ import java.io.File;
 import java.io.FileInputStream;
 import java.io.InputStreamReader;
 import java.io.LineNumberReader;
+import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.LinkedHashMap;
 import java.util.Map;
@@ -3835,7 +3836,35 @@ public final class Config
 		@Override
 		protected void loadImpl(L2Properties customSettings)
 		{
+			L2NYX_PVP_REWARD_ITEMS = parseItemList(customSettings.getProperty("L2NyxPvpRewardItems", ""));
+			L2NYX_PVP_REWARD_SAME_IP =
+					Boolean.parseBoolean(customSettings.getProperty("L2NyxPvpRewardSameIp", "false"));
+			L2NYX_MAX_BOXES_PER_IP = Integer.parseInt(customSettings.getProperty("L2NyxMaxBoxesPerIp", "0"));
 		}
+	}
+	
+	/** L2Nyx: items given for every PvP kill, as {itemId, count} pairs. */
+	public static int[][] L2NYX_PVP_REWARD_ITEMS = new int[0][];
+	/** L2Nyx: whether a kill between two players of the same IP address is rewarded. */
+	public static boolean L2NYX_PVP_REWARD_SAME_IP;
+	/** L2Nyx: the most characters one IP address may have in the world at once; 0 means no limit. */
+	public static int L2NYX_MAX_BOXES_PER_IP;
+	
+	/** Parses "itemId,count;itemId,count" into {itemId, count} pairs; an empty value gives no pairs. */
+	static int[][] parseItemList(String value)
+	{
+		final ArrayList<int[]> list = new ArrayList<int[]>();
+		for (String entry : value.trim().split(";"))
+		{
+			entry = entry.trim();
+			if (entry.isEmpty())
+				continue;
+			final String[] parts = entry.split(",");
+			if (parts.length != 2)
+				throw new IllegalArgumentException("Expected itemId,count but got: " + entry);
+			list.add(new int[] { Integer.parseInt(parts[0].trim()), Integer.parseInt(parts[1].trim()) });
+		}
+		return list.toArray(new int[list.size()][]);
 	}
 	
 	public static class ClassMasterSettings

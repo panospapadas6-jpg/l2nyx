@@ -4937,7 +4937,7 @@ public final class L2Player extends L2Playable
 				))
 		{
 			if (target instanceof L2Player)
-				increasePvpKills();
+				increasePvpKills(targetPlayer);
 		}
 		else
 		// Target player doesn't have pvp flag set
@@ -4951,7 +4951,7 @@ public final class L2Player extends L2Playable
 			{
 				// 'Both way war' -> 'PvP Kill'
 				if (target instanceof L2Player)
-					increasePvpKills();
+					increasePvpKills(targetPlayer);
 				return;
 			}
 			
@@ -4961,7 +4961,7 @@ public final class L2Player extends L2Playable
 				if (Config.KARMA_AWARD_PK_KILL)
 				{
 					if (target instanceof L2Player)
-						increasePvpKills();
+						increasePvpKills(targetPlayer);
 				}
 			}
 			else if (targetPlayer.getPvpFlag() == 0) // Target player doesn't have karma
@@ -4991,13 +4991,32 @@ public final class L2Player extends L2Playable
 	 * Increase the pvp kills count and send the info to the player
 	 *
 	 */
-	private void increasePvpKills()
+	private void increasePvpKills(L2Player victim)
 	{
 		// Add karma to attacker and increase its PK counter
 		setPvpKills(getPvpKills() + 1);
 		
 		// Send a Server->Client UserInfo packet to attacker with its Karma and PK Counter
 		sendPacket(new UserInfo(this));
+		
+		rewardPvpKill(victim);
+	}
+	
+	/** L2Nyx: gives the configured PvP reward, unless both players play from the same IP address. */
+	private void rewardPvpKill(L2Player victim)
+	{
+		if (Config.L2NYX_PVP_REWARD_ITEMS.length == 0 || victim == null || victim == this)
+			return;
+		
+		if (!Config.L2NYX_PVP_REWARD_SAME_IP && getClient() != null && victim.getClient() != null)
+		{
+			final String killerIp = getClient().getHostAddress();
+			if (killerIp != null && killerIp.equals(victim.getClient().getHostAddress()))
+				return;
+		}
+		
+		for (int[] reward : Config.L2NYX_PVP_REWARD_ITEMS)
+			addItem("PvpReward", reward[0], reward[1], victim, true);
 	}
 	
 	/**

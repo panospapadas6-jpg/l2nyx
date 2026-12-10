@@ -93,6 +93,27 @@ public class EnterWorld extends L2ClientPacket
 		skip(104);
 	}
 	
+	/** L2Nyx: whether this character would go over the limit of characters in the world from one IP address. */
+	private boolean exceedsBoxLimit(L2Player activeChar)
+	{
+		if (Config.L2NYX_MAX_BOXES_PER_IP <= 0 || activeChar.isGM())
+			return false;
+		
+		final String ip = getClient().getHostAddress();
+		if (ip == null)
+			return false;
+		
+		int sameIp = 0;
+		for (L2Player player : L2World.getInstance().getAllPlayers())
+		{
+			if (player == activeChar || player.isInOfflineMode() || player.getClient() == null)
+				continue;
+			if (ip.equals(player.getClient().getHostAddress()))
+				sameIp++;
+		}
+		return sameIp >= Config.L2NYX_MAX_BOXES_PER_IP;
+	}
+	
 	@Override
 	protected void runImpl()
 	{
@@ -105,6 +126,13 @@ public class EnterWorld extends L2ClientPacket
 		}
 		
 		getClient().initServerPacketQueue();
+		
+		if (exceedsBoxLimit(activeChar))
+		{
+			getClient().close(SystemMessage.sendString("Only " + Config.L2NYX_MAX_BOXES_PER_IP
+					+ " characters may play from one IP address at a time."));
+			return;
+		}
 		
 		if (Config.GM_EVERYBODY_HAS_ADMIN_RIGHTS && !(activeChar.isGM()))
 			activeChar.setAccessLevel(200);
