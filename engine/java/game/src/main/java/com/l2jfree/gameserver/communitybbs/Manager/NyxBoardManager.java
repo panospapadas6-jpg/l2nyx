@@ -14,23 +14,18 @@
  */
 package com.l2jfree.gameserver.communitybbs.Manager;
 
-import java.sql.Connection;
-import java.sql.PreparedStatement;
-import java.sql.ResultSet;
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
-
 import com.l2jfree.Config;
-import com.l2jfree.L2DatabaseFactory;
 import com.l2jfree.gameserver.GameServer;
 import com.l2jfree.gameserver.gameobjects.L2Player;
 import com.l2jfree.gameserver.model.entity.events.AutomatedTvT;
+import com.l2jfree.gameserver.model.nyx.NyxClassPath;
 import com.l2jfree.gameserver.model.world.L2World;
+import com.l2jfree.gameserver.persistence.NyxStore;
 
 /**
  * L2Nyx: the Community Board (Alt+B) home, with the server rates, the players online, the events and
@@ -38,8 +33,6 @@ import com.l2jfree.gameserver.model.world.L2World;
  */
 public final class NyxBoardManager extends BaseBBSManager
 {
-	private static final Logger _log = LoggerFactory.getLogger(NyxBoardManager.class);
-
 	/** Players shown on one page of the online list. */
 	static final int PLAYERS_PER_PAGE = 50;
 	/** Columns of the online list. */
@@ -60,6 +53,25 @@ public final class NyxBoardManager extends BaseBBSManager
 			separateAndSend(events(), activeChar);
 		else if ("pvp".equals(page))
 			separateAndSend(pvpRanking(), activeChar);
+		else if ("cp".equals(page))
+		{
+			if (parts.length > 2)
+				separateAndSend(classPath(activeChar, parsePath(parts[2]), null), activeChar);
+			else
+				separateAndSend(classPathIndex(activeChar), activeChar);
+		}
+		else if ("cpadd".equals(page) && parts.length > 3)
+		{
+			final int path = parsePath(parts[2]);
+			final String reason = NyxClassPath.addPoint(activeChar, path, parsePage(parts[3]) - 1);
+			separateAndSend(classPath(activeChar, path, reason), activeChar);
+		}
+		else if ("cpclear".equals(page) && parts.length > 2)
+		{
+			final int path = parsePath(parts[2]);
+			NyxClassPath.clearPath(activeChar, path);
+			separateAndSend(classPath(activeChar, path, "The points of this path are back."), activeChar);
+		}
 		else
 			separateAndSend(home(activeChar), activeChar);
 	}
@@ -91,6 +103,7 @@ public final class NyxBoardManager extends BaseBBSManager
 		sb.append(tab("Online", "_bbsnyx;online;1"));
 		sb.append(tab("Events", "_bbsnyx;events"));
 		sb.append(tab("PvP Ranking", "_bbsnyx;pvp"));
+		sb.append(tab("Class Path", "_bbsnyx;cp"));
 		sb.append(tab("Clan", "_bbsclan"));
 		sb.append("</tr></table><br>");
 		return sb.toString();
@@ -211,40 +224,89 @@ public final class NyxBoardManager extends BaseBBSManager
 		final StringBuilder sb = new StringBuilder(2048);
 		sb.append(header("PvP Ranking"));
 		sb.append("<table width=400 bgcolor=000000><tr><td width=40>#</td><td width=220>Name</td><td>PvP</td></tr>");
-		Connection con = null;
-		try
-		{
-			con = L2DatabaseFactory.getInstance().getConnection();
-			final PreparedStatement ps =
-					con.prepareStatement("SELECT name, pvp_kills FROM player WHERE access_level = 0 AND pvp_kills > 0"
-							+ " ORDER BY pvp_kills DESC, name LIMIT 20");
-			final ResultSet rs = ps.executeQuery();
-			int rank = 0;
-			while (rs.next())
-			{
-				rank++;
-				sb.append("<tr><td>").append(rank).append("</td><td>").append(rs.getString(1)).append("</td><td>")
-						.append(rs.getInt(2)).append("</td></tr>");
-			}
-			rs.close();
-			ps.close();
-			if (rank == 0)
-				sb.append("<tr><td></td><td>No PvP kills yet.</td><td></td></tr>");
-		}
-		catch (Exception e)
-		{
-			_log.warn("NyxBoard: could not read the PvP ranking", e);
+		final List<NyxStore.PvpRank> ranks = NyxStore.pvpRanking(20);
+		if (ranks == null)
 			sb.append("<tr><td></td><td>The ranking is not available right now.</td><td></td></tr>");
-		}
-		finally
-		{
-			L2DatabaseFactory.close(con);
-		}
+		else if (ranks.isEmpty())
+			sb.append("<tr><td></td><td>No PvP kills yet.</td><td></td></tr>");
+		else
+			for (int i = 0; i < ranks.size(); i++)
+				sb.append("<tr><td>").append(i + 1).append("</td><td>").append(ranks.get(i).name())
+						.append("</td><td>").append(ranks.get(i).pvpKills()).append("</td></tr>");
 		sb.append("</table>");
 		sb.append(footer());
 		return sb.toString();
 	}
 
+	static int parsePath(String value)
+	{
+		return Math.min(NyxClassPath.PATHS.length - 1, parsePage(value) - 1);
+	}
+	
+	private static String pointsLine(L2Player player)
+	{
+		final int total = NyxClassPath.totalPoints(player.getLevel());
+		final int left = total - NyxClassPath.of(player).spent();
+		return "Remaining points: <font color=\"LEVEL\">" + Math.max(0, left) + "</font> of " + total + "<br>";
+	}
+	
+	private static String classPathIndex(L2Player player)
+	{
+		final StringBuilder sb = new StringBuilder(2048);
+		sb.append(header("Class Path"));
+		sb.append(pointsLine(player));
+		sb.append("<br><table width=560><tr>");
+		for (int i = 0; i < NyxClassPath.PATHS.length; i++)
+			sb.append(tab(NyxClassPath.PATHS[i].name, "_bbsnyx;cp;" + (i + 1)));
+		sb.append("</tr></table><br>");
+		sb.append("You get ").append(NyxClassPath.POINTS_PER_LEVEL).append(" path points for every level after ")
+				.append(NyxClassPath.START_LEVEL).append(". Spend them in the four paths;<br1>");
+		sb.append("you can combine paths, but not the left and the right side of the same path.");
+		sb.append(footer());
+		return sb.toString();
+	}
+	
+	private static String nodeButton(L2Player player, int path, int node, int width)
+	{
+		final NyxClassPath.Node n = NyxClassPath.PATHS[path].nodes[node];
+		final int pts = NyxClassPath.of(player).get(path, node);
+		final String color = pts > 0 ? "00FF66" : "A0A0A0";
+		return "<td align=center width=" + width + "><font color=\"" + color + "\">" + pts + "/" + n.max + "</font><br1>"
+				+ "<button value=\"" + n.label + "\" action=\"bypass _bbsnyx;cpadd;" + (path + 1) + ";" + (node + 1)
+				+ "\" width=" + (width - 6) + " height=22 back=\"L2UI_ct1.button_df\" fore=\"L2UI_ct1.button_df\"></td>";
+	}
+	
+	private static String classPath(L2Player player, int path, String message)
+	{
+		final NyxClassPath.Path p = NyxClassPath.PATHS[path];
+		final StringBuilder sb = new StringBuilder(8192);
+		sb.append(header(p.name + " Path"));
+		sb.append(pointsLine(player));
+		if (message != null)
+			sb.append("<font color=\"FF9955\">").append(message).append("</font><br>");
+		sb.append("<br><table width=720>");
+		sb.append("<tr>").append(nodeButton(player, path, 0, 720)).append("</tr></table>");
+		sb.append("<table width=720><tr>").append(nodeButton(player, path, 1, 360)).append(nodeButton(player, path, 2, 360))
+				.append("</tr></table>");
+		sb.append("<table width=720><tr>");
+		for (int node = 3; node <= 6; node++)
+			sb.append(nodeButton(player, path, node, 180));
+		sb.append("</tr></table><table width=720><tr>");
+		for (int node = 7; node < NyxClassPath.NODES; node++)
+			sb.append(nodeButton(player, path, node, 90));
+		sb.append("</tr></table><br>");
+		sb.append("<table width=600 bgcolor=000000>");
+		for (int node = 7; node < NyxClassPath.NODES; node++)
+			sb.append("<tr><td width=160><font color=\"LEVEL\">").append(p.nodes[node].label).append("</font></td><td>")
+					.append(p.nodes[node].description).append("</td></tr>");
+		sb.append("</table><br><table width=400><tr>");
+		sb.append(tab("Clear Path", "_bbsnyx;cpclear;" + (path + 1)));
+		sb.append(tab("All Paths", "_bbsnyx;cp"));
+		sb.append("</tr></table>");
+		sb.append(footer());
+		return sb.toString();
+	}
+	
 	public static NyxBoardManager getInstance()
 	{
 		return SingletonHolder._instance;

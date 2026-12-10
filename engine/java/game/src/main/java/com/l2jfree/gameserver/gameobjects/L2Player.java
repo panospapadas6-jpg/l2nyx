@@ -10892,6 +10892,8 @@ public final class L2Player extends L2Playable
 	 */
 	public void deleteMe()
 	{
+		// L2Nyx: forget the cached Class Path of the player who leaves
+		com.l2jfree.gameserver.model.nyx.NyxClassPath.onLogout(this);
 		final HashSet<L2Zone> before = getZonesPlayerIn();
 		
 		if (getOnlineState() == ONLINE_STATE_DELETED || !_deleteStarted.compareAndSet(false, true))

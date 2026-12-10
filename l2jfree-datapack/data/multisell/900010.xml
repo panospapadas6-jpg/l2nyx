@@ -2,7 +2,7 @@
 <list xmlns="http://www.l2jfree.com"
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:schemaLocation="http://www.l2jfree.com ../templates/exchange.xsd">
-  <!-- L2Nyx: Mysterious Merchant - Weapons (Dynasty) -->
+  <!-- L2Nyx: Mysterious Merchant - Weapons: Dynasty, Vesper, Titanium, Dread (price = the whole upgrade chain) -->
   <!-- Dynasty Sword -->
   <item id="1">
     <ingredient id="4357" count="400"/>
@@ -110,5 +110,365 @@
     <ingredient id="4357" count="400"/>
     <ingredient id="4355" count="150"/>
     <production id="10119" count="1"/>
+  </item>
+  <!-- Vesper Cutter -->
+  <item id="19">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13457" count="1"/>
+  </item>
+  <!-- Vesper Slasher -->
+  <item id="20">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13458" count="1"/>
+  </item>
+  <!-- Vesper Buster -->
+  <item id="21">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13459" count="1"/>
+  </item>
+  <!-- Vesper Thrower -->
+  <item id="22">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13467" count="1"/>
+  </item>
+  <!-- Vesper Shaper -->
+  <item id="23">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13460" count="1"/>
+  </item>
+  <!-- Vesper Stormer -->
+  <item id="24">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13462" count="1"/>
+  </item>
+  <!-- Vesper Avenger -->
+  <item id="25">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13463" count="1"/>
+  </item>
+  <!-- Vesper Caster -->
+  <item id="26">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13465" count="1"/>
+  </item>
+  <!-- Vesper Fighter -->
+  <item id="27">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13461" count="1"/>
+  </item>
+  <!-- Vesper Dual Sword -->
+  <item id="28">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="52" count="1"/>
+  </item>
+  <!-- Vesper Singer -->
+  <item id="29">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13466" count="1"/>
+  </item>
+  <!-- Vesper Retributer -->
+  <item id="30">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13464" count="1"/>
+  </item>
+  <!-- Vesper Pincer -->
+  <item id="31">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13468" count="1"/>
+  </item>
+  <!-- Vesper Nagan -->
+  <item id="32">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13470" count="1"/>
+  </item>
+  <!-- Vesper Sheutjeh -->
+  <item id="33">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13469" count="1"/>
+  </item>
+  <!-- Vesper Dual Daggers -->
+  <item id="34">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13884" count="1"/>
+  </item>
+  <!-- Vesper Shield -->
+  <item id="35">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="13471" count="1"/>
+  </item>
+  <!-- Vesper Sigil -->
+  <item id="36">
+    <ingredient id="4357" count="4400"/>
+    <ingredient id="4355" count="2150"/>
+    <production id="12813" count="1"/>
+  </item>
+  <!-- Titanium Cutter -->
+  <item id="37">
+    <ingredient id="4357" count="12400"/>
+    <ingredient id="4355" count="6150"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80177" count="1"/>
+  </item>
+  <!-- Titanium Destroyer -->
+  <item id="38">
+    <ingredient id="4357" count="12400"/>
+    <ingredient id="4355" count="6150"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80181" count="1"/>
+  </item>
+  <!-- Titanium Phantom -->
+  <item id="39">
+    <ingredient id="4357" count="12400"/>
+    <ingredient id="4355" count="6150"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80186" count="1"/>
+  </item>
+  <!-- Titanium Hawk -->
+  <item id="40">
+    <ingredient id="4357" count="12400"/>
+    <ingredient id="4355" count="6150"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80187" count="1"/>
+  </item>
+  <!-- Titanium Dagger -->
+  <item id="41">
+    <ingredient id="4357" count="12400"/>
+    <ingredient id="4355" count="6150"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80178" count="1"/>
+  </item>
+  <!-- Titanium Spear -->
+  <item id="42">
+    <ingredient id="4357" count="12400"/>
+    <ingredient id="4355" count="6150"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80183" count="1"/>
+  </item>
+  <!-- Titanium Hammer -->
+  <item id="43">
+    <ingredient id="4357" count="12400"/>
+    <ingredient id="4355" count="6150"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80179" count="1"/>
+  </item>
+  <!-- Titanium Baton -->
+  <item id="44">
+    <ingredient id="4357" count="12400"/>
+    <ingredient id="4355" count="6150"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80184" count="1"/>
+  </item>
+  <!-- Titanium Knuckles -->
+  <item id="45">
+    <ingredient id="4357" count="12400"/>
+    <ingredient id="4355" count="6150"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80182" count="1"/>
+  </item>
+  <!-- Titanium Blades -->
+  <item id="46">
+    <ingredient id="4357" count="12400"/>
+    <ingredient id="4355" count="6150"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80176" count="1"/>
+  </item>
+  <!-- Titanium Cane -->
+  <item id="47">
+    <ingredient id="4357" count="12400"/>
+    <ingredient id="4355" count="6150"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80185" count="1"/>
+  </item>
+  <!-- Titanium Maul -->
+  <item id="48">
+    <ingredient id="4357" count="12400"/>
+    <ingredient id="4355" count="6150"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80180" count="1"/>
+  </item>
+  <!-- Titanium Saber -->
+  <item id="49">
+    <ingredient id="4357" count="12400"/>
+    <ingredient id="4355" count="6150"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80188" count="1"/>
+  </item>
+  <!-- Titanium Charger -->
+  <item id="50">
+    <ingredient id="4357" count="12400"/>
+    <ingredient id="4355" count="6150"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80189" count="1"/>
+  </item>
+  <!-- Titanium Raven -->
+  <item id="51">
+    <ingredient id="4357" count="12400"/>
+    <ingredient id="4355" count="6150"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80190" count="1"/>
+  </item>
+  <!-- Titanium Razors -->
+  <item id="52">
+    <ingredient id="4357" count="12400"/>
+    <ingredient id="4355" count="6150"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80175" count="1"/>
+  </item>
+  <!-- Titanium Shield -->
+  <item id="53">
+    <ingredient id="4357" count="12400"/>
+    <ingredient id="4355" count="6150"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80232" count="1"/>
+  </item>
+  <!-- Titanium Sigil -->
+  <item id="54">
+    <ingredient id="4357" count="12400"/>
+    <ingredient id="4355" count="6150"/>
+    <ingredient id="4356" count="5"/>
+    <production id="80230" count="1"/>
+  </item>
+  <!-- Dread Slayer -->
+  <item id="55">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90000" count="1"/>
+  </item>
+  <!-- Dread Zanbato -->
+  <item id="56">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90003" count="1"/>
+  </item>
+  <!-- Dread Banshee -->
+  <item id="57">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90002" count="1"/>
+  </item>
+  <!-- Dread Shot -->
+  <item id="58">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90008" count="1"/>
+  </item>
+  <!-- Dread Talon -->
+  <item id="59">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90001" count="1"/>
+  </item>
+  <!-- Dread Lance -->
+  <item id="60">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90004" count="1"/>
+  </item>
+  <!-- Dread Crusher -->
+  <item id="61">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90005" count="1"/>
+  </item>
+  <!-- Dread Scepter -->
+  <item id="62">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90007" count="1"/>
+  </item>
+  <!-- Dread Claws -->
+  <item id="63">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90006" count="1"/>
+  </item>
+  <!-- Dread Sins -->
+  <item id="64">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90014" count="1"/>
+  </item>
+  <!-- Dread Staff -->
+  <item id="65">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90010" count="1"/>
+  </item>
+  <!-- Dread Warmace -->
+  <item id="66">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90009" count="1"/>
+  </item>
+  <!-- Dread Rapier -->
+  <item id="67">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90011" count="1"/>
+  </item>
+  <!-- Dread Nagan -->
+  <item id="68">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90012" count="1"/>
+  </item>
+  <!-- Dread Bowgun -->
+  <item id="69">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90013" count="1"/>
+  </item>
+  <!-- Dread Twisters -->
+  <item id="70">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90017" count="1"/>
+  </item>
+  <!-- Dread Shield -->
+  <item id="71">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90015" count="1"/>
+  </item>
+  <!-- Dread Sigil -->
+  <item id="72">
+    <ingredient id="4357" count="27400"/>
+    <ingredient id="4355" count="14150"/>
+    <ingredient id="4356" count="20"/>
+    <production id="90016" count="1"/>
   </item>
 </list>
