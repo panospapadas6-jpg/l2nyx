@@ -29,9 +29,12 @@ public final class SubClass
 			? Config.ALT_MAX_SUBCLASS_LEVEL : Experience.MAX_LEVEL - 1;
 	
 	private ClassId _class;
-	private long _exp = Experience.LEVEL[40];
+	/** L2Nyx: the level a new subclass starts at (40 on retail, L2NyxSubclassStartLevel). */
+	private static final byte START_LEVEL = (byte)Math.max(40, Math.min(Config.L2NYX_SUBCLASS_START_LEVEL, _maxLevel));
+	
+	private long _exp = Experience.LEVEL[START_LEVEL];
 	private int _sp = 0;
-	private byte _level = 40;
+	private byte _level = START_LEVEL;
 	private int _classIndex = 1;
 	
 	public SubClass(int classId, long exp, int sp, byte level, int classIndex)
@@ -113,8 +116,8 @@ public final class SubClass
 	{
 		if (levelValue > _maxLevel)
 			levelValue = _maxLevel;
-		else if (levelValue < 40)
-			levelValue = 40;
+		else if (levelValue < START_LEVEL)
+			levelValue = START_LEVEL;
 		
 		_level = levelValue;
 	}
@@ -130,7 +133,7 @@ public final class SubClass
 	
 	public void decLevel()
 	{
-		if (getLevel() == 40)
+		if (getLevel() == START_LEVEL)
 			return;
 		
 		_level--;

@@ -9686,7 +9686,7 @@ public final class L2Player extends L2Playable
 			
 			for (L2SkillLearn skillInfo : skillTree)
 			{
-				if (skillInfo.getMinLevel() <= 40)
+				if (skillInfo.getMinLevel() <= newClass.getLevel()) // L2Nyx: the start level, 40 on retail
 				{
 					final L2Skill prevSkill = skills.get(skillInfo.getId());
 					final L2Skill newSkill = SkillTable.getInstance().getInfo(skillInfo.getId(), skillInfo.getLevel());

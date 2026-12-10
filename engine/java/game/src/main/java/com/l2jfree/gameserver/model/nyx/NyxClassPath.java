@@ -37,8 +37,8 @@ import com.l2jfree.gameserver.persistence.NyxStore;
  */
 public final class NyxClassPath
 {
-	/** Path points start after this level: level 85 gives 12 points. */
-	public static final int START_LEVEL = 79;
+	/** Path points start after this level: level 91 gives 12 points, level 95 gives 20. */
+	public static final int START_LEVEL = 85;
 	/** Points each level gives. */
 	public static final int POINTS_PER_LEVEL = 2;
 	/** Most points a normal node takes. */

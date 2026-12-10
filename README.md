@@ -61,6 +61,16 @@ Lineage 2 **Gracia Final (CT2.3)** PvP server, σε στυλ «Pride» (σαν �
 - Inventory 170 θέσεων, πολλά εκατομμύρια adena στους παίκτες (υψηλά adena rates)
 - Custom εφέ πάνω από τα NPC με το logo του server (αετός «L2MORPHEUS»), για το L2Nyx θα γίνει δικό μας logo
 
+### Απόφαση του Panos (11/12)
+- Κανένα τέρας δεν ρίχνει Adena (βγήκαν όλα τα Adena από τα drops)
+- Όλοι ξεκινούν στο level 85, και οι subclasses επίσης· το max level είναι 95
+- Class Path: 2 πόντοι για κάθε level μετά το 85 (20 πόντοι στο 95)
+
+### Farm mobs του Morpheus (screenshots Shot429–459)
+- Δύο ζώνες: Cemetery (Mantalisk, Cadaverus Image, Pus Boomer, Gloom Wraith, Zerg Infester, Dread Knight, Roaming Guardian, Ritual Muertos, Carbuncle) και σπηλιά (Forsaken Doll, Doomed Servant, Alligator, Slither, Vile Alligator)
+- Respawn 100–250 sec (Vile Alligator 6.7 λεπτά), HP 10k–377k, όλα χωρίς Adena
+- Drops: Silver και Blue Eva (100%), ores (Iron, Silver, Damascus, Meteoric, Chrysolite, Titanium), Festival Adena 6–10%, Farm Chest Box 1–2%, Gold 1–2%, Crystal Scroll S 50%, Top LS 84 20%, Blessed Scroll S 4%, Elemental Stones 4%, Forgotten Skills 3%, Dynasty/Vesper όπλα +14..+25 ~1%, Essence of Pride, Vesper Essence, σπάνια (0.1%): Rare Jewels, Relic Boss Jewels, Titanium Armors, Dread Bane
+
 ### Νέα screenshots του Morpheus (11/12, Shot338–425)
 - **Rates του Morpheus** (Community Board → Region): XP 9300, SP 3000, Adena 5500, Drop 1, Spoil 1, Party XP 1.75. 221 παίκτες online
 - **Community Board (Alt+B):** καρτέλες Top, Favorite, Region (rates, λίστα online παικτών με σελίδες), Clan, Events, Auction Seller, Class Path

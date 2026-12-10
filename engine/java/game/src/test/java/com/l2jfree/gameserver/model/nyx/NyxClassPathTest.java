@@ -22,12 +22,13 @@ import org.junit.jupiter.api.Test;
 class NyxClassPathTest
 {
 	@Test
-	@DisplayName("two points for every level after 79")
+	@DisplayName("two points for every level after 85")
 	void pointsByLevel()
 	{
 		assertThat(NyxClassPath.totalPoints(70)).isZero();
-		assertThat(NyxClassPath.totalPoints(79)).isZero();
-		assertThat(NyxClassPath.totalPoints(85)).isEqualTo(12);
+		assertThat(NyxClassPath.totalPoints(85)).isZero();
+		assertThat(NyxClassPath.totalPoints(91)).isEqualTo(12);
+		assertThat(NyxClassPath.totalPoints(95)).isEqualTo(20);
 	}
 	
 	@Test
@@ -50,16 +51,16 @@ class NyxClassPathTest
 	void rules()
 	{
 		NyxClassPath.Points p = new NyxClassPath.Points();
-		assertThat(p.cannotAdd(0, 1, 85)).contains("first");
-		assertThat(p.cannotAdd(0, 0, 79)).contains("no path points");
-		assertThat(p.cannotAdd(0, 0, 85)).isNull();
+		assertThat(p.cannotAdd(0, 1, 95)).contains("first");
+		assertThat(p.cannotAdd(0, 0, 85)).contains("no path points");
+		assertThat(p.cannotAdd(0, 0, 95)).isNull();
 		p.add(0, 0);
 		p.add(0, 1);
-		assertThat(p.cannotAdd(0, 2, 85)).contains("left and the right");
-		assertThat(p.cannotAdd(1, 0, 85)).isNull();
+		assertThat(p.cannotAdd(0, 2, 95)).contains("left and the right");
+		assertThat(p.cannotAdd(1, 0, 95)).isNull();
 		p.add(0, 1);
 		p.add(0, 1);
-		assertThat(p.cannotAdd(0, 1, 85)).contains("maximum");
+		assertThat(p.cannotAdd(0, 1, 95)).contains("maximum");
 		p.clear(0);
 		assertThat(p.spent()).isZero();
 	}

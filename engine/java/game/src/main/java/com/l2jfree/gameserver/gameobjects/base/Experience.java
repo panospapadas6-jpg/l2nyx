@@ -61,11 +61,21 @@ public class Experience
 			11844000000L, //level 83
 			15472800000L, //level 84
 			19827360000L, //level 85
-			25314000000L };
+			25314000000L, //level 86 (L2Nyx: levels 86-95 are custom, 96 is the first unreachable one)
+			32900000000L, //level 87
+			42800000000L, //level 88
+			55600000000L, //level 89
+			72300000000L, //level 90
+			94000000000L, //level 91
+			122200000000L, //level 92
+			158900000000L, //level 93
+			206600000000L, //level 94
+			268600000000L, //level 95
+			349200000000L }; //level 96, unreachable
 	
 	/**
 	 * This is the first UNREACHABLE level.<BR>
 	 * ex: If you want a max at 85 & 100.00%, you have to put 86.<BR><BR>
 	 */
-	public final static byte MAX_LEVEL = 86;
+	public final static byte MAX_LEVEL = 96;
 }
