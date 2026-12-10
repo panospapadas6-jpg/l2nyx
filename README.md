@@ -1,0 +1,57 @@
+# L2Nyx
+
+Lineage 2 **Gracia Final (CT2.3)** PvP server, σε στυλ «Pride» (σαν τον L2Morpheus).
+
+## Πλάνο
+
+| # | Στάδιο | Κατάσταση |
+|---|--------|-----------|
+| 1 | Βάση: επιλογή και τεστ ενός Gracia Final source | ⏳ σε εξέλιξη |
+| 2 | Test server στο PC (Java + MariaDB), login με τον client | ⬜ |
+| 3 | Βασικά: rates, level cap, buffer με schemes, shops, Community Board | ⬜ |
+| 4 | Progression: Advanced Items merchant (upgrade), custom set Nyx, instances με PvP requirement | ⬜ |
+| 5 | Extras: Dress Me, events, ranking, donation coins, account lock | ⬜ |
+| 6 | Client patch: system, custom items στα .dat, login screen / logo L2Nyx | ⬜ |
+| 7 | Άνοιγμα: VPS, website, Discord, anti-bot | ⬜ |
+
+## Features-στόχος (από ανάλυση του L2Morpheus)
+
+### Γενικά
+- PvP server, Gracia Final
+- Level cap πάνω από 85 (Morpheus: 91), ενισχυμένα stats
+- Max 2 παράθυρα ανά παίκτη (box limit)
+- Account lock (κλείδωμα λογαριασμού για ασφάλεια)
+- Items που λήγουν (limited-time items)
+
+### Community Board (Alt+B)
+- Dress Me (αλλαγή εμφάνισης χωρίς αλλαγή stats)
+- Raid Info (status των bosses)
+- Clan Info
+- User Commands
+- Donation Coins
+- Auction Seller
+- Class Path
+- Events
+
+### NPC
+- **Buffer (Cat Prophet):** Heal, Dispel, General Buffs 1/2, Dances, Songs, Resists, Summon Buffs, Special, προσωπικά schemes, έτοιμα πακέτα Fighter / Evasion / Shield / Mage, όριο buffs ανά class
+- **Advanced Items merchant (Mysterious Merchant):**
+  - Weapons / Armors / Jewelry / Accessory / Bracer-Belt / Scrolls / Consumables / Misc / Forgotten Books
+  - Σειρά: Dynasty → Vesper → Titanium → Dread → custom set (Morpheus: «Morpheus»)
+  - Upgrade σε καλύτερο item κρατώντας το 1/2 του enchant
+  - Πώληση πίσω για το 1/3 των υλικών
+  - Epic items μόνο από drop, ξεχωριστά PvE όπλα
+- Special Craft Blacksmith, Magic Trader, Transformation Wizard, Wedding Manager, Grand Olympiad Manager
+
+### Custom instances που κλειδώνουν με PvP
+| Instance | Party | Διάρκεια | Reuse | Απαιτήσεις |
+|----------|-------|----------|-------|------------|
+| Kamaloka (beginner) | 3 | 40 λεπτά | 24 ώρες | Lvl 88 + 200 PvP |
+| DVC Invasion | 7 | χωρίς όριο | 36 ώρες | Lvl 91 + 750 PvP |
+
+Η βασική ιδέα: η πρόοδος στο PvE απαιτεί PvP, άρα ο κόσμος πολεμάει συνέχεια.
+
+### Client
+- Custom γραφικά από community packs (armors, όπλα, cloaks, costumes, mounts, εφέ)
+- Πειραγμένα .dat: armorgrp, weapongrp, etcitemgrp, npcgrp, itemname, skillgrp, skillname
+- Custom interface: damage στην οθόνη, radar map, αναλυτικά εικονίδια, extra inventory slots
