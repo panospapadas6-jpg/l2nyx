@@ -20,7 +20,8 @@
 name: l2nyx
 
 x-server: &server
-  image: ${L2JFREE_IMAGE:-ghcr.io/panospapadas6-jpg/l2nyx:edge}
+  image: ${L2JFREE_IMAGE:-l2nyx:local}
+  pull_policy: never
   read_only: true
   cap_drop: [ALL]
   security_opt: ["no-new-privileges:true"]

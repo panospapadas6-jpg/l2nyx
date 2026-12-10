@@ -1,0 +1,67 @@
+# syntax=docker/dockerfile:1
+# L2Nyx: builds the server from source on this PC, then the same runtime image as CI.
+
+FROM eclipse-temurin:25-jdk AS build
+RUN apt-get update && apt-get install -y --no-install-recommends unzip && rm -rf /var/lib/apt/lists/*
+WORKDIR /src
+COPY l2nyx-src.zip /tmp/l2nyx-src.zip
+RUN unzip -q /tmp/l2nyx-src.zip -d /src && chmod +x mvnw
+RUN --mount=type=cache,target=/root/.m2 ./mvnw -B -ntp -DskipTests -Dmaven.javadoc.skip=true install
+RUN mkdir /dist && unzip -q engine/java/platform/target/l2jfree-platform-*-dist.zip -d /dist && test -f /dist/l2jfree/config/server.properties
+
+FROM debian:trixie-20261005-slim@sha256:a29215f6a35e51e22adffa17f89e9d2ef06214e64a2bad10d765c46aea49f11f AS jre
+
+ARG TARGETARCH
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl \
+ && rm -rf /var/lib/apt/lists/*
+RUN set -eu; \
+    case "$TARGETARCH" in \
+      amd64) arch=x64; checksum=1731a34baadec5479258ea0202e4d5d865d2efeee60cb0c7d7eb056fe96ca219 ;; \
+      arm64) arch=aarch64; checksum=34828cbb93ed31c281c84ecb31ddab655d11a802f263c1fc019d42e9e0230fed ;; \
+      *) echo "Unsupported architecture: $TARGETARCH" >&2; exit 1 ;; \
+    esac; \
+    curl -fsSL "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.4.1%2B1/OpenJDK25U-jre_${arch}_linux_hotspot_25.0.4.1_1.tar.gz" -o /tmp/jre.tar.gz; \
+    echo "$checksum  /tmp/jre.tar.gz" | sha256sum -c -; \
+    mkdir -p /opt/jre; tar -xzf /tmp/jre.tar.gz -C /opt/jre --strip-components=1
+
+FROM debian:trixie-20261005-slim@sha256:a29215f6a35e51e22adffa17f89e9d2ef06214e64a2bad10d765c46aea49f11f
+
+# The registry links the package to this repository from this label.
+LABEL org.opencontainers.image.source="https://github.com/panospapadas6-jpg/l2nyx"
+
+# JRE native dependencies and the scripts' shell; utility commands come from coreutils.
+# Security updates published for this Debian release are applied here. The base snapshot stays pinned.
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends ca-certificates libstdc++6 zlib1g \
+ && apt-get upgrade -y --no-install-recommends \
+ && rm -rf /var/lib/apt/lists/* \
+ && groupadd --gid 10001 l2jfree \
+ && useradd --system --uid 10001 --gid 10001 --home-dir /var/lib/l2jfree --shell /usr/sbin/nologin l2jfree \
+ && install -d -o 10001 -g 10001 -m 0750 /var/lib/l2jfree /var/lib/l2jfree/log /var/lib/l2jfree/work \
+ && install -d -o 10001 -g 10001 -m 0755 /var/lib/l2jfree/config /var/lib/l2jfree/secrets /var/lib/l2jfree/secrets-db /var/lib/l2jfree/aot
+
+COPY --from=jre /opt/jre /opt/jre
+COPY --from=build /dist/l2jfree /opt/l2jfree
+COPY --from=build --chmod=0755 /src/deploy/image/bin/ /opt/l2jfree/bin/
+
+# The world reads the datapack and the catalog from the read-only tree, so the
+# two path keys of the shipped defaults name it. An operator can still override
+# them. The build fails when a key is missing from the defaults.
+RUN set -eu; \
+    cd /opt/l2jfree; \
+    if [ ! -f l2jfree-platform.jar ]; then \
+        set -- l2jfree-platform-*.jar; \
+        [ "$#" -eq 1 ] && [ -f "$1" ] && mv "$1" l2jfree-platform.jar; \
+    fi; \
+    test -f l2jfree-platform.jar; \
+    sed -i -E 's|^DatapackRoot[[:space:]]*=.*|DatapackRoot = /opt/l2jfree|; s|^CatalogDirectory[[:space:]]*=.*|CatalogDirectory = /opt/l2jfree/catalog|' config/server.properties; \
+    grep -qx 'DatapackRoot = /opt/l2jfree' config/server.properties; \
+    grep -qx 'CatalogDirectory = /opt/l2jfree/catalog' config/server.properties
+
+ENV JAVA_HOME=/opt/jre \
+    PATH=/opt/jre/bin:/usr/local/sbin:/usr/local/bin:/usr/bin
+
+USER 10001:10001
+WORKDIR /var/lib/l2jfree/work
+EXPOSE 2106 7777
+ENTRYPOINT ["/opt/l2jfree/bin/entrypoint"]

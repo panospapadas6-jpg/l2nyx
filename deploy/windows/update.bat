@@ -1,7 +1,8 @@
 @echo off
 title L2Nyx - Update
 cd /d "%~dp0"
-echo Katebazei thn teleutaia ekdosh tou L2Nyx...
-docker compose pull server secrets
-docker compose up -d --wait --wait-timeout 900
+call build.bat
+if errorlevel 1 (pause & exit /b 1)
+docker compose up -d --wait --wait-timeout 900 > start-log.txt 2>&1
+docker compose ps
 pause
