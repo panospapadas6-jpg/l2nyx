@@ -64,6 +64,14 @@ Lineage 2 **Gracia Final (CT2.3)** PvP server, σε στυλ «Pride» (σαν �
   ~92M XP, drop 100% Silver (10–80) και 100% Blue Eva (10–50), πάρτι που φαρμάρουν μαζί
 - **Shift+click σε mob**: παράθυρο με stats, rates και drop list του mob
 
+### Auto Farm και events (από τα screenshots του Morpheus, 10/12)
+- **Auto farm panel**: Status (Running/Stop/Refresh/Reset, χρόνος που απομένει, π.χ. 16 ώρες), Behavior (Auto Attack,
+  Party Target/assist, Movement, Target Filter), AutoPots (CP/HP/R.Cake με %), Targeting (Off/Assist/Close/Near/Far),
+  AutoSkill (8 θέσεις για skills)
+- **Event Engine**: Team vs Team σε διάφορα μέρη (π.χ. Ruins of Despair), εγγραφή σε NPC στο Hunter's Village,
+  **διπλά PvP** όσο τρέχει το event, ανακοινώσεις στο chat και tab Events στο Community Board
+- Κι άλλα custom mobs στο farm zone (π.χ. Oblivion Knight lv92)
+
 ### Custom instances που κλειδώνουν με PvP
 | Instance | Party | Διάρκεια | Reuse | Απαιτήσεις |
 |----------|-------|----------|-------|------------|
