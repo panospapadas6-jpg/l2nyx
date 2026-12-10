@@ -23,6 +23,7 @@ import com.l2jfree.gameserver.communitybbs.Manager.RegionBBSManager.PlayerStateO
 import com.l2jfree.gameserver.datatables.GmListTable;
 import com.l2jfree.gameserver.datatables.SkillTable;
 import com.l2jfree.gameserver.gameobjects.L2Player;
+import com.l2jfree.gameserver.handler.items.NyxBook;
 import com.l2jfree.gameserver.gameobjects.instance.L2ClassMasterInstance;
 import com.l2jfree.gameserver.gameobjects.itemcontainer.Inventory;
 import com.l2jfree.gameserver.handler.AdminCommandHandler;
@@ -165,6 +166,9 @@ public class EnterWorld extends L2ClientPacket
 		
 		sendPacket(new SSQInfo());
 		sendPacket(new UserInfo(activeChar));
+		// L2Nyx: every character carries the Nyx Book
+		if (activeChar.getInventory().getItemByItemId(NyxBook.NYX_BOOK) == null)
+			activeChar.addItem("NyxBook", NyxBook.NYX_BOOK, 1, null, false);
 		sendPacket(new ItemList(activeChar, false));
 		activeChar.getMacroses().sendUpdate();
 		sendPacket(new ShortCutInit(activeChar));

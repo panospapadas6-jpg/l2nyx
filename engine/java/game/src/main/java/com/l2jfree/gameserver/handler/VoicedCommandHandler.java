@@ -22,6 +22,7 @@ import com.l2jfree.gameserver.handler.voicedcommands.Banking;
 import com.l2jfree.gameserver.handler.voicedcommands.CastleDoors;
 import com.l2jfree.gameserver.handler.voicedcommands.Hellbound;
 import com.l2jfree.gameserver.handler.voicedcommands.Mail;
+import com.l2jfree.gameserver.handler.voicedcommands.NyxMenu;
 import com.l2jfree.gameserver.handler.voicedcommands.Offline;
 import com.l2jfree.gameserver.handler.voicedcommands.Report;
 import com.l2jfree.gameserver.handler.voicedcommands.VersionInfo;
@@ -48,6 +49,7 @@ public final class VoicedCommandHandler extends HandlerRegistry<String, IVoicedC
 		registerVoicedCommandHandler(new CastleDoors());
 		registerVoicedCommandHandler(new Hellbound());
 		registerVoicedCommandHandler(new Mail());
+		registerVoicedCommandHandler(new NyxMenu());
 		registerVoicedCommandHandler(new Offline());
 		registerVoicedCommandHandler(new Report());
 		registerVoicedCommandHandler(new VersionInfo());
