@@ -2,12 +2,18 @@
 
 Lineage 2 **Gracia Final (CT2.3)** PvP server, σε στυλ «Pride» (σαν τον L2Morpheus).
 
+## Πώς είναι στημένο
+
+- **Βάση:** L2JFree 3.3.2, Gracia Final, protocol 83–87, Java 25, PostgreSQL. Η πηγή και το commit της είναι στο αρχείο `UPSTREAM`.
+- **Build:** κάθε push στο `main` κάνει compile και tests στο GitHub Actions και βγάζει Docker image στο `ghcr.io/panospapadas6-jpg/l2nyx:edge`.
+- **Εκκίνηση:** `cd deploy` και μετά `docker compose up -d --wait` (login 2106, game 7777).
+
 ## Πλάνο
 
 | # | Στάδιο | Κατάσταση |
 |---|--------|-----------|
-| 1 | Βάση: επιλογή και τεστ ενός Gracia Final source | ⏳ σε εξέλιξη |
-| 2 | Test server στο PC (Java + MariaDB), login με τον client | ⬜ |
+| 1 | Βάση: επιλογή και τεστ ενός Gracia Final source | ✅ L2JFree 3.3.2 ([l2go/l2jfree](https://github.com/l2go/l2jfree)), build και εκκίνηση πέτυχαν |
+| 2 | Test server στο PC (Docker Desktop + PostgreSQL), login με τον client | ⏳ επόμενο |
 | 3 | Βασικά: rates, level cap, buffer με schemes, shops, Community Board | ⬜ |
 | 4 | Progression: Advanced Items merchant (upgrade), custom set Nyx, instances με PvP requirement | ⬜ |
 | 5 | Extras: Dress Me, events, ranking, donation coins, account lock | ⬜ |
