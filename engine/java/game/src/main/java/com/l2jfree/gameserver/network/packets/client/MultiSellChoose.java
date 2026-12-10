@@ -25,6 +25,7 @@ import com.l2jfree.gameserver.datatables.MultisellTable.MultiSellEntry;
 import com.l2jfree.gameserver.datatables.MultisellTable.MultiSellIngredient;
 import com.l2jfree.gameserver.datatables.MultisellTable.MultiSellListContainer;
 import com.l2jfree.gameserver.gameobjects.L2Npc;
+import com.l2jfree.gameserver.model.zone.L2Zone;
 import com.l2jfree.gameserver.gameobjects.L2Player;
 import com.l2jfree.gameserver.gameobjects.NpcCastle;
 import com.l2jfree.gameserver.gameobjects.itemcontainer.PlayerInventory;
@@ -139,7 +140,10 @@ public final class MultiSellChoose extends L2ClientPacket
 		if (list != null)
 		{
 			L2Npc target = player.getTarget(L2Npc.class);
-			if (!player.isGM()
+			// L2Nyx: a list the Nyx Book opened may be used anywhere in a town, with no NPC.
+			final boolean fromNyxBook =
+					player.getNyxBookMultisell() == _listId && player.isInsideZone(L2Zone.FLAG_PEACE);
+			if (!player.isGM() && !fromNyxBook
 					&& (target == null || !list.checkNpcId(target.getNpcId()) || !target.canInteract(player)))
 				return;
 			

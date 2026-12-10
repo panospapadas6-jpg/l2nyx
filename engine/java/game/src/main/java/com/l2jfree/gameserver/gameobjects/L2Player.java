@@ -11869,6 +11869,19 @@ public final class L2Player extends L2Playable
 		return _clientRevision;
 	}
 	
+	/** L2Nyx: the multisell list the Nyx Book opened last; 0 when none. */
+	private volatile int _nyxBookMultisell;
+	
+	public int getNyxBookMultisell()
+	{
+		return _nyxBookMultisell;
+	}
+	
+	public void setNyxBookMultisell(int listId)
+	{
+		_nyxBookMultisell = listId;
+	}
+	
 	public boolean isInJail()
 	{
 		return _inJail;

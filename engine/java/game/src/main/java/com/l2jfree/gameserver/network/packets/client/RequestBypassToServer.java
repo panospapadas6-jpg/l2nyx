@@ -25,6 +25,7 @@ import com.l2jfree.gameserver.gameobjects.L2Player;
 import com.l2jfree.gameserver.gameobjects.ai.CtrlIntention;
 import com.l2jfree.gameserver.gameobjects.instance.L2MerchantSummonInstance;
 import com.l2jfree.gameserver.handler.AdminCommandHandler;
+import com.l2jfree.gameserver.handler.items.NyxBook;
 import com.l2jfree.gameserver.model.L2CharPosition;
 import com.l2jfree.gameserver.model.clan.L2Clan;
 import com.l2jfree.gameserver.model.olympiad.Olympiad;
@@ -183,6 +184,11 @@ public class RequestBypassToServer extends L2ClientPacket
 				activeChar.processQuestEvent(p, "");
 			else
 				activeChar.processQuestEvent(p.substring(0, idx), p.substring(idx).trim());
+		}
+		else if (_command.startsWith(NyxBook.BYPASS_PREFIX))
+		{
+			activeChar.validateBypass(_command);
+			NyxBook.onBypass(activeChar, _command.substring(NyxBook.BYPASS_PREFIX.length()).trim());
 		}
 		else if (_command.startsWith("OlympiadArenaChange"))
 			Olympiad.bypassChangeArena(_command, activeChar);

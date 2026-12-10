@@ -35,6 +35,7 @@ import com.l2jfree.gameserver.handler.items.Harvester;
 import com.l2jfree.gameserver.handler.items.ItemSkills;
 import com.l2jfree.gameserver.handler.items.Maps;
 import com.l2jfree.gameserver.handler.items.MercTicket;
+import com.l2jfree.gameserver.handler.items.NyxBook;
 import com.l2jfree.gameserver.handler.items.PetFood;
 import com.l2jfree.gameserver.handler.items.Potions;
 import com.l2jfree.gameserver.handler.items.Recipes;
@@ -92,6 +93,7 @@ public final class ItemHandler
 		registerItemHandler(new BeastSpiritShot());
 		registerItemHandler(new BlessedSpiritShot());
 		registerItemHandler(new Book());
+		registerItemHandler(new NyxBook());
 		registerItemHandler(new ColorName());
 		registerItemHandler(new DoorKey());
 		registerItemHandler(new Elixir());

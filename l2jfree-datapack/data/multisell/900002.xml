@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns="http://www.l2jfree.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.l2jfree.com ../templates/exchange.xsd">
+  <!-- L2Nyx: Farm Rewards, paid with Silver Shilen (4357) and Blue Eva (4355) from the Nyx farm zone -->
+  <!-- Soulshot (S-grade) x1000 for 20 Silver -->
+  <item id="1">
+    <ingredient id="4357" count="20"/>
+    <production id="1467" count="1000"/>
+  </item>
+  <!-- Blessed Spiritshot (S-grade) x1000 for 40 Silver -->
+  <item id="2">
+    <ingredient id="4357" count="40"/>
+    <production id="3952" count="1000"/>
+  </item>
+  <!-- Greater Healing Potion x20 for 10 Silver -->
+  <item id="3">
+    <ingredient id="4357" count="10"/>
+    <production id="1539" count="20"/>
+  </item>
+  <!-- Mana Potion x20 for 10 Silver -->
+  <item id="4">
+    <ingredient id="4357" count="10"/>
+    <production id="728" count="20"/>
+  </item>
+  <!-- Blessed Scroll: Enchant Weapon (S) for 120 Blue Eva -->
+  <item id="5">
+    <ingredient id="4355" count="120"/>
+    <production id="6577" count="1"/>
+  </item>
+  <!-- Blessed Scroll: Enchant Armor (S) for 60 Blue Eva -->
+  <item id="6">
+    <ingredient id="4355" count="60"/>
+    <production id="6578" count="1"/>
+  </item>
+  <!-- Top-Grade Life Stone: level 80 for 150 Blue Eva -->
+  <item id="7">
+    <ingredient id="4355" count="150"/>
+    <production id="9576" count="1"/>
+  </item>
+  <!-- PvP Token for 25 Blue Eva -->
+  <item id="8">
+    <ingredient id="4355" count="25"/>
+    <production id="4356" count="1"/>
+  </item>
+</list>
