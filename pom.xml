@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+                      http://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<!--
+		This thin root entry point makes `mvn install` work from the repository root,
+		as CI expects. It also configures the aggregate release SBOM goal; application
+		code and module runtime behavior remain owned by the child projects.
+	-->
+	<modelVersion>4.0.0</modelVersion>
+	<groupId>com.l2jfree</groupId>
+	<artifactId>l2jfree-ct2.3-root</artifactId>
+	<version>3.3.2</version>
+	<packaging>pom</packaging>
+	<name>l2jfree-ct2.3 (repository root aggregator)</name>
+	<modules>
+		<module>engine/java</module>
+	</modules>
+	<build>
+		<plugins>
+			<plugin>
+				<groupId>org.cyclonedx</groupId>
+				<artifactId>cyclonedx-maven-plugin</artifactId>
+				<version>2.9.2</version>
+				<configuration>
+					<projectType>application</projectType>
+					<outputFormat>json</outputFormat>
+					<outputName>bom</outputName>
+					<outputDirectory>${project.build.directory}</outputDirectory>
+					<outputReactorProjects>false</outputReactorProjects>
+					<skipAttach>true</skipAttach>
+				</configuration>
+			</plugin>
+		</plugins>
+	</build>
+</project>
