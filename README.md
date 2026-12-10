@@ -57,6 +57,13 @@ Lineage 2 **Gracia Final (CT2.3)** PvP server, σε στυλ «Pride» (σαν �
 - Inventory 170 θέσεων, πολλά εκατομμύρια adena στους παίκτες (υψηλά adena rates)
 - Custom εφέ πάνω από τα NPC με το logo του server (αετός «L2MORPHEUS»), για το L2Nyx θα γίνει δικό μας logo
 
+### All-In-One Panel και farm (από τα screenshots του Morpheus, 10/12)
+- **Magic Book** (item στο inventory) που ανοίγει το «All-In-One Panel»: Stats, Custom Panel, Teleport, Shop,
+  Skill Enchant, Auto Enchant, Augment, Symbol, Class Upgrade, Pass Change, Name/Title Color (και αφαίρεση), Auto Farm
+- **Custom farm zone** (νεκροταφείο) με custom mobs, π.χ. Horror Knight lv92: 579k HP, P.Atk ~50k, respawn 250 s,
+  ~92M XP, drop 100% Silver (10–80) και 100% Blue Eva (10–50), πάρτι που φαρμάρουν μαζί
+- **Shift+click σε mob**: παράθυρο με stats, rates και drop list του mob
+
 ### Custom instances που κλειδώνουν με PvP
 | Instance | Party | Διάρκεια | Reuse | Απαιτήσεις |
 |----------|-------|----------|-------|------------|
