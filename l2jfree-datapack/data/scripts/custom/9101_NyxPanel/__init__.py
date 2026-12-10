@@ -23,13 +23,14 @@ TELEPORTS = [
  ("Ruins of Despair", -20057, 137618, -3897),
  ("Gludin Village", -80826, 149775, -3043),
  ("Orc Village", -44836, -112524, -235),
+ ("Cave of Trials", 17776, 108288, -9056),
 ]
 
 # Sections of the teleport window, like the L2Morpheus teleportation service: (title, [teleport indexes])
 TELEPORT_SECTIONS = [
  ("Main Town", [0]),
  ("Towns", [1, 2, 3, 4, 5, 6]),
- ("Farming Zones", [9, 10, 8]),
+ ("Farming Zones", [9, 10, 13]),
  ("Newbie PvP Area", [12]),
  ("PvP Areas", [7, 11]),
 ]

@@ -65,6 +65,7 @@ Lineage 2 **Gracia Final (CT2.3)** PvP server, σε στυλ «Pride» (σαν �
 - Κανένα τέρας δεν ρίχνει Adena (βγήκαν όλα τα Adena από τα drops)
 - Όλοι ξεκινούν στο level 85, και οι subclasses επίσης· το max level είναι 95
 - Class Path: 2 πόντοι για κάθε level μετά το 85 (20 πόντοι στο 95)
+- Τέρατα μόνο σε 3 farm ζώνες: Cemetery (Nyx Horror Knight 92, Headless Rider 90, Guardian Angel 94), Ruins of Despair (Doom Wraith 86, Ritual Muertos 87, Doll Blader 88) και Cave of Trials = Cruma Tower 2ος όροφος (Forsaken Doll 89, Doomed Servant 90, Alligator 91, Vile Alligator 93). Όλα τα άλλα τέρατα του κόσμου βγήκαν από το spawn (37222), τα raid και grand bosses έμειναν
 
 ### Farm mobs του Morpheus (screenshots Shot429–459)
 - Δύο ζώνες: Cemetery (Mantalisk, Cadaverus Image, Pus Boomer, Gloom Wraith, Zerg Infester, Dread Knight, Roaming Guardian, Ritual Muertos, Carbuncle) και σπηλιά (Forsaken Doll, Doomed Servant, Alligator, Slither, Vile Alligator)
