@@ -4103,7 +4103,7 @@ id,name,is_crystallizable,is_sellable,is_droppable,is_destroyable,is_tradable,is
 5585,"Echo Crystal - 8th Carol",false,true,true,true,true,true,"none",10,"stackable","paper","none",,,0,0,"ItemSkills","2147-1"
 5586,"Echo Crystal - 9th Carol",false,true,true,true,true,true,"none",10,"stackable","paper","none",,,0,0,"ItemSkills","2148-1"
 5587,"Echo Crystal - 10th Carol",false,true,true,true,true,true,"none",10,"stackable","paper","none",,,0,0,"ItemSkills","2149-1"
-5588,"Tutorial Guide",false,true,false,true,true,true,"none",10,"normal","liquid","none",,,1,0,"Book",""
+5588,"Tutorial Guide",false,true,false,true,true,true,"none",10,"normal","liquid","none",,,1,0,"NyxBook",""
 5589,"Energy Stone",false,true,true,true,true,true,"potion",10,"stackable","liquid","none",,,100,0,"ItemSkills","2165-1"
 5591,"CP Potion",false,true,true,true,true,true,"potion",25,"stackable","liquid","none",,,240,0,"ItemSkills","2166-1"
 5592,"Greater CP Potion",false,true,true,true,true,true,"potion",100,"stackable","liquid","none",,,600,0,"ItemSkills","2166-2"
