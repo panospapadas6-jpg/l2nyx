@@ -49,6 +49,14 @@ Lineage 2 **Gracia Final (CT2.3)** PvP server, σε στυλ «Pride» (σαν �
   - Epic items μόνο από drop, ξεχωριστά PvE όπλα
 - Special Craft Blacksmith, Magic Trader, Transformation Wizard, Wedding Manager, Grand Olympiad Manager
 
+### Οικονομία και items (από τα screenshots του Morpheus, 10/12)
+- Νομίσματα πέρα από adena: PvP tokens και «Glits» (αναφέρονται στο trade chat)
+- **FvP / Rare Items Merchant**: shop με items που αγοράζονται με PvP νομίσματα
+- **Special Craft Blacksmith**: shop/craft με 7 ειδικά υλικά (μέταλλα, κρύσταλλοι, gem)
+- Augmentation με level (π.χ. «+17 lv4 +24 P.Atk», «+1 STR»), πουλιούνται μεταξύ παικτών
+- Inventory 170 θέσεων, πολλά εκατομμύρια adena στους παίκτες (υψηλά adena rates)
+- Custom εφέ πάνω από τα NPC με το logo του server (αετός «L2MORPHEUS»), για το L2Nyx θα γίνει δικό μας logo
+
 ### Custom instances που κλειδώνουν με PvP
 | Instance | Party | Διάρκεια | Reuse | Απαιτήσεις |
 |----------|-------|----------|-------|------------|
