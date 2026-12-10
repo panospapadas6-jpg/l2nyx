@@ -61,6 +61,16 @@ Lineage 2 **Gracia Final (CT2.3)** PvP server, σε στυλ «Pride» (σαν �
 - Inventory 170 θέσεων, πολλά εκατομμύρια adena στους παίκτες (υψηλά adena rates)
 - Custom εφέ πάνω από τα NPC με το logo του server (αετός «L2MORPHEUS»), για το L2Nyx θα γίνει δικό μας logo
 
+### Νέα screenshots του Morpheus (11/12, Shot338–425)
+- **Rates του Morpheus** (Community Board → Region): XP 9300, SP 3000, Adena 5500, Drop 1, Spoil 1, Party XP 1.75. 221 παίκτες online
+- **Community Board (Alt+B):** καρτέλες Top, Favorite, Region (rates, λίστα online παικτών με σελίδες), Clan, Events, Auction Seller, Class Path
+- **Events tab:** ζωντανό σκορ (Red vs Blue), κατάταξη kills/deaths και πρόγραμμα: Capture The Flag, Domination, Deathmatch, Team VS Team, Hunting Grounds, περίπου κάθε 1.5 ώρα
+- **Class Path:** 2 πόντοι ανά level, 4 δέντρα (Offense, Magic, Defense, Utility). Κάθε δέντρο έχει κόμβους 0/3 (π.χ. P.Atk +100, R.Crit +10, Dmg +1%, Crit Dmg +5%, Atk Speed +10, Acc +1, P.Reuse -2%) και 8 «Ultimate» 0/1 (π.χ. Heavy Blows, Vital Blows, Party Flash Heal, Mana Zone, Skill Evader, Ghost Moving). Δεν μπορείς να πάρεις και τα δύο κλαδιά (αριστερό/δεξί) του ίδιου δέντρου
+- **Special Craft Blacksmith:** μετατροπές υλικών: Ore x100 → Bar (Iron, Silver, Damascus, Meteoric, Chrysolite), Titanium Bar (100 Titanium Ore + 50 Meteoric Ore), Dread Alloy Bar (100 Dread Shard + 50 Titanium Ore), Titanium/Unique Rune (Fame + μετάλλια + Gold ή Bars), 1 δισ. Adena ↔ Festival Adena, Glittering Medal ↔ 20 Event Medal, Medal of Victory = 2 Event Token, Essence of Kamaloka
+- **FvP Merchant:** κατηγορίες Consumables, S Rare Weapons, S80 Rare Weapons, Cloaks, Tattoos, Talismans. Νομίσματα: PvP Token, Event Kill Token, Fame
+  - Consumables: αλλαγή φυλής (40 PvP + 40 Event Kill + 3 Medal), αλλαγή φύλου, αλλαγή main class με subclass, εισιτήριο χρώματος ονόματος, Blessed Enchant Weapon/Armor, Weapon Exchanger (αλλάζει όπλο στην ίδια κατηγορία κρατώντας enchant/augment/element), Item Unbinder, Clan Skill Acquisition, Titanium Armor Set Exchanger
+  - Rare όπλα: +12 S Rare (100 PvP + 100 Event Kill + 5 Medal), +11 S80 Rare (200 + 200 + 5), Ancient Cloak
+
 ### All-In-One Panel και farm (από τα screenshots του Morpheus, 10/12)
 - **Magic Book** (item στο inventory) που ανοίγει το «All-In-One Panel»: Stats, Custom Panel, Teleport, Shop,
   Skill Enchant, Auto Enchant, Augment, Symbol, Class Upgrade, Pass Change, Name/Title Color (και αφαίρεση), Auto Farm
