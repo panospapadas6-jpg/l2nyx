@@ -5005,7 +5005,8 @@ public final class L2Player extends L2Playable
 	/** L2Nyx: gives the configured PvP reward, unless both players play from the same IP address. */
 	private void rewardPvpKill(L2Player victim)
 	{
-		if (Config.L2NYX_PVP_REWARD_ITEMS.length == 0 || victim == null || victim == this)
+		if ((Config.L2NYX_PVP_REWARD_ITEMS.length == 0 && Config.L2NYX_PVP_REWARD_FAME <= 0) || victim == null
+				|| victim == this)
 			return;
 		
 		if (!Config.L2NYX_PVP_REWARD_SAME_IP && getClient() != null && victim.getClient() != null)
@@ -5017,6 +5018,13 @@ public final class L2Player extends L2Playable
 		
 		for (int[] reward : Config.L2NYX_PVP_REWARD_ITEMS)
 			addItem("PvpReward", reward[0], reward[1], victim, true);
+		
+		if (Config.L2NYX_PVP_REWARD_FAME > 0)
+		{
+			setFame(getFame() + Config.L2NYX_PVP_REWARD_FAME);
+			sendMessage("You gained " + Config.L2NYX_PVP_REWARD_FAME + " Fame.");
+			sendPacket(new UserInfo(this));
+		}
 	}
 	
 	/**

@@ -3837,6 +3837,7 @@ public final class Config
 		protected void loadImpl(L2Properties customSettings)
 		{
 			L2NYX_PVP_REWARD_ITEMS = parseItemList(customSettings.getProperty("L2NyxPvpRewardItems", ""));
+			L2NYX_PVP_REWARD_FAME = Integer.parseInt(customSettings.getProperty("L2NyxPvpRewardFame", "0"));
 			L2NYX_PVP_REWARD_SAME_IP =
 					Boolean.parseBoolean(customSettings.getProperty("L2NyxPvpRewardSameIp", "false"));
 			L2NYX_MAX_BOXES_PER_IP = Integer.parseInt(customSettings.getProperty("L2NyxMaxBoxesPerIp", "0"));
@@ -3850,6 +3851,8 @@ public final class Config
 	
 	/** L2Nyx: items given for every PvP kill, as {itemId, count} pairs. */
 	public static int[][] L2NYX_PVP_REWARD_ITEMS = new int[0][];
+	/** L2Nyx: Fame given for every PvP kill; 0 means none. */
+	public static int L2NYX_PVP_REWARD_FAME;
 	/** L2Nyx: whether a kill between two players of the same IP address is rewarded. */
 	public static boolean L2NYX_PVP_REWARD_SAME_IP;
 	/** L2Nyx: the most characters one IP address may have in the world at once; 0 means no limit. */
