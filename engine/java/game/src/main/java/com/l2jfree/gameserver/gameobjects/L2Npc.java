@@ -2717,10 +2717,10 @@ public class L2Npc extends L2Creature
 		_spawn = spawn;
 	}
 	
-	@Override
 	/** L2Nyx: Oblivion Knight (farm zone), shown bigger. */
 	public static final int NYX_GIANT_NPC = 90111;
 	
+	@Override
 	public void onSpawn()
 	{
 		if (_inventory != null)
