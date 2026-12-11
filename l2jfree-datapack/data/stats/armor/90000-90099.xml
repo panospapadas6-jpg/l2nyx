@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE list SYSTEM "../../templates/armors.dtd">
+<list>
+  <item id="90016" name="Dread Sigil">
+    <cond msgId="1518">
+      <not>
+        <player race="Kamael"/>
+      </not>
+    </cond>
+    <for>
+      <add order="0x10" stat="pDef" val="21"/>
+      <sub order="0x10" stat="rEvas" val="8"/>
+      <enchant order="0x0C" stat="pDef" val="0"/>
+    </for>
+  </item>
+</list>

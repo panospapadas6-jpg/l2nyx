@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE list SYSTEM "../../templates/weapons.dtd">
+<list>
+  <item id="80175" name="Titanium Razors">
+    <cond msgId="1518">
+      <player active_skill_id="923"/>
+    </cond>
+    <for>
+      <set val="462" order="0x08" stat="pAtk"/>
+      <set val="226" order="0x08" stat="mAtk"/>
+      <set val="12" order="0x08" stat="rCrit"/>
+      <add val="-3" order="0x10" stat="accCombat"/>
+      <set val="433" order="0x08" stat="pAtkSpd"/>
+      <enchant val="0" order="0x0C" stat="pAtk"/>
+      <enchant val="0" order="0x0C" stat="mAtk"/>
+    </for>
+  </item>
+  <item id="80176" name="Titanium Blades">
+    <for>
+      <set val="618" order="0x08" stat="pAtk"/>
+      <set val="226" order="0x08" stat="mAtk"/>
+      <set val="8" order="0x08" stat="rCrit"/>
+      <add val="0" order="0x10" stat="accCombat"/>
+      <set val="325" order="0x08" stat="pAtkSpd"/>
+      <enchant val="0" order="0x0C" stat="pAtk"/>
+      <enchant val="0" order="0x0C" stat="mAtk"/>
+    </for>
+  </item>
+  <item id="80177" name="Titanium Cutter">
+    <for>
+      <set val="508" order="0x08" stat="pAtk"/>
+      <set val="226" order="0x08" stat="mAtk"/>
+      <set val="8" order="0x08" stat="rCrit"/>
+      <add val="0" order="0x10" stat="accCombat"/>
+      <set val="379" order="0x08" stat="pAtkSpd"/>
+      <enchant val="0" order="0x0C" stat="pAtk"/>
+      <enchant val="0" order="0x0C" stat="mAtk"/>
+    </for>
+  </item>
+  <item id="80178" name="Titanium Dagger">
+    <for>
+      <set val="444" order="0x08" stat="pAtk"/>
+      <set val="226" order="0x08" stat="mAtk"/>
+      <set val="12" order="0x08" stat="rCrit"/>
+      <add val="-3" order="0x10" stat="accCombat"/>
+      <set val="433" order="0x08" stat="pAtkSpd"/>
+      <enchant val="0" order="0x0C" stat="pAtk"/>
+      <enchant val="0" order="0x0C" stat="mAtk"/>
+    </for>
+  </item>
+  <item id="80179" name="Titanium Hammer">
+    <for>
+      <set val="508" order="0x08" stat="pAtk"/>
+      <set val="226" order="0x08" stat="mAtk"/>
+      <set val="4" order="0x08" stat="rCrit"/>
+      <add val="4" order="0x10" stat="accCombat"/>
+      <set val="379" order="0x08" stat="pAtkSpd"/>
+      <enchant val="0" order="0x0C" stat="pAtk"/>
+      <enchant val="0" order="0x0C" stat="mAtk"/>
+    </for>
+  </item>
+  <item id="80180" name="Titanium Maul">
+    <for>
+      <set val="618" order="0x08" stat="pAtk"/>
+      <set val="226" order="0x08" stat="mAtk"/>
+      <set val="4" order="0x08" stat="rCrit"/>
+      <add val="4" order="0x10" stat="accCombat"/>
+      <set val="325" order="0x08" stat="pAtkSpd"/>
+      <enchant val="0" order="0x0C" stat="pAtk"/>
+      <enchant val="0" order="0x0C" stat="mAtk"/>
+    </for>
+  </item>
+  <item id="80181" name="Titanium Destroyer">
+    <for>
+      <set val="618" order="0x08" stat="pAtk"/>
+      <set val="226" order="0x08" stat="mAtk"/>
+      <set val="8" order="0x08" stat="rCrit"/>
+      <add val="0" order="0x10" stat="accCombat"/>
+      <set val="325" order="0x08" stat="pAtkSpd"/>
+      <enchant val="0" order="0x0C" stat="pAtk"/>
+      <enchant val="0" order="0x0C" stat="mAtk"/>
+    </for>
+  </item>
+  <item id="80182" name="Titanium Knuckles">
+    <for>
+      <set val="618" order="0x08" stat="pAtk"/>
+      <set val="226" order="0x08" stat="mAtk"/>
+      <set val="4" order="0x08" stat="rCrit"/>
+      <add val="4" order="0x10" stat="accCombat"/>
+      <set val="325" order="0x08" stat="pAtkSpd"/>
+      <enchant val="0" order="0x0C" stat="pAtk"/>
+      <enchant val="0" order="0x0C" stat="mAtk"/>
+    </for>
+  </item>
+  <item id="80183" name="Titanium Spear">
+    <for>
+      <set val="508" order="0x08" stat="pAtk"/>
+      <set val="226" order="0x08" stat="mAtk"/>
+      <set val="8" order="0x08" stat="rCrit"/>
+      <add val="-3" order="0x10" stat="accCombat"/>
+      <set val="325" order="0x08" stat="pAtkSpd"/>
+      <enchant val="0" order="0x0C" stat="pAtk"/>
+      <enchant val="0" order="0x0C" stat="mAtk"/>
+    </for>
+  </item>
+  <item id="80184" name="Titanium Baton">
+    <for>
+      <set val="405" order="0x08" stat="pAtk"/>
+      <set val="300" order="0x08" stat="mAtk"/>
+      <set val="4" order="0x08" stat="rCrit"/>
+      <add val="4" order="0x10" stat="accCombat"/>
+      <set val="379" order="0x08" stat="pAtkSpd"/>
+      <enchant val="0" order="0x0C" stat="pAtk"/>
+      <enchant val="0" order="0x0C" stat="mAtk"/>
+    </for>
+  </item>
+  <item id="80185" name="Titanium Cane">
+    <for>
+      <set val="495" order="0x08" stat="pAtk"/>
+      <set val="341" order="0x08" stat="mAtk"/>
+      <set val="4" order="0x08" stat="rCrit"/>
+      <add val="4" order="0x10" stat="accCombat"/>
+      <set val="325" order="0x08" stat="pAtkSpd"/>
+      <enchant val="0" order="0x0C" stat="pAtk"/>
+      <enchant val="0" order="0x0C" stat="mAtk"/>
+    </for>
+  </item>
+  <item id="80186" name="Titanium Phantom">
+    <for>
+      <set val="405" order="0x08" stat="pAtk"/>
+      <set val="300" order="0x08" stat="mAtk"/>
+      <set val="8" order="0x08" stat="rCrit"/>
+      <add val="0" order="0x10" stat="accCombat"/>
+      <set val="379" order="0x08" stat="pAtkSpd"/>
+      <enchant val="0" order="0x0C" stat="pAtk"/>
+      <enchant val="0" order="0x0C" stat="mAtk"/>
+    </for>
+  </item>
+  <item id="80187" name="Titanium Hawk">
+    <for>
+      <set val="928" order="0x08" stat="pAtk"/>
+      <set val="226" order="0x08" stat="mAtk"/>
+      <set val="12" order="0x08" stat="rCrit"/>
+      <add val="-3" order="0x10" stat="accCombat"/>
+      <set val="293" order="0x08" stat="pAtkSpd"/>
+      <enchant val="0" order="0x0C" stat="pAtk"/>
+      <enchant val="0" order="0x0C" stat="mAtk"/>
+    </for>
+  </item>
+  <item id="80188" name="Titanium Saber">
+    <for>
+      <set val="460" order="0x08" stat="pAtk"/>
+      <set val="226" order="0x08" stat="mAtk"/>
+      <set val="10" order="0x08" stat="rCrit"/>
+      <add val="-1" order="0x10" stat="accCombat"/>
+      <set val="406" order="0x08" stat="pAtkSpd"/>
+      <enchant val="0" order="0x0C" stat="pAtk"/>
+      <enchant val="0" order="0x0C" stat="mAtk"/>
+    </for>
+  </item>
+  <item id="80189" name="Titanium Charger">
+    <for>
+      <set val="549" order="0x08" stat="pAtk"/>
+      <set val="226" order="0x08" stat="mAtk"/>
+      <set val="8" order="0x08" stat="rCrit"/>
+      <add val="2" order="0x10" stat="accCombat"/>
+      <set val="350" order="0x08" stat="pAtkSpd"/>
+      <enchant val="0" order="0x0C" stat="pAtk"/>
+      <enchant val="0" order="0x0C" stat="mAtk"/>
+    </for>
+  </item>
+  <item id="80190" name="Titanium Raven">
+    <for>
+      <set val="569" order="0x08" stat="pAtk"/>
+      <set val="226" order="0x08" stat="mAtk"/>
+      <set val="10" order="0x08" stat="rCrit"/>
+      <add val="-1" order="0x10" stat="accCombat"/>
+      <set val="303" order="0x08" stat="pAtkSpd"/>
+      <enchant val="0" order="0x0C" stat="pAtk"/>
+      <enchant val="0" order="0x0C" stat="mAtk"/>
+    </for>
+  </item>
+</list>

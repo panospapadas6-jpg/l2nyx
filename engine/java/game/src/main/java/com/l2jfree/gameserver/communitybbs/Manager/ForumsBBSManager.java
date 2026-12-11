@@ -92,7 +92,7 @@ public class ForumsBBSManager extends BaseBBSManager
 	
 	public void initRoot()
 	{
-		for (Forum f : _table)
+		for (Forum f : new ArrayList<Forum>(_table))
 			f.vload();
 		_log.info("Loaded " + _table.size() + " forums. Last forum id used: " + _lastid);
 	}
