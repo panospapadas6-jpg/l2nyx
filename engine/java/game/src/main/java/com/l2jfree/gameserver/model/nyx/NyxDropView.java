@@ -14,7 +14,13 @@
  */
 package com.l2jfree.gameserver.model.nyx;
 
+import java.io.File;
+import java.io.IOException;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.Locale;
 
 import com.l2jfree.Config;
@@ -87,7 +93,7 @@ public final class NyxDropView
 					for (L2DropData d : drops)
 						sum += d.getChance();
 					L2DropData first = drops.get(0);
-					drop(sb, groupName(drops), first.getMinDrop(), first.getMaxDrop(), sum);
+					drop(sb, icon(first.getItemId()), groupName(drops), first.getMinDrop(), first.getMaxDrop(), sum);
 					lines++;
 				}
 				else
@@ -97,7 +103,7 @@ public final class NyxDropView
 						L2Item item = ItemTable.getInstance().getTemplate(d.getItemId());
 						if (item == null || d.isQuestDrop())
 							continue;
-						drop(sb, item.getName(), d.getMinDrop(), d.getMaxDrop(), d.getChance());
+						drop(sb, icon(d.getItemId()), item.getName(), d.getMinDrop(), d.getMaxDrop(), d.getChance());
 						lines++;
 					}
 				}
@@ -118,16 +124,57 @@ public final class NyxDropView
 		sb.append("</td></tr>");
 	}
 
-	private static void drop(StringBuilder sb, String name, int min, int max, long chance)
+	private static void drop(StringBuilder sb, String icon, String name, int min, int max, long chance)
 	{
 		double pct = Math.min(100.0, chance * Config.RATE_DROP_ITEMS / 10000.0);
 		String color = color(pct);
-		sb.append("<tr><td width=200><font color=\"").append(color).append("\">").append(name).append("</font><br1>");
+		sb.append("<tr><td width=36 height=36><img src=\"").append(icon).append("\" width=32 height=32></td>");
+		sb.append("<td width=170><font color=\"").append(color).append("\">").append(name).append("</font><br1>");
 		sb.append("<font color=\"808080\">").append(min == max ? String.valueOf(min) : min + " - " + max);
-		sb.append("</font></td><td width=70 align=right><font color=\"").append(color).append("\">");
+		sb.append("</font></td><td width=64 align=right><font color=\"").append(color).append("\">");
 		sb.append(percent(pct)).append("</font></td></tr>");
 	}
 
+	/** Item icons from data/nyx_item_icons.csv ("id;icon"), loaded the first time a drop window opens. */
+	private static volatile Map<Integer, String> _icons;
+	
+	static String icon(int itemId)
+	{
+		Map<Integer, String> icons = _icons;
+		if (icons == null)
+			_icons = icons = loadIcons(new File(Config.DATAPACK_ROOT, "data/nyx_item_icons.csv"));
+		String icon = icons.get(itemId);
+		return icon != null ? icon : "icon.etc_question_mark_i00";
+	}
+	
+	static Map<Integer, String> loadIcons(File file)
+	{
+		Map<Integer, String> icons = new HashMap<Integer, String>();
+		try
+		{
+			for (String line : Files.readAllLines(file.toPath(), StandardCharsets.UTF_8))
+			{
+				line = line.trim();
+				int sep = line.indexOf(';');
+				if (line.isEmpty() || line.startsWith("#") || sep < 1)
+					continue;
+				try
+				{
+					icons.put(Integer.parseInt(line.substring(0, sep)), line.substring(sep + 1));
+				}
+				catch (NumberFormatException e)
+				{
+					// a broken line just has no icon
+				}
+			}
+		}
+		catch (IOException e)
+		{
+			// no icon file: the window shows question marks
+		}
+		return icons;
+	}
+	
 	static String percent(double pct)
 	{
 		if (pct >= 100)

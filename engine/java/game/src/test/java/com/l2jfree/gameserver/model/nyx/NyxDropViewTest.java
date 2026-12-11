@@ -2,6 +2,10 @@ package com.l2jfree.gameserver.model.nyx;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
+import java.io.File;
+import java.nio.file.Files;
+import java.util.Map;
+
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
@@ -34,5 +38,17 @@ class NyxDropViewTest
 		assertThat(NyxDropView.shortNumber(950)).isEqualTo("950");
 		assertThat(NyxDropView.shortNumber(300000)).isEqualTo("300.0k");
 		assertThat(NyxDropView.shortNumber(3000000)).isEqualTo("3.0kk");
+	}
+	
+	@Test
+	@DisplayName("item icons are read from the id;icon file")
+	void icons() throws Exception
+	{
+		File f = File.createTempFile("icons", ".csv");
+		f.deleteOnExit();
+		Files.writeString(f.toPath(), "# comment\n57;icon.etc_adena_i00\nbroken\n4357;icon.etc_magic_coin_silver_i02\n");
+		Map<Integer, String> icons = NyxDropView.loadIcons(f);
+		assertThat(icons).containsEntry(57, "icon.etc_adena_i00").containsEntry(4357, "icon.etc_magic_coin_silver_i02").hasSize(2);
+		assertThat(NyxDropView.loadIcons(new File("no-such-file.csv"))).isEmpty();
 	}
 }
