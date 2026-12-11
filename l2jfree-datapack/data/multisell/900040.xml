@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns="http://www.l2jfree.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.l2jfree.com ../templates/exchange.xsd">
+  <!-- L2Nyx: Special Craft Blacksmith - runes and exchange -->
+  <!-- Titanium Rune -->
+  <item id="1">
+    <ingredient id="-300" count="500"/>
+    <ingredient id="4356" count="3"/>
+    <ingredient id="50100" count="20"/>
+    <ingredient id="50101" count="20"/>
+    <ingredient id="50104" count="10"/>
+    <ingredient id="50108" count="10"/>
+    <production id="50024" count="1"/>
+  </item>
+  <!-- Unique Rune -->
+  <item id="2">
+    <ingredient id="-300" count="1000"/>
+    <ingredient id="4356" count="4"/>
+    <ingredient id="50100" count="25"/>
+    <ingredient id="50101" count="25"/>
+    <ingredient id="50104" count="15"/>
+    <ingredient id="50108" count="15"/>
+    <production id="50109" count="1"/>
+  </item>
+  <!-- Festival Adena -->
+  <item id="3">
+    <ingredient id="57" count="1000000000"/>
+    <production id="6673" count="1"/>
+  </item>
+  <!-- Adena 1 billion -->
+  <item id="4">
+    <ingredient id="6673" count="1"/>
+    <production id="57" count="1000000000"/>
+  </item>
+</list>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns="http://www.l2jfree.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.l2jfree.com ../templates/exchange.xsd">
+  <!-- L2Nyx: Special Craft Blacksmith - smelting -->
+  <!-- Iron Bar -->
+  <item id="1">
+    <ingredient id="50000" count="100"/>
+    <production id="50100" count="1"/>
+  </item>
+  <!-- Silver Bar -->
+  <item id="2">
+    <ingredient id="50001" count="100"/>
+    <production id="50101" count="1"/>
+  </item>
+  <!-- Damascus Bar -->
+  <item id="3">
+    <ingredient id="50004" count="100"/>
+    <production id="50104" count="1"/>
+  </item>
+  <!-- Meteoric Bar -->
+  <item id="4">
+    <ingredient id="50008" count="100"/>
+    <production id="50108" count="1"/>
+  </item>
+  <!-- Chrysolite Bar -->
+  <item id="5">
+    <ingredient id="50003" count="100"/>
+    <production id="50103" count="1"/>
+  </item>
+  <!-- Titanium Bar -->
+  <item id="6">
+    <ingredient id="50007" count="100"/>
+    <ingredient id="50008" count="50"/>
+    <production id="50107" count="1"/>
+  </item>
+  <!-- Dread Alloy Bar -->
+  <item id="7">
+    <ingredient id="50010" count="100"/>
+    <ingredient id="50007" count="50"/>
+    <production id="50110" count="1"/>
+  </item>
+</list>

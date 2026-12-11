@@ -26,3 +26,6 @@ id,display_item_id,name,is_crystallizable,is_sellable,is_droppable,is_destroyabl
 50109,50109,"Unique Rune",false,true,true,true,true,true,"material",1,"stackable","liquid","none",,,0,0,,""
 50110,50110,"Dread Alloy Bar",false,true,true,true,true,true,"material",1,"stackable","liquid","none",,,0,0,,""
 80251,80251,"Farm Chest Box",false,false,true,true,true,true,"none",10,"stackable","wood","none",,,0,0,"ExtractableItems",""
+50024,50024,"Titanium Rune",false,true,true,true,true,true,"material",2,"stackable","liquid","none",,,0,0,,""
+96001,96001,"Clan Skill Aquisition",false,false,true,true,true,true,"none",1,"stackable","paper","none",,,0,0,"NyxConsumable",""
+99991,99991,"Divine Tome of Level",false,false,true,true,true,true,"none",10,"stackable","paper","none",,,0,0,"NyxConsumable",""
