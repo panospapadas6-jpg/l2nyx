@@ -10,6 +10,11 @@
   <item id="8552" name="Mask of Spirits">
     <for>
       <add order="0x10" stat="pDef" val="0"/>
+      <mul order="0x30" stat="bowReuse" val="0.89"/>
+      <add order="0x10" stat="runSpd" val="6"/>
+      <add order="0x10" stat="rEvas" val="1"/>
+      <add order="0x10" stat="pDef" val="40"/>
+      <add order="0x10" stat="mDef" val="60"/>
     </for>
   </item>
   <item id="8557" name="Blue Party Hat">
@@ -33,46 +38,97 @@
   <item id="8560" name="Teddy Bear Hat">
     <for>
       <add order="0x10" stat="pDef" val="0"/>
+      <add order="0x10" stat="WIT" val="1"/>
+      <mul order="0x30" stat="mAtk" val="1.45"/>
+      <mul order="0x30" stat="pDef" val="1.1"/>
+      <mul order="0x30" stat="mDef" val="1.04"/>
     </for>
   </item>
   <item id="8561" name="Piggy Hat">
     <for>
       <add order="0x10" stat="pDef" val="0"/>
+      <mul order="0x30" stat="pAtk" val="1.25"/>
+      <mul order="0x30" stat="mDef" val="1.1"/>
+      <add order="0x10" stat="accCombat" val="4"/>
+      <add order="0x10" stat="runSpd" val="2"/>
+      <mul order="0x30" stat="pReuse" val="1.08"/>
     </for>
   </item>
   <item id="8562" name="Jester Hat">
     <for>
       <add order="0x10" stat="pDef" val="0"/>
+      <sub order="0x10" stat="INT" val="1"/>
+      <sub order="0x10" stat="STR" val="1"/>
+      <add order="0x10" stat="pAtkSpd" val="60"/>
+      <add order="0x10" stat="mAtkSpd" val="80"/>
+      <add order="0x10" stat="pSkillEvas" val="2"/>
+      <add order="0x10" stat="runSpd" val="4"/>
+      <mul order="0x30" stat="derangementVuln" val="0.75"/>
+      <mul order="0x30" stat="giveHp" val="0.75"/>
+      <mul order="0x30" stat="MpConsume" val="1.12"/>
     </for>
   </item>
   <item id="8563" name="Wizard Hat">
     <for>
       <add order="0x10" stat="pDef" val="0"/>
+      <add order="0x10" stat="INT" val="2"/>
+      <add order="0x10" stat="WIT" val="1"/>
+      <add order="0x10" stat="MEN" val="2"/>
+      <add order="0x10" stat="mCritRate" val="50"/>
+      <add order="0x10" stat="runSpd" val="3"/>
     </for>
   </item>
   <item id="8564" name="Dapper Cap">
     <for>
       <add order="0x10" stat="pDef" val="0"/>
+      <add order="0x10" stat="accCombat" val="3"/>
+      <add order="0x10" stat="rEvas" val="5"/>
+      <add order="0x10" stat="runSpd" val="5"/>
+      <mul order="0x30" stat="cAtk" val="1.25"/>
     </for>
   </item>
   <item id="8565" name="Romantic Chapeau">
     <for>
       <add order="0x10" stat="pDef" val="0"/>
+      <add order="0x10" stat="transDam" val="15"/>
+      <mul order="0x30" stat="pDef" val="1.12"/>
+      <mul order="0x30" stat="mDef" val="1.12"/>
+      <mul order="0x30" stat="pReuse" val="0.85"/>
+      <mul order="0x30" stat="mReuse" val="0.85"/>
     </for>
   </item>
   <item id="8566" name="Iron Circlet">
     <for>
       <add order="0x10" stat="pDef" val="0"/>
+      <mul order="0x30" stat="stunVuln" val="0.7"/>
+      <add order="0x10" stat="pDef" val="100"/>
+      <mul order="0x30" stat="sDef" val="1.2"/>
+      <add order="0x10" stat="STR" val="2"/>
+      <add order="0x10" stat="CON" val="2"/>
+      <sub order="0x10" stat="DEX" val="1"/>
+      <sub order="0x10" stat="rEvas" val="2"/>
     </for>
   </item>
   <item id="8567" name="Valakas Slayer Circlet">
     <for>
       <add order="0x10" stat="pDef" val="0"/>
+      <mul order="0x30" stat="maxHp" val="1.25"/>
+      <mul order="0x30" stat="maxCp" val="1.25"/>
+      <mul order="0x30" stat="pDef" val="1.12"/>
+      <mul order="0x30" stat="mDef" val="1.12"/>
+      <add order="0x10" stat="firePower" val="60"/>
+      <add order="0x10" stat="fireRes" val="60"/>
     </for>
   </item>
   <item id="8568" name="Antharas Slayer Circlet">
     <for>
       <add order="0x10" stat="pDef" val="0"/>
+      <mul order="0x30" stat="maxHp" val="1.25"/>
+      <mul order="0x30" stat="maxCp" val="1.25"/>
+      <mul order="0x30" stat="pDef" val="1.12"/>
+      <mul order="0x30" stat="mDef" val="1.12"/>
+      <add order="0x10" stat="earthPower" val="60"/>
+      <add order="0x10" stat="earthRes" val="60"/>
     </for>
   </item>
   <item id="8569" name="Half Face Mask">

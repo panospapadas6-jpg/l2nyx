@@ -4,6 +4,8 @@
   <item id="5808" name="Party Mask">
     <for>
       <add order="0x10" stat="pDef" val="0"/>
+      <add order="0x10" stat="rCrit" val="45"/>
+      <add order="0x10" stat="pDef" val="100"/>
     </for>
   </item>
 </list>

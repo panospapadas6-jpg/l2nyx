@@ -4,11 +4,15 @@
   <item id="7680" name="Raccoon Ears">
     <for>
       <add order="0x10" stat="pDef" val="0"/>
+      <mul order="0x30" stat="pAtk" val="1.12"/>
+      <mul order="0x30" stat="mDef" val="1.12"/>
     </for>
   </item>
   <item id="7681" name="Outlaw's Eyepatch">
     <for>
       <add order="0x10" stat="pDef" val="0"/>
+      <add order="0x10" stat="mAtkSpd" val="85"/>
+      <add order="0x10" stat="runSpd" val="7"/>
     </for>
   </item>
   <item id="7682" name="Maiden's Hairpin">
@@ -22,6 +26,8 @@
   <item id="7683" name="Rabbit Ears">
     <for>
       <add order="0x10" stat="pDef" val="0"/>
+      <add order="0x10" stat="runSpd" val="9"/>
+      <add order="0x10" stat="rEvas" val="4"/>
     </for>
   </item>
   <item id="7694" name="Noblesse Tiara">

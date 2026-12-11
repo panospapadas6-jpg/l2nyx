@@ -180,7 +180,19 @@
     <for/>
   </item>
   <item id="10248" name="Straw Hat">
-    <for/>
+    <for>
+      <add order="0x10" stat="rEvas" val="4"/>
+      <add order="0x10" stat="accCombat" val="4"/>
+      <add order="0x10" stat="runSpd" val="5"/>
+      <mul order="0x30" stat="bowReuse" val="0.88"/>
+      <mul order="0x30" stat="pAtkSpd" val="1.04"/>
+      <add order="0x10" stat="fireRes" val="20"/>
+      <add order="0x10" stat="waterRes" val="20"/>
+      <add order="0x10" stat="windRes" val="20"/>
+      <add order="0x10" stat="earthRes" val="20"/>
+      <add order="0x10" stat="holyRes" val="20"/>
+      <add order="0x10" stat="darkRes" val="20"/>
+    </for>
   </item>
   <item id="10249" name="Chicken Hat">
     <for/>

@@ -118,9 +118,29 @@
     <for/>
   </item>
   <item id="10176" name="White Half Mask">
-    <for/>
+    <for>
+      <add order="0x40" stat="maxCp" val="1000"/>
+      <add order="0x10" stat="mAtk" val="750"/>
+      <add order="0x10" stat="pDef" val="50"/>
+      <add order="0x10" stat="mAtkSpd" val="50"/>
+      <add order="0x10" stat="sDef" val="540"/>
+      <add order="0x10" stat="shldAngle" val="120"/>
+      <add order="0x10" stat="rShld" val="12"/>
+      <mul order="0x30" stat="mReuse" val="0.88"/>
+      <add order="0x10" stat="pSkillEvas" val="4"/>
+    </for>
   </item>
   <item id="10177" name="Black Half Mask">
-    <for/>
+    <for>
+      <add order="0x40" stat="maxCp" val="1000"/>
+      <add order="0x10" stat="pAtk" val="375"/>
+      <add order="0x10" stat="pDef" val="50"/>
+      <add order="0x10" stat="pAtkRange" val="20"/>
+      <add order="0x10" stat="pAtkAngle" val="40"/>
+      <add order="0x10" stat="pAtkSpd" val="40"/>
+      <add order="0x10" stat="accCombat" val="4"/>
+      <add order="0x10" stat="rEvas" val="4"/>
+      <mul order="0x30" stat="pReuse" val="0.88"/>
+    </for>
   </item>
 </list>

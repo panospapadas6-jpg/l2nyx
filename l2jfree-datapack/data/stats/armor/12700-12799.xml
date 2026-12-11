@@ -91,7 +91,13 @@
     <for/>
   </item>
   <item id="12785" name="Wolf Hat">
-    <for/>
+    <for>
+      <mul order="0x30" stat="blowRate" val="1.1"/>
+      <add order="0x10" stat="absorbDam" val="6"/>
+      <add order="0x10" stat="runSpd" val="4"/>
+      <mul order="0x30" stat="cAtk" val="1.18"/>
+      <mul order="0x30" stat="regHp" val="1.5"/>
+    </for>
   </item>
   <item id="12786" name="Monster Eye Hat - 30 day limited period">
     <for/>

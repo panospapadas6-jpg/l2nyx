@@ -89,37 +89,79 @@
     <cond msgId="1518">
       <player race="Human"/>
     </cond>
-    <for/>
+    <for>
+      <add order="0x10" stat="STR" val="3"/>
+      <add order="0x10" stat="INT" val="3"/>
+      <add order="0x10" stat="CON" val="1"/>
+      <add order="0x10" stat="DEX" val="1"/>
+      <add order="0x10" stat="runSpd" val="2"/>
+      <add order="0x40" stat="maxCp" val="1500"/>
+    </for>
   </item>
   <item id="9411" name="Elven Veteran's Circlet">
     <cond msgId="1518">
       <player race="Elf"/>
     </cond>
-    <for/>
+    <for>
+      <add order="0x10" stat="STR" val="3"/>
+      <add order="0x10" stat="INT" val="3"/>
+      <add order="0x10" stat="CON" val="1"/>
+      <add order="0x10" stat="DEX" val="1"/>
+      <add order="0x10" stat="runSpd" val="2"/>
+      <add order="0x40" stat="maxCp" val="1500"/>
+    </for>
   </item>
   <item id="9412" name="Dark Elven Veteran's Circlet">
     <cond msgId="1518">
       <player race="Darkelf"/>
     </cond>
-    <for/>
+    <for>
+      <add order="0x10" stat="STR" val="3"/>
+      <add order="0x10" stat="INT" val="3"/>
+      <add order="0x10" stat="CON" val="1"/>
+      <add order="0x10" stat="DEX" val="1"/>
+      <add order="0x10" stat="runSpd" val="2"/>
+      <add order="0x40" stat="maxCp" val="3000"/>
+    </for>
   </item>
   <item id="9413" name="Orcish Veteran's Circlet">
     <cond msgId="1518">
       <player race="Orc"/>
     </cond>
-    <for/>
+    <for>
+      <add order="0x10" stat="STR" val="3"/>
+      <add order="0x10" stat="INT" val="3"/>
+      <add order="0x10" stat="CON" val="1"/>
+      <add order="0x10" stat="DEX" val="1"/>
+      <add order="0x10" stat="runSpd" val="2"/>
+      <add order="0x40" stat="maxCp" val="1500"/>
+    </for>
   </item>
   <item id="9414" name="Dwarf Veteran's Circlet">
     <cond msgId="1518">
       <player race="Dwarf"/>
     </cond>
-    <for/>
+    <for>
+      <add order="0x10" stat="STR" val="3"/>
+      <add order="0x10" stat="INT" val="3"/>
+      <add order="0x10" stat="CON" val="1"/>
+      <add order="0x10" stat="DEX" val="1"/>
+      <add order="0x10" stat="runSpd" val="2"/>
+      <add order="0x40" stat="maxCp" val="1500"/>
+    </for>
   </item>
   <item id="9415" name="Kamaelic Veteran's Circlet">
     <cond msgId="1518">
       <player race="Kamael"/>
     </cond>
-    <for/>
+    <for>
+      <add order="0x10" stat="STR" val="3"/>
+      <add order="0x10" stat="INT" val="3"/>
+      <add order="0x10" stat="CON" val="1"/>
+      <add order="0x10" stat="DEX" val="1"/>
+      <add order="0x10" stat="runSpd" val="2"/>
+      <add order="0x40" stat="maxCp" val="1500"/>
+    </for>
   </item>
   <item id="9416" name="Dynasty Breast Plate">
     <for>
@@ -330,6 +372,7 @@
       <add order="0x10" stat="mDef" val="79"/>
       <add order="0x40" stat="maxMp" val="35"/>
       <enchant order="0x0C" stat="mDef" val="0"/>
+      <add order="0x10" stat="MEN" val="2"/>
     </for>
   </item>
   <item id="9456" name="Dynasty Necklace">
@@ -337,6 +380,8 @@
       <add order="0x10" stat="mDef" val="106"/>
       <add order="0x40" stat="maxMp" val="46"/>
       <enchant order="0x0C" stat="mDef" val="0"/>
+      <add order="0x10" stat="STR" val="2"/>
+      <add order="0x10" stat="INT" val="2"/>
     </for>
   </item>
   <item id="9457" name="Dynasty Ring">
@@ -344,6 +389,7 @@
       <add order="0x10" stat="mDef" val="60"/>
       <add order="0x40" stat="maxMp" val="23"/>
       <enchant order="0x0C" stat="mDef" val="0"/>
+      <add order="0x10" stat="WIT" val="2"/>
     </for>
   </item>
   <item id="9458" name="Dynasty Earrings - Stun Resistance">

@@ -9,11 +9,13 @@
   <item id="7837" name="Sayha's White Mask">
     <for>
       <add order="0x10" stat="pDef" val="0"/>
+      <mul order="0x30" stat="critVuln" val="0.85"/>
     </for>
   </item>
   <item id="7839" name="Gran Kain's Black Mask">
     <for>
       <add order="0x10" stat="pDef" val="0"/>
+      <add order="0x10" stat="mCritRate" val="150"/>
     </for>
   </item>
   <item id="7840" name="Rabbit Ears (Event)">

@@ -44,7 +44,9 @@
     <for/>
   </item>
   <item id="20321" name="Goggle">
-    <for/>
+    <for>
+      <add order="0x10" stat="accCombat" val="20"/>
+    </for>
   </item>
   <item id="20322" name="Napoleon Hat">
     <for/>
@@ -56,7 +58,15 @@
     <for/>
   </item>
   <item id="20325" name="Plastic Hair">
-    <for/>
+    <for>
+      <mul order="0x30" stat="maxHp" val="1.2"/>
+      <mul order="0x30" stat="maxMp" val="1.4"/>
+      <mul order="0x30" stat="debuffVuln" val="0.75"/>
+      <mul order="0x30" stat="MpConsume" val="0.9"/>
+      <mul order="0x30" stat="mReuse" val="0.9"/>
+      <add order="0x10" stat="mAtkSpd" val="50"/>
+      <mul order="0x30" stat="giveHp" val="1.05"/>
+    </for>
   </item>
   <item id="20396" name="Steam Beatle Mounting Bracelet">
     <for/>
