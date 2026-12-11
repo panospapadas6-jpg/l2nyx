@@ -80,7 +80,7 @@ def button(event, text, width=230) :
    return row(btn(event, text, width))
 
 def header(text) :
-   return "<font color=\"B09878\">" + text + "</font><br1>"
+   return "<br1><font color=\"FFFFFF\">" + text + "</font><br1>"
 
 def mainPage(player) :
    body  = "<font color=\"LEVEL\">" + TITLE + "</font><br1>"
@@ -143,8 +143,11 @@ class Quest (JQuest) :
        body = ""
        for title, indexes in TELEPORT_SECTIONS :
           body += header(title)
-          for k in range(0, len(indexes), 3) :
-             cells = [btn("tp_%d" % i, TELEPORTS[i][0], 76) for i in indexes[k:k+3]]
+          # Short names fit three to a row; longer ones get two wider buttons so the text stays inside.
+          longest = max([len(TELEPORTS[i][0]) for i in indexes])
+          per, width = (3, 76) if longest <= 8 else (2, 115)
+          for k in range(0, len(indexes), per) :
+             cells = [btn("tp_%d" % i, TELEPORTS[i][0], width) for i in indexes[k:k+per]]
              body += row(*cells)
           body += "<br1>"
        return frame("<font color=\"LEVEL\">L2Nyx Teleportation Service</font><br><br>" + body + "<br><button value=\"Back\" action=\"bypass -h _nyx main\" width=120 height=24 " + BTN + ">")

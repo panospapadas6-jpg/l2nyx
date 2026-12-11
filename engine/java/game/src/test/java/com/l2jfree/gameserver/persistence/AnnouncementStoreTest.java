@@ -46,7 +46,7 @@ class AnnouncementStoreTest
 	{
 		try (Connection con = PostgresWorld.connect(POSTGRES))
 		{
-			assertThat(AnnouncementStore.load(con)).containsExactly("Write your announcements here!");
+			assertThat(AnnouncementStore.load(con)).containsExactly("Welcome to L2Nyx! Open the L2Nyx Book or type .menu");
 			
 			AnnouncementStore.replaceAll(con, List.of("Welcome", "Siege at 20:00", "Welcome"));
 			assertThat(AnnouncementStore.load(con)).containsExactly("Welcome", "Siege at 20:00", "Welcome");
