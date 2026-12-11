@@ -511,8 +511,11 @@ public class CreatureEffects
 	}
 	
 	/** L2Nyx: like {@link #stopAllEffectsExceptThoseThatLastThroughDeath()}, but buffs from the Nyx buffer stay too. */
-	public final void stopAllEffectsExceptNyxBuffs()
+	public final synchronized void stopAllEffectsExceptNyxBuffs()
 	{
+		if (isEmpty())
+			return;
+		
 		for (int index = _effects.size() - 1; index >= 0; index = Math.min(index - 1, _effects.size() - 1))
 		{
 			final L2Effect e = _effects.get(index);
