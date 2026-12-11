@@ -630,6 +630,15 @@ public class L2Attackable extends L2Npc
 
 	private void dropHuntItem(L2Player owner, HuntRewards.Drop drop, boolean atDeath)
 	{
+		// L2Nyx: auto loot, the winner of the drop gets it in the inventory instead of on the ground
+		if (Config.L2NYX_HUNT_AUTO_LOOT && owner != null && !owner.isDead())
+		{
+			if (drop.itemId() == HuntRewards.ADENA)
+				owner.addAdena("Loot", drop.count(), this, true);
+			else
+				owner.addItem("Loot", drop.itemId(), drop.count(), this, true, false);
+			return;
+		}
 		if (!atDeath)
 		{
 			dropItem(owner, drop.itemId(), Math.toIntExact(drop.count()));

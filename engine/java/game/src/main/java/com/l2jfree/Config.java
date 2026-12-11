@@ -3842,6 +3842,7 @@ public final class Config
 			L2NYX_MAX_BOXES_PER_IP = Integer.parseInt(customSettings.getProperty("L2NyxMaxBoxesPerIp", "0"));
 			L2NYX_HALF_ENCHANT_MULTISELLS = parseIdList(customSettings.getProperty("L2NyxHalfEnchantMultisells", ""));
 			L2NYX_SUBCLASS_START_LEVEL = Integer.parseInt(customSettings.getProperty("L2NyxSubclassStartLevel", "40"));
+			L2NYX_HUNT_AUTO_LOOT = Boolean.parseBoolean(customSettings.getProperty("L2NyxHuntAutoLoot", "false"));
 		}
 	}
 	
@@ -3855,6 +3856,8 @@ public final class Config
 	public static int[] L2NYX_HALF_ENCHANT_MULTISELLS = new int[0];
 	/** L2Nyx: the level a new subclass starts at; 40 on retail. */
 	public static int L2NYX_SUBCLASS_START_LEVEL = 40;
+	/** L2Nyx: monster drops go straight into the inventory of the player who wins them, solo or in a party. */
+	public static boolean L2NYX_HUNT_AUTO_LOOT = false;
 	
 	/** L2Nyx: whether the given multisell list keeps only half the enchant level on an upgrade. */
 	public static boolean isL2NyxHalfEnchantMultisell(int listId)
