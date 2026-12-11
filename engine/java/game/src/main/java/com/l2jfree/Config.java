@@ -3844,6 +3844,7 @@ public final class Config
 			L2NYX_SUBCLASS_START_LEVEL = Integer.parseInt(customSettings.getProperty("L2NyxSubclassStartLevel", "40"));
 			L2NYX_HUNT_AUTO_LOOT = Boolean.parseBoolean(customSettings.getProperty("L2NyxHuntAutoLoot", "false"));
 			L2NYX_INFINITE_SHOTS = Boolean.parseBoolean(customSettings.getProperty("L2NyxInfiniteShots", "false"));
+			L2NYX_SHOP_ENCHANT = Boolean.parseBoolean(customSettings.getProperty("L2NyxShopEnchant", "false"));
 		}
 	}
 	
@@ -3861,6 +3862,8 @@ public final class Config
 	public static boolean L2NYX_HUNT_AUTO_LOOT = false;
 	/** L2Nyx: every player weapon is always charged with soulshots and blessed spiritshots, no shot items needed. */
 	public static boolean L2NYX_INFINITE_SHOTS = false;
+	/** L2Nyx: Dynasty +15..20, Vesper +11..15 and Titanium +8..11 when bought from a shop. */
+	public static boolean L2NYX_SHOP_ENCHANT = false;
 	
 	/** L2Nyx: whether the given multisell list keeps only half the enchant level on an upgrade. */
 	public static boolean isL2NyxHalfEnchantMultisell(int listId)

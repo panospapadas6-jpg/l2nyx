@@ -93,4 +93,82 @@
     <ingredient id="4355" count="50"/>
     <production id="9440" count="1"/>
   </item>
+  <!-- Dynasty Platinum Plate -->
+  <item id="16">
+    <ingredient id="4357" count="1200"/>
+    <ingredient id="4355" count="300"/>
+    <production id="10227" count="1"/>
+  </item>
+  <!-- Dynasty Platinum Plate - Shield Master -->
+  <item id="17">
+    <ingredient id="4357" count="1200"/>
+    <ingredient id="4355" count="300"/>
+    <production id="10228" count="1"/>
+  </item>
+  <!-- Dynasty Platinum Plate - Weapon Master -->
+  <item id="18">
+    <ingredient id="4357" count="1200"/>
+    <ingredient id="4355" count="300"/>
+    <production id="10229" count="1"/>
+  </item>
+  <!-- Dynasty Platinum Plate - Force Master -->
+  <item id="19">
+    <ingredient id="4357" count="1200"/>
+    <ingredient id="4355" count="300"/>
+    <production id="10230" count="1"/>
+  </item>
+  <!-- Dynasty Platinum Plate - Bard -->
+  <item id="20">
+    <ingredient id="4357" count="1200"/>
+    <ingredient id="4355" count="300"/>
+    <production id="10231" count="1"/>
+  </item>
+  <!-- Dynasty Jewel Leather Mail -->
+  <item id="21">
+    <ingredient id="4357" count="1200"/>
+    <ingredient id="4355" count="300"/>
+    <production id="10232" count="1"/>
+  </item>
+  <!-- Dynasty Jewel Leather Mail - Dagger Master -->
+  <item id="22">
+    <ingredient id="4357" count="1200"/>
+    <ingredient id="4355" count="300"/>
+    <production id="10233" count="1"/>
+  </item>
+  <!-- Dynasty Jewel Leather Mail - Bow Master -->
+  <item id="23">
+    <ingredient id="4357" count="1200"/>
+    <ingredient id="4355" count="300"/>
+    <production id="10234" count="1"/>
+  </item>
+  <!-- Dynasty Silver Satin Tunic -->
+  <item id="24">
+    <ingredient id="4357" count="1200"/>
+    <ingredient id="4355" count="300"/>
+    <production id="10235" count="1"/>
+  </item>
+  <!-- Dynasty Silver Satin Tunic - Healer -->
+  <item id="25">
+    <ingredient id="4357" count="1200"/>
+    <ingredient id="4355" count="300"/>
+    <production id="10236" count="1"/>
+  </item>
+  <!-- Dynasty Silver Satin Tunic - Enchanter -->
+  <item id="26">
+    <ingredient id="4357" count="1200"/>
+    <ingredient id="4355" count="300"/>
+    <production id="10237" count="1"/>
+  </item>
+  <!-- Dynasty Silver Satin Tunic - Summoner -->
+  <item id="27">
+    <ingredient id="4357" count="1200"/>
+    <ingredient id="4355" count="300"/>
+    <production id="10238" count="1"/>
+  </item>
+  <!-- Dynasty Silver Satin Tunic - Human Wizard -->
+  <item id="28">
+    <ingredient id="4357" count="1200"/>
+    <ingredient id="4355" count="300"/>
+    <production id="10239" count="1"/>
+  </item>
 </list>

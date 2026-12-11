@@ -448,6 +448,13 @@ final class MultiSellAtomicExchange
 						L2Augmentation augmentation = i < augmentations.size() ? augmentations.get((int)i) : null;
 						item.setPreparedMultisellAttributes(augmentation, elementals);
 					}
+					else if (!template.isStackable())
+					{
+						// L2Nyx: Dynasty, Vesper and Titanium come already enchanted from the shop
+						int enchant = com.l2jfree.gameserver.model.nyx.NyxShopEnchant.enchantFor(product.getItemId());
+						if (enchant > 0)
+							item.setEnchantLevel(enchant);
+					}
 				}
 			}
 
