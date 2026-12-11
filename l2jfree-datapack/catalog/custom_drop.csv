@@ -206,3 +206,4 @@ npc_template_id,item_template_id,min_count,max_count,category,chance
 90110,11599,1,1,8,333
 90110,11600,1,1,8,333
 90110,11601,1,1,8,333
+29147,13002,3,3,50,1000000

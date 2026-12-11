@@ -26,10 +26,16 @@ MOUEN     = 30196 # Oren
 VISHOTSKY = 31981 # Schuttgart
 MATHIAS   = 31340 # Rune
 DEVICE    = 32496 # Escape Device
+SABRIEL   = 90005 # L2Nyx Kamaloka Teleporter (Giran)
+
+# L2Nyx Kamaloka: daily (24h) Labyrinth of the Abyss for level 85 parties.
+NYX_LEVEL = 85
+NYX_MIN_PARTY = 3 # GMs may enter alone to test
+NYX_MIN_PVP = 0   # Morpheus asks for 200 PvP kills
 
 MAX_DISTANCE = 500
 
-GUARDS = [BATHIS,LUCAS,GOSTA,MOUEN,VISHOTSKY,MATHIAS]
+GUARDS = [BATHIS,LUCAS,GOSTA,MOUEN,VISHOTSKY,MATHIAS,SABRIEL]
 BOSSES = [18554,18555,18558,18559,18562,18564,18566,18568,18571,18573,18577,29129,29132,29135,29138,29141,29144,29147]
 
 MOBS = [22485,22486,22487,22488,22489,22490,22491,22492,22493,22494,22495,22496,22497,22498,22499,22500,22501,22502,22503,22504,22505,25616,25617,25618,25619,25620,25621,25622]
@@ -53,7 +59,8 @@ KAMALOKA = {
 69: ["Kamaloka-69.xml",86400,18555,64,74,9,-10661,-174902,-10946, True],
 73: ["Kamaloka-73.xml",86400,18577,68,78,6,-55823,-212935,-8071, True],
 78: ["Kamaloka-78.xml",86400,18555,73,85,9,-10661,-174902,-10946, True],
-81: ["Kamaloka-81.xml",86400,18555,76,86,9,-10661,-174902,-10946, True]
+81: ["Kamaloka-81.xml",86400,18555,76,86,9,-10661,-174902,-10946, True],
+85: ["Kamaloka-Nyx.xml",86400,18555,80,85,9,-10661,-174902,-10946, True]
 }
 
 #LABYRINTHMOBS = LEVEL: [[ROOM1],[ROOM2],[ROOM3],[ROOM4]]
@@ -64,7 +71,8 @@ LABYRINTHMOBS = {
 59: [[22494],[22494,22495],[22496,25619],[29138]],
 69: [[22497],[22497,22498],[22499,25620],[29141]],
 78: [[22500],[22500,22501],[22502,25621],[29144]],
-81: [[22503],[22503,22504],[22505,25622],[29147]]
+81: [[22503],[22503,22504],[22505,25622],[29147]],
+85: [[22503],[22503,22504],[22505,25622],[29147]]
 }
 
 class PyObject:
@@ -184,6 +192,8 @@ def checkDistance(player) :
 def checkCondition(player,KamaInfo):
 	currentTime = System.currentTimeMillis()/1000
 	party = player.getParty()
+	if not party and KamaInfo[0] == "Kamaloka-Nyx.xml" and player.isGM():
+		return True
 	if not party:
 		player.sendPacket(SystemMessage(SystemMessageId.NOT_IN_PARTY_CANT_ENTER))
 		return False
@@ -191,6 +201,14 @@ def checkCondition(player,KamaInfo):
 	if party and party.getMemberCount() > KamaInfo[5]:
 		player.sendPacket(SystemMessage(SystemMessageId.PARTY_EXCEEDED_THE_LIMIT_CANT_ENTER))
 		return False
+	if KamaInfo[0] == "Kamaloka-Nyx.xml":
+		if party.getMemberCount() < NYX_MIN_PARTY and not player.isGM():
+			player.sendMessage("You need a party of at least " + str(NYX_MIN_PARTY) + " players to enter Kamaloka.")
+			return False
+		for partyMember in party.getPartyMembers().toArray():
+			if partyMember.getPvpKills() < NYX_MIN_PVP:
+				player.sendMessage(partyMember.getName() + " needs " + str(NYX_MIN_PVP) + " PvP kills to enter Kamaloka.")
+				return False
 	for partyMember in party.getPartyMembers().toArray():
 		if partyMember.getLevel() < KamaInfo[3] or partyMember.getLevel() > KamaInfo[4]:
 			sm = SystemMessage(SystemMessageId.C1_LEVEL_REQUIREMENT_NOT_SUFFICIENT)
@@ -227,8 +245,12 @@ def enterInstance(self,player,KamaInfo,level):
 	if not checkCondition(player,KamaInfo):
 		return 0
 	party = player.getParty()
+	if party:
+		members = party.getPartyMembers().toArray()
+	else:
+		members = [player] # GM alone, L2Nyx Kamaloka only
 	# Check for existing instances of party members
-	for partyMember in party.getPartyMembers().toArray():
+	for partyMember in members:
 		if partyMember.getInstanceId() != 0:
 			sm = SystemMessage(SystemMessageId.C1_IS_IN_LOCATION_THAT_CANNOT_BE_ENTERED)
 			sm.addPcName(partyMember)
@@ -240,14 +262,14 @@ def enterInstance(self,player,KamaInfo,level):
 	world.instanceId = instanceId
 	self.worlds[instanceId]=world
 	self.world_ids.append(instanceId)
-	if level in [29,39,49,59,69,78,81]:
+	if level in [29,39,49,59,69,78,81,85]:
 		world.level = level
 		startFirstRoom(self,world)
 	if debug:
 		print "Kamaloka: started " + template + " Instance: " +str(instanceId) + " created by player: " + str(player.getName())
 	# Teleport players
-	for partyMember in party.getPartyMembers().toArray():
-		partyMember.stopAllEffectsExceptThoseThatLastThroughDeath()
+	for partyMember in members:
+		partyMember.stopAllEffectsExceptNyxBuffs()
 		partyMember.clearSouls()
 		partyMember.clearCharges()
 		teleportplayer(self,partyMember,KamaInfo,instanceId)
@@ -288,6 +310,7 @@ class Kamaloka(JQuest):
 		st = player.getQuestState(qn)
 		npcId = npc.getNpcId()
 		if not st:
+			st = self.newQuestState(player)
 			st.setState(State.STARTED)
 		if npcId == BATHIS:
 			htmltext = "start-bathis.htm"
@@ -301,6 +324,8 @@ class Kamaloka(JQuest):
 			htmltext = "start-vishotsky.htm"
 		elif npcId == MATHIAS:
 			htmltext = "start-mathias.htm"
+		elif npcId == SABRIEL:
+			htmltext = "start-sabriel.htm"
 		elif npcId == DEVICE:
 			returnLocation = InstanceManager.getInstance().getInstance(player.getInstanceId()).getReturnTeleport()
 			KamaInfo = [0,0,0,0,0,0,returnLocation.getX(),returnLocation.getY(),returnLocation.getZ()]
