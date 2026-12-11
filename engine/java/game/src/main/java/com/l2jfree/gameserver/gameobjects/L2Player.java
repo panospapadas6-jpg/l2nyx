@@ -9897,6 +9897,8 @@ public final class L2Player extends L2Playable
 			 * 2. Register the correct _classId against applied 'classIndex'.
 			 */
 			
+			// L2Nyx: buffs from the Nyx buffer stay through the class change
+			final java.util.List<L2Skill> nyxBuffs = com.l2jfree.gameserver.model.nyx.NyxBuffs.collect(this);
 			store(Config.STORE_EFFECTS_ON_SUBCLASS_CHANGE);
 			
 			// clear charges
@@ -9974,7 +9976,7 @@ public final class L2Player extends L2Playable
 			for (L2Skill oldSkill : getAllSkills())
 				super.removeSkill(oldSkill);
 			
-			stopAllEffectsExceptThoseThatLastThroughDeath();
+			stopAllEffectsExceptNyxBuffs();
 			
 			restoreRecipeBook(false);
 			
@@ -9987,6 +9989,7 @@ public final class L2Player extends L2Playable
 			
 			getEffects().restoreEffects();
 			_effectsClassIndex = -1;
+			com.l2jfree.gameserver.model.nyx.NyxBuffs.restore(this, nyxBuffs);
 			updateEffectIcons();
 			
 			// If player has quest "422: Repent Your Sins", remove it

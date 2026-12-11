@@ -2,6 +2,7 @@
 # Ready packs for fighters and mages, buffs by category, heal, cancel,
 # and one personal scheme per character that is kept between sessions.
 from com.l2jfree.gameserver.datatables import SkillTable
+from com.l2jfree.gameserver.model.nyx import NyxBuffs
 from com.l2jfree.gameserver.model.quest import State
 from com.l2jfree.gameserver.model.quest.jython import QuestJython as JQuest
 
@@ -71,7 +72,7 @@ def buff(npc, target, skillId) :
    level = LEVELS.get(skillId)
    if not level : return
    skill = SkillTable.getInstance().getInfo(skillId, level)
-   if skill : skill.getEffects(npc, target)
+   if skill : NyxBuffs.give(npc, target, skill)
 
 def page(body) :
    return "<html><title>Nyx Prophet</title><body><center>" + body + "</center></body></html>"

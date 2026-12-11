@@ -107,6 +107,7 @@ import com.l2jfree.gameserver.network.packets.server.InventoryUpdate;
 import com.l2jfree.gameserver.network.packets.server.ItemList;
 import com.l2jfree.gameserver.network.packets.server.MagicSkillUse;
 import com.l2jfree.gameserver.network.packets.server.NpcHtmlMessage;
+import com.l2jfree.gameserver.model.nyx.NyxDropView;
 import com.l2jfree.gameserver.network.packets.server.RadarControl;
 import com.l2jfree.gameserver.network.packets.server.ServerObjectInfo;
 import com.l2jfree.gameserver.network.packets.server.SocialAction;
@@ -745,6 +746,22 @@ public class L2Npc extends L2Creature
 	@Override
 	public void onActionShift(L2Player player)
 	{
+		// L2Nyx: Shift+click on a monster shows its stats and drop list to everyone, GMs too (like Morpheus)
+		if (Config.ALT_GAME_VIEWNPC && this instanceof L2Attackable)
+		{
+			player.setTarget(this);
+			if (isAutoAttackable(player))
+			{
+				StatusUpdate su = new StatusUpdate(getObjectId());
+				su.addAttribute(StatusUpdate.CUR_HP, (int)getStatus().getCurrentHp());
+				su.addAttribute(StatusUpdate.MAX_HP, getMaxHp());
+				player.sendPacket(su);
+			}
+			NyxDropView.show(player, this);
+			player.sendPacket(ActionFailed.STATIC_PACKET);
+			return;
+		}
+		
 		// Check if the L2Player is a GM
 		if (player.getAccessLevel() >= Config.GM_ACCESSLEVEL)
 		{

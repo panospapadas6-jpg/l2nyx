@@ -541,7 +541,7 @@ public final class L2VillageMasterInstance extends L2NpcInstance
 					}
 					else if (player.modifySubClass(paramOne, paramTwo))
 					{
-						player.stopAllEffectsExceptThoseThatLastThroughDeath(); // all effects from old subclass stopped!
+						player.stopAllEffectsExceptNyxBuffs(); // all effects from old subclass stopped!
 						player.setActiveClass(paramOne);
 						
 						html.setFile("data/html/villagemaster/SubClass_ModifyOk.htm");

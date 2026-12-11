@@ -2025,10 +2025,10 @@ public abstract class L2Creature extends L2Object
 					pl.stopCharmOfLuck(true);
 			}
 			else
-				stopAllEffectsExceptThoseThatLastThroughDeath();
+				stopAllEffectsExceptNyxBuffs();
 		}
 		else
-			stopAllEffectsExceptThoseThatLastThroughDeath();
+			stopAllEffectsExceptNyxBuffs();
 		
 		if (this instanceof L2Player && ((L2Player)this).getAgathionId() != 0)
 			((L2Player)this).setAgathionId(0);
@@ -3269,6 +3269,14 @@ public abstract class L2Creature extends L2Object
 	public final void stopAllEffectsExceptThoseThatLastThroughDeath()
 	{
 		getEffects().stopAllEffectsExceptThoseThatLastThroughDeath();
+		
+		broadcastFullInfo();
+	}
+	
+	/** L2Nyx: on death and subclass change the buffs from the Nyx buffer stay. */
+	public final void stopAllEffectsExceptNyxBuffs()
+	{
+		getEffects().stopAllEffectsExceptNyxBuffs();
 		
 		broadcastFullInfo();
 	}

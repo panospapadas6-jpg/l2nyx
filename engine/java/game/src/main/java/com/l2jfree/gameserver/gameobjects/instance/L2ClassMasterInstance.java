@@ -391,7 +391,13 @@ public final class L2ClassMasterInstance extends L2NpcInstance
 		try
 		{
 			int val = Integer.parseInt(request.substring(2));
-			checkAndChangeClass(player, val);
+			if (checkAndChangeClass(player, val))
+			{
+				// L2Nyx: players start at 85, so offer the next occupation straight away
+				player.sendPacket(new TutorialCloseHtml());
+				showQuestionMark(player);
+				return;
+			}
 		}
 		catch (Exception e)
 		{
@@ -417,6 +423,8 @@ public final class L2ClassMasterInstance extends L2NpcInstance
 			return;
 		
 		player.sendPacket(new TutorialShowQuestionMark(1001));
+		// L2Nyx: open the class choice window by itself instead of waiting for a click on the question mark
+		showTutorialHtml(player);
 	}
 	
 	private static final void showHtmlMenu(L2Player player, int objectId, int level)

@@ -1,6 +1,7 @@
 # L2Nyx: the Nyx Book panel. The Nyx Book item (5588) and every "_nyx" bypass land here,
 # anywhere in the world, with npc = None.
 from com.l2jfree.gameserver.datatables import SkillTable
+from com.l2jfree.gameserver.model.nyx import NyxBuffs
 from com.l2jfree.gameserver.datatables import MultisellTable
 from com.l2jfree.gameserver.model.zone import L2Zone
 from com.l2jfree.gameserver.model.quest.jython import QuestJython as JQuest
@@ -106,7 +107,7 @@ def blocked(player, action) :
 def applyBuffs(player, pairs) :
    for skillId, level in pairs :
       skill = SkillTable.getInstance().getInfo(skillId, level)
-      if skill : skill.getEffects(player, player)
+      if skill : NyxBuffs.give(player, player, skill)
 
 class Quest (JQuest) :
 

@@ -25,6 +25,7 @@ import org.slf4j.LoggerFactory;
 
 import com.l2jfree.Config;
 import com.l2jfree.gameserver.gameobjects.L2Creature;
+import com.l2jfree.gameserver.model.nyx.NyxBuffs;
 import com.l2jfree.gameserver.model.skills.L2Skill;
 import com.l2jfree.gameserver.model.skills.effects.L2Effect;
 import com.l2jfree.gameserver.model.skills.templates.L2EffectType;
@@ -507,6 +508,20 @@ public class CreatureEffects
 	public final void stopAllEffectsExceptThoseThatLastThroughDeath()
 	{
 		stopAllEffects(false);
+	}
+	
+	/** L2Nyx: like {@link #stopAllEffectsExceptThoseThatLastThroughDeath()}, but buffs from the Nyx buffer stay too. */
+	public final void stopAllEffectsExceptNyxBuffs()
+	{
+		for (int index = _effects.size() - 1; index >= 0; index = Math.min(index - 1, _effects.size() - 1))
+		{
+			final L2Effect e = _effects.get(index);
+			
+			if (e.isStayAfterDeath() || NyxBuffs.isPermanent(e))
+				continue;
+			
+			e.exit();
+		}
 	}
 	
 	public final void dispelBuff(int skillId, int skillLvl)
