@@ -3,272 +3,206 @@
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:schemaLocation="http://www.l2jfree.com ../templates/exchange.xsd">
   <!-- L2Nyx: Mysterious Merchant - Hair accessories -->
-  <!-- Human Veteran's Circlet -->
-  <item id="1">
-    <ingredient id="4357" count="50000"/>
-    <ingredient id="4356" count="3"/>
-    <production id="9410" count="1"/>
-  </item>
-  <!-- Elven Veteran's Circlet -->
-  <item id="2">
-    <ingredient id="4357" count="50000"/>
-    <ingredient id="4356" count="3"/>
-    <production id="9411" count="1"/>
-  </item>
-  <!-- Dark Elven Veteran's Circlet -->
-  <item id="3">
-    <ingredient id="4357" count="50000"/>
-    <ingredient id="4356" count="3"/>
-    <production id="9412" count="1"/>
-  </item>
-  <!-- Orcish Veteran's Circlet -->
-  <item id="4">
-    <ingredient id="4357" count="50000"/>
-    <ingredient id="4356" count="3"/>
-    <production id="9413" count="1"/>
-  </item>
-  <!-- Dwarf Veteran's Circlet -->
-  <item id="5">
-    <ingredient id="4357" count="50000"/>
-    <ingredient id="4356" count="3"/>
-    <production id="9414" count="1"/>
-  </item>
-  <!-- Kamaelic Veteran's Circlet -->
-  <item id="6">
-    <ingredient id="4357" count="50000"/>
-    <ingredient id="4356" count="3"/>
-    <production id="9415" count="1"/>
-  </item>
-  <!-- Angel Halo -->
-  <item id="7">
-    <ingredient id="4357" count="50000"/>
-    <ingredient id="4356" count="3"/>
-    <production id="8920" count="1"/>
-  </item>
   <!-- Refined Black Feather Mask -->
-  <item id="8">
+  <item id="1">
     <ingredient id="4357" count="50000"/>
     <ingredient id="4356" count="3"/>
     <production id="14747" count="1"/>
   </item>
-  <!-- White Half Mask -->
-  <item id="9">
-    <ingredient id="4357" count="50000"/>
-    <ingredient id="4356" count="3"/>
-    <production id="10176" count="1"/>
-  </item>
-  <!-- Black Half Mask -->
-  <item id="10">
-    <ingredient id="4357" count="50000"/>
-    <ingredient id="4356" count="3"/>
-    <production id="10177" count="1"/>
-  </item>
   <!-- Goddess Circlet -->
-  <item id="11">
+  <item id="2">
     <ingredient id="4357" count="50000"/>
     <ingredient id="4356" count="3"/>
     <production id="8917" count="1"/>
   </item>
   <!-- Luxurious Gold Circlet -->
-  <item id="12">
+  <item id="3">
     <ingredient id="4357" count="50000"/>
     <ingredient id="4356" count="3"/>
     <production id="8914" count="1"/>
   </item>
   <!-- Luxurious Silver Circlet -->
-  <item id="13">
+  <item id="4">
     <ingredient id="4357" count="50000"/>
     <ingredient id="4356" count="3"/>
     <production id="8915" count="1"/>
   </item>
   <!-- Plastic Hair -->
-  <item id="14">
+  <item id="5">
     <ingredient id="4357" count="50000"/>
     <ingredient id="4356" count="3"/>
     <production id="20325" count="1"/>
   </item>
   <!-- Leather Cap -->
-  <item id="15">
+  <item id="6">
     <ingredient id="4357" count="50000"/>
     <ingredient id="4356" count="3"/>
     <production id="8918" count="1"/>
   </item>
   <!-- Teddy Bear Hat -->
-  <item id="16">
+  <item id="7">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="8560" count="1"/>
   </item>
   <!-- Piggy Hat -->
-  <item id="17">
+  <item id="8">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="8561" count="1"/>
   </item>
   <!-- Jester Hat -->
-  <item id="18">
+  <item id="9">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="8562" count="1"/>
   </item>
   <!-- Wizard Hat -->
-  <item id="19">
+  <item id="10">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="8563" count="1"/>
   </item>
   <!-- Dapper Cap -->
-  <item id="20">
+  <item id="11">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="8564" count="1"/>
   </item>
   <!-- Romantic Chapeau -->
-  <item id="21">
+  <item id="12">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="8565" count="1"/>
   </item>
   <!-- Santa's Antlers -->
-  <item id="22">
+  <item id="13">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="8936" count="1"/>
   </item>
   <!-- Straw Hat -->
-  <item id="23">
+  <item id="14">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="10248" count="1"/>
   </item>
   <!-- Wolf Hat -->
-  <item id="24">
+  <item id="15">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="12785" count="1"/>
   </item>
   <!-- Afro Hair -->
-  <item id="25">
+  <item id="16">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="20017" count="1"/>
   </item>
   <!-- Gold Afro -->
-  <item id="26">
+  <item id="17">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="20275" count="1"/>
   </item>
   <!-- Pink Afro -->
-  <item id="27">
+  <item id="18">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="20276" count="1"/>
   </item>
   <!-- Kat the Cat Hat -->
-  <item id="28">
+  <item id="19">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="20031" count="1"/>
   </item>
   <!-- Skull Hat -->
-  <item id="29">
+  <item id="20">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="20032" count="1"/>
   </item>
   <!-- Panda Hat -->
-  <item id="30">
+  <item id="21">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="10243" count="1"/>
   </item>
   <!-- Frog Hat -->
-  <item id="31">
+  <item id="22">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="10246" count="1"/>
   </item>
   <!-- Chicken Hat -->
-  <item id="32">
+  <item id="23">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="10249" count="1"/>
   </item>
-  <!-- Demon Circlet -->
-  <item id="33">
-    <ingredient id="4357" count="10000"/>
-    <ingredient id="4356" count="1"/>
-    <production id="8921" count="1"/>
-  </item>
   <!-- Pirate Hat -->
-  <item id="34">
+  <item id="24">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="8922" count="1"/>
   </item>
   <!-- Diadem -->
-  <item id="35">
+  <item id="25">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="8559" count="1"/>
   </item>
   <!-- Feathered Hat -->
-  <item id="36">
+  <item id="26">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="8185" count="1"/>
   </item>
   <!-- Artisan's Goggles -->
-  <item id="37">
+  <item id="27">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="8186" count="1"/>
   </item>
   <!-- Little Angel Wings -->
-  <item id="38">
+  <item id="28">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="8188" count="1"/>
   </item>
   <!-- Demon Horns -->
-  <item id="39">
+  <item id="29">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="8187" count="1"/>
   </item>
   <!-- Fairy Antennae -->
-  <item id="40">
+  <item id="30">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="8189" count="1"/>
   </item>
   <!-- Cat Ear -->
-  <item id="41">
+  <item id="31">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="6843" count="1"/>
   </item>
   <!-- Rabbit Ears -->
-  <item id="42">
+  <item id="32">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="7683" count="1"/>
   </item>
   <!-- Raccoon Ears -->
-  <item id="43">
+  <item id="33">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="7680" count="1"/>
   </item>
-  <!-- Goggle -->
-  <item id="44">
-    <ingredient id="4357" count="10000"/>
-    <ingredient id="4356" count="1"/>
-    <production id="20321" count="1"/>
-  </item>
   <!-- Napoleon Hat -->
-  <item id="45">
+  <item id="34">
     <ingredient id="4357" count="10000"/>
     <ingredient id="4356" count="1"/>
     <production id="20322" count="1"/>
