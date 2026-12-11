@@ -2,10 +2,12 @@
 <list xmlns="http://www.l2jfree.com"
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:schemaLocation="http://www.l2jfree.com ../templates/exchange.xsd">
-  <!-- L2Nyx: Special Craft Blacksmith - runes and exchange -->
+  <!-- L2Nyx: Special Craft Blacksmith - runes and exchange (prices of L2Morpheus) -->
   <!-- Titanium Rune -->
   <item id="1">
     <ingredient id="-300" count="500"/>
+    <ingredient id="6393" count="4"/>
+    <ingredient id="4676" count="3"/>
     <ingredient id="4356" count="3"/>
     <ingredient id="50100" count="20"/>
     <ingredient id="50101" count="20"/>
@@ -16,6 +18,8 @@
   <!-- Unique Rune -->
   <item id="2">
     <ingredient id="-300" count="1000"/>
+    <ingredient id="6393" count="5"/>
+    <ingredient id="4676" count="4"/>
     <ingredient id="4356" count="4"/>
     <ingredient id="50100" count="25"/>
     <ingredient id="50101" count="25"/>
@@ -33,9 +37,16 @@
     <ingredient id="6673" count="1"/>
     <production id="57" count="1000000000"/>
   </item>
-  <!-- Essence of Kamaloka (Morpheus: 3 Medal of Victory + 3 Gold + 1 Glittering Medal; L2Nyx has no event medals) -->
+  <!-- Essence of Kamaloka -->
   <item id="5">
+    <ingredient id="4676" count="3"/>
     <ingredient id="4356" count="3"/>
+    <ingredient id="6393" count="1"/>
     <production id="13002" count="1"/>
+  </item>
+  <!-- Medal of Victory -->
+  <item id="6">
+    <ingredient id="99948" count="2"/>
+    <production id="4676" count="1"/>
   </item>
 </list>

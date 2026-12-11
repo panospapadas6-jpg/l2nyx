@@ -2,31 +2,41 @@
 <list xmlns="http://www.l2jfree.com"
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:schemaLocation="http://www.l2jfree.com ../templates/exchange.xsd">
-  <!-- L2Nyx: FvP Merchant - Consumables (Event Kill Tokens count as PvP Tokens) -->
+  <!-- L2Nyx: FvP Merchant - Consumables (prices of L2Morpheus) -->
   <!-- Color Name -->
   <item id="1">
-    <ingredient id="4356" count="30"/>
+    <ingredient id="4356" count="15"/>
+    <ingredient id="99948" count="15"/>
+    <ingredient id="4676" count="2"/>
     <production id="13021" count="1"/>
   </item>
   <!-- Blessed Scroll: Enchant Weapon (S) x2 -->
   <item id="2">
-    <ingredient id="4356" count="80"/>
+    <ingredient id="4356" count="40"/>
+    <ingredient id="99948" count="40"/>
+    <ingredient id="4676" count="2"/>
     <production id="6577" count="2"/>
   </item>
   <!-- Blessed Scroll: Enchant Armor (S) x4 -->
   <item id="3">
-    <ingredient id="4356" count="80"/>
+    <ingredient id="4356" count="40"/>
+    <ingredient id="99948" count="40"/>
+    <ingredient id="4676" count="2"/>
     <production id="6578" count="4"/>
   </item>
   <!-- Clan Skill Aquisition -->
   <item id="4">
     <ingredient id="-300" count="300"/>
+    <ingredient id="4676" count="5"/>
+    <ingredient id="6393" count="3"/>
     <ingredient id="4356" count="2"/>
     <production id="96001" count="1"/>
   </item>
   <!-- Divine Tome of Level -->
   <item id="5">
     <ingredient id="-300" count="500"/>
+    <ingredient id="4676" count="5"/>
+    <ingredient id="6393" count="5"/>
     <ingredient id="4356" count="3"/>
     <production id="99991" count="1"/>
   </item>
