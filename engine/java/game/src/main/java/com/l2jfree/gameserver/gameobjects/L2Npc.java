@@ -2718,6 +2718,9 @@ public class L2Npc extends L2Creature
 	}
 	
 	@Override
+	/** L2Nyx: Oblivion Knight (farm zone), shown bigger. */
+	public static final int NYX_GIANT_NPC = 90111;
+	
 	public void onSpawn()
 	{
 		if (_inventory != null)
@@ -2727,6 +2730,9 @@ public class L2Npc extends L2Creature
 		
 		setQuestFirstAttacker(null);
 		setQuestAttackStatus(Quest.ATTACK_NOONE);
+		// L2Nyx: the Oblivion Knight of the farm zone is shown bigger, like on L2Morpheus
+		if (getNpcId() == NYX_GIANT_NPC)
+			startAbnormalEffect(com.l2jfree.gameserver.model.skills.effects.AbnormalEffect.GROW);
 		if (getTemplate().getEventQuests(Quest.QuestEventType.ON_SPAWN) != null)
 			for (Quest quest : getTemplate().getEventQuests(Quest.QuestEventType.ON_SPAWN))
 				quest.notifySpawn(this);
