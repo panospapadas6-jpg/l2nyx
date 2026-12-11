@@ -48,6 +48,8 @@ public class PlayerInventory extends Inventory
 	public PlayerInventory(L2Player owner)
 	{
 		_owner = owner;
+		// L2Nyx: Vesper and Dynasty jewel set bonuses
+		addPaperdollListener(new com.l2jfree.gameserver.model.nyx.NyxJewelSets.Listener(owner));
 	}
 
 	@Override

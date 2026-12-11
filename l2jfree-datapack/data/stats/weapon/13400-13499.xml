@@ -173,6 +173,7 @@
       <mul order="0x30" stat="bowWpnVuln" val="0.9"/>
       <mul order="0x30" stat="crossbowWpnVuln" val="0.9"/>
       <add order="0x10" stat="reflectSkillPhysic" val="3"/>
+      <add order="0x40" stat="rPerfShld" val="2"/>
     </for>
   </item>
 </list>

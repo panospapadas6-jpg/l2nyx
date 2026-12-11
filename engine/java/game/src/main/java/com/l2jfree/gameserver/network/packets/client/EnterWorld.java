@@ -172,6 +172,7 @@ public class EnterWorld extends L2ClientPacket
 			activeChar.addItem("NyxBook", NyxBook.NYX_BOOK, 1, null, false);
 		// L2Nyx: the stats of the Class Path talents
 		NyxClassPath.onEnterWorld(activeChar);
+		com.l2jfree.gameserver.model.nyx.NyxJewelSets.refresh(activeChar);
 		sendPacket(new ItemList(activeChar, false));
 		activeChar.getMacroses().sendUpdate();
 		sendPacket(new ShortCutInit(activeChar));

@@ -103,6 +103,8 @@
       <add order="0x10" stat="cAtkAdd" val="700"/>
       <add order="0x10" stat="absorbDam" val="4"/>
       <mul order="0x30" stat="blowRate" val="1.08"/>
+      <add order="0x40" stat="skillCritRate" val="10"/>
+      <mul order="0x30" stat="pSkillPower" val="1.04"/>
     </for>
   </item>
   <item id="8922" name="Pirate Hat">
@@ -127,6 +129,12 @@
       <mul order="0x30" stat="cAtk" val="1.05"/>
       <mul order="0x30" stat="sleepVuln" val="0.3"/>
       <mul order="0x30" stat="swordWpnVuln" val="0.9"/>
+      <add order="0x40" stat="absorbCpPercent" val="4"/>
+      <add order="0x40" stat="mCritRate" val="65"/>
+      <mul order="0x30" stat="cAtk" val="1.2"><player hp="50"/></mul>
+      <add order="0x10" stat="rEvas" val="12"><player hp="35"/></add>
+      <add order="0x40" stat="absEvas" val="20"><player hp="12"/></add>
+      <add order="0x10" stat="pSkillEvas" val="15"><player hp="12"/></add>
     </for>
   </item>
   <item id="8936" name="Santa's Antlers">

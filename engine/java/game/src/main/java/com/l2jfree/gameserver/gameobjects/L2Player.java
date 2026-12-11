@@ -9990,6 +9990,7 @@ public final class L2Player extends L2Playable
 			getEffects().restoreEffects();
 			_effectsClassIndex = -1;
 			com.l2jfree.gameserver.model.nyx.NyxBuffs.restore(this, nyxBuffs);
+			com.l2jfree.gameserver.model.nyx.NyxJewelSets.refresh(this);
 			updateEffectIcons();
 			
 			// If player has quest "422: Repent Your Sins", remove it

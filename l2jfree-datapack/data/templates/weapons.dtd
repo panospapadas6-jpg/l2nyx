@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <!-- Overriding %condition; from conditions.dtd -->
-<!ENTITY % condition "and|or|not|player|game">
+<!ENTITY % condition "and|or|not|player|target|using|game">
 
 <!ENTITY % conditions.dtd SYSTEM "conditions.dtd"> %conditions.dtd;
 <!ENTITY % func "set|add|sub|mul|enchant">

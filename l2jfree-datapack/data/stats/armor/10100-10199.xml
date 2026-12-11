@@ -131,6 +131,7 @@
       <add order="0x10" stat="rShld" val="12"/>
       <mul order="0x30" stat="mReuse" val="0.88"/>
       <add order="0x10" stat="pSkillEvas" val="4"/>
+      <add order="0x40" stat="bonusHp" val="70"/>
     </for>
   </item>
   <item id="10177" name="Black Half Mask">

@@ -46,6 +46,7 @@
   <item id="20321" name="Goggle">
     <for>
       <add order="0x10" stat="accCombat" val="20"/>
+      <add order="0x10" stat="pAtkRange" val="100"><using kind="Bow,Crossbow"/></add>
     </for>
   </item>
   <item id="20322" name="Napoleon Hat">

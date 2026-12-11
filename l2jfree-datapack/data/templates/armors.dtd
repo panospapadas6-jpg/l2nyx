@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <!-- Overriding %condition; from conditions.dtd -->
-<!ENTITY % condition "and|or|not|player">
+<!ENTITY % condition "and|or|not|player|target|using|game">
 
 <!ENTITY % conditions.dtd SYSTEM "conditions.dtd"> %conditions.dtd;
 <!ENTITY % func "set|add|sub|mul|enchant">
@@ -40,7 +40,7 @@
 <!ATTLIST mul     val CDATA #REQUIRED>
 <!ATTLIST enchant val CDATA #REQUIRED>
 <!ELEMENT set     EMPTY>
-<!ELEMENT add     EMPTY>
-<!ELEMENT sub     EMPTY>
-<!ELEMENT mul     EMPTY>
+<!ELEMENT add (%condition;)?>
+<!ELEMENT sub (%condition;)?>
+<!ELEMENT mul (%condition;)?>
 <!ELEMENT enchant EMPTY>

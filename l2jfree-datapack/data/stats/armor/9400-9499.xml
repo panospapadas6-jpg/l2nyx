@@ -96,6 +96,12 @@
       <add order="0x10" stat="DEX" val="1"/>
       <add order="0x10" stat="runSpd" val="2"/>
       <add order="0x40" stat="maxCp" val="1500"/>
+      <mul order="0x30" stat="pvpPhysDmg" val="1.12"><target race="Kamael"/></mul>
+      <mul order="0x30" stat="pvpMagicalDmg" val="1.12"><target race="Kamael"/></mul>
+      <mul order="0x30" stat="pvpPhysSkillsDmg" val="1.12"><target race="Kamael"/></mul>
+      <mul order="0x30" stat="pvpPhysDef" val="0.87"><target race="Human"/></mul>
+      <mul order="0x30" stat="pvpMagicalDef" val="0.87"><target race="Human"/></mul>
+      <mul order="0x30" stat="pvpPhysSkillsDef" val="0.87"><target race="Human"/></mul>
     </for>
   </item>
   <item id="9411" name="Elven Veteran's Circlet">
@@ -109,6 +115,12 @@
       <add order="0x10" stat="DEX" val="1"/>
       <add order="0x10" stat="runSpd" val="2"/>
       <add order="0x40" stat="maxCp" val="1500"/>
+      <mul order="0x30" stat="pvpPhysDmg" val="1.12"><target race="Darkelf"/></mul>
+      <mul order="0x30" stat="pvpMagicalDmg" val="1.12"><target race="Darkelf"/></mul>
+      <mul order="0x30" stat="pvpPhysSkillsDmg" val="1.12"><target race="Darkelf"/></mul>
+      <mul order="0x30" stat="pvpPhysDef" val="0.87"><target race="Elf"/></mul>
+      <mul order="0x30" stat="pvpMagicalDef" val="0.87"><target race="Elf"/></mul>
+      <mul order="0x30" stat="pvpPhysSkillsDef" val="0.87"><target race="Elf"/></mul>
     </for>
   </item>
   <item id="9412" name="Dark Elven Veteran's Circlet">
@@ -122,6 +134,12 @@
       <add order="0x10" stat="DEX" val="1"/>
       <add order="0x10" stat="runSpd" val="2"/>
       <add order="0x40" stat="maxCp" val="3000"/>
+      <mul order="0x30" stat="pvpPhysDmg" val="1.12"><target race="Elf"/></mul>
+      <mul order="0x30" stat="pvpMagicalDmg" val="1.12"><target race="Elf"/></mul>
+      <mul order="0x30" stat="pvpPhysSkillsDmg" val="1.12"><target race="Elf"/></mul>
+      <mul order="0x30" stat="pvpPhysDef" val="0.87"><target race="Darkelf"/></mul>
+      <mul order="0x30" stat="pvpMagicalDef" val="0.87"><target race="Darkelf"/></mul>
+      <mul order="0x30" stat="pvpPhysSkillsDef" val="0.87"><target race="Darkelf"/></mul>
     </for>
   </item>
   <item id="9413" name="Orcish Veteran's Circlet">
@@ -135,6 +153,12 @@
       <add order="0x10" stat="DEX" val="1"/>
       <add order="0x10" stat="runSpd" val="2"/>
       <add order="0x40" stat="maxCp" val="1500"/>
+      <mul order="0x30" stat="pvpPhysDmg" val="1.12"><target race="Dwarf"/></mul>
+      <mul order="0x30" stat="pvpMagicalDmg" val="1.12"><target race="Dwarf"/></mul>
+      <mul order="0x30" stat="pvpPhysSkillsDmg" val="1.12"><target race="Dwarf"/></mul>
+      <mul order="0x30" stat="pvpPhysDef" val="0.87"><target race="Orc"/></mul>
+      <mul order="0x30" stat="pvpMagicalDef" val="0.87"><target race="Orc"/></mul>
+      <mul order="0x30" stat="pvpPhysSkillsDef" val="0.87"><target race="Orc"/></mul>
     </for>
   </item>
   <item id="9414" name="Dwarf Veteran's Circlet">
@@ -148,6 +172,12 @@
       <add order="0x10" stat="DEX" val="1"/>
       <add order="0x10" stat="runSpd" val="2"/>
       <add order="0x40" stat="maxCp" val="1500"/>
+      <mul order="0x30" stat="pvpPhysDmg" val="1.12"><target race="Orc"/></mul>
+      <mul order="0x30" stat="pvpMagicalDmg" val="1.12"><target race="Orc"/></mul>
+      <mul order="0x30" stat="pvpPhysSkillsDmg" val="1.12"><target race="Orc"/></mul>
+      <mul order="0x30" stat="pvpPhysDef" val="0.87"><target race="Dwarf"/></mul>
+      <mul order="0x30" stat="pvpMagicalDef" val="0.87"><target race="Dwarf"/></mul>
+      <mul order="0x30" stat="pvpPhysSkillsDef" val="0.87"><target race="Dwarf"/></mul>
     </for>
   </item>
   <item id="9415" name="Kamaelic Veteran's Circlet">
@@ -161,6 +191,12 @@
       <add order="0x10" stat="DEX" val="1"/>
       <add order="0x10" stat="runSpd" val="2"/>
       <add order="0x40" stat="maxCp" val="1500"/>
+      <mul order="0x30" stat="pvpPhysDmg" val="1.12"><target race="Human"/></mul>
+      <mul order="0x30" stat="pvpMagicalDmg" val="1.12"><target race="Human"/></mul>
+      <mul order="0x30" stat="pvpPhysSkillsDmg" val="1.12"><target race="Human"/></mul>
+      <mul order="0x30" stat="pvpPhysDef" val="0.87"><target race="Kamael"/></mul>
+      <mul order="0x30" stat="pvpMagicalDef" val="0.87"><target race="Kamael"/></mul>
+      <mul order="0x30" stat="pvpPhysSkillsDef" val="0.87"><target race="Kamael"/></mul>
     </for>
   </item>
   <item id="9416" name="Dynasty Breast Plate">

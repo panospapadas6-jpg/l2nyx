@@ -39,6 +39,21 @@ public enum Stats
 	HEAL_PROFICIENCY("giveHp"),
 	HEAL_STATIC_BONUS("bonusHp"),
 	
+	// L2Nyx: item effects from the L2Morpheus descriptions
+	SKILL_CRIT_RATE("skillCritRate"), // physical skill critical chance, in percent points
+	P_SKILL_POWER("pSkillPower"), // physical skill damage multiplier
+	TRUE_DAMAGE("trueDmg"), // flat damage added to every physical hit and skill
+	MAGIC_TRUE_DAMAGE("mTrueDmg"), // flat damage added to every spell
+	MAGIC_CRIT_DAMAGE("mCritDmg"), // magic critical damage multiplier
+	ABSOLUTE_EVASION("absEvas"), // chance in percent to dodge a normal hit no matter the accuracy
+	P_DEF_IGNORE("pDefIgnore"), // percent of the target's P.Def ignored
+	M_DEF_IGNORE("mDefIgnore"), // percent of the target's M.Def ignored
+	SHIELD_IGNORE("shldIgnore"), // chance in percent to ignore the target's shield
+	PERFECT_SHIELD_RATE("rPerfShld"), // perfect shield block chance, in percent points
+	SHIELD_DAMAGE_REDUCE("shldDmgReduce"), // flat damage taken less after a successful shield block
+	DAMAGE_TAKEN_REDUCE("dmgReduce"), // flat damage taken less from every hit and spell
+	MAX_DAMAGE_TAKEN("maxDmgTaken"), // the most physical damage one hit can do to you (0 = no cap)
+	
 	// Atk & Def
 	POWER_DEFENCE("pDef"),
 	MAGIC_DEFENCE("mDef"),

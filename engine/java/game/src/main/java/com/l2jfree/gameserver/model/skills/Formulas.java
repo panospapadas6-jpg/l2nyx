@@ -1425,7 +1425,13 @@ public final class Formulas
 			damage += skillPower;
 		}
 		
+		// L2Nyx: physical skill damage bonus
+		if (skill != null)
+			damage *= attacker.calcStat(Stats.P_SKILL_POWER, 1, target, skill);
+		
 		double defence = target.getPDef(attacker);
+		// L2Nyx: part of the target's P.Def is ignored
+		defence *= 1 - Math.min(0.9, attacker.calcStat(Stats.P_DEF_IGNORE, 0, target, skill) / 100);
 		
 		switch (shld)
 		{
@@ -1527,6 +1533,17 @@ public final class Formulas
 		else if (attacker instanceof L2Npc)
 			damage *= Config.ALT_NPC_PHYSICAL_DAMAGE_MULTI;
 		
+		// L2Nyx: true damage, flat damage reductions and the damage cap
+		damage += attacker.calcStat(Stats.TRUE_DAMAGE, 0, target, skill);
+		if (shld == SHIELD_DEFENSE_SUCCEED)
+			damage -= target.calcStat(Stats.SHIELD_DAMAGE_REDUCE, 0, attacker, skill);
+		damage -= target.calcStat(Stats.DAMAGE_TAKEN_REDUCE, 0, attacker, skill);
+		final double cap = target.calcStat(Stats.MAX_DAMAGE_TAKEN, 0, attacker, skill);
+		if (cap > 0 && damage > cap)
+			damage = cap;
+		if (damage < 1)
+			damage = 1;
+		
 		return GlobalRestrictions.calcDamage(attacker, target, damage, skill);
 	}
 	
@@ -1586,6 +1603,8 @@ public final class Formulas
 	{
 		double mAtk = attacker.getMAtk(target, skill);
 		double mDef = target.getMDef(attacker, skill);
+		// L2Nyx: part of the target's M.Def is ignored
+		mDef *= 1 - Math.min(0.9, attacker.calcStat(Stats.M_DEF_IGNORE, 0, target, skill) / 100);
 		
 		switch (shld)
 		{
@@ -1638,6 +1657,8 @@ public final class Formulas
 				damage *= Config.ALT_MCRIT_PVP_RATE;
 			else
 				damage *= Config.ALT_MCRIT_RATE;
+			// L2Nyx: magic critical damage bonus
+			damage *= attacker.calcStat(Stats.MAGIC_CRIT_DAMAGE, 1, target, skill);
 		}
 		
 		//random magic damage
@@ -1657,6 +1678,13 @@ public final class Formulas
 			damage *= Config.ALT_PETS_MAGICAL_DAMAGE_MULTI;
 		else if (attacker instanceof L2Npc)
 			damage *= Config.ALT_NPC_MAGICAL_DAMAGE_MULTI;
+		
+		// L2Nyx: true damage on spells and flat damage reduction
+		if (damage > 1)
+		{
+			damage += attacker.calcStat(Stats.MAGIC_TRUE_DAMAGE, 0, target, skill);
+			damage = Math.max(1, damage - target.calcStat(Stats.DAMAGE_TAKEN_REDUCE, 0, attacker, skill));
+		}
 		
 		return GlobalRestrictions.calcDamage(attacker, target, damage, skill);
 	}
@@ -1688,7 +1716,9 @@ public final class Formulas
 	/** Returns true in case of critical hit */
 	public static boolean calcSkillCrit(L2Creature attacker, L2Creature target, L2Skill skill)
 	{
-		final double rate = skill.getBaseCritRate() * 10 * Formulas.getSTRBonus(attacker);
+		double rate = skill.getBaseCritRate() * 10 * Formulas.getSTRBonus(attacker);
+		// L2Nyx: skill critical chance bonus, in percent points
+		rate += attacker.calcStat(Stats.SKILL_CRIT_RATE, 0, target, skill) * 10;
 		
 		return calcCrit(attacker, target, rate);
 	}
@@ -1929,6 +1959,10 @@ public final class Formulas
 		if (attacker instanceof L2GuardInstance)
 			return false;
 		
+		// L2Nyx: absolute evasion dodges the hit whatever the accuracy
+		if (Rnd.calcChance(target.calcStat(Stats.ABSOLUTE_EVASION, 0, attacker, null), 100))
+			return true;
+		
 		double chance = getBaseHitChance(attacker, target);
 		
 		switch (Direction.getDirection(attacker, target))
@@ -2071,8 +2105,13 @@ public final class Formulas
 		if (!Rnd.calcChance(shldRate, 100))
 			return SHIELD_DEFENSE_FAILED;
 		
+		// L2Nyx: some weapons go through the shield
+		if (Rnd.calcChance(attacker.calcStat(Stats.SHIELD_IGNORE, 0, target, skill), 100))
+			return SHIELD_DEFENSE_FAILED;
+		
+		final double perfect = Config.ALT_PERFECT_SHLD_BLOCK + target.calcStat(Stats.PERFECT_SHIELD_RATE, 0, attacker, skill);
 		byte shldSuccess =
-				Rnd.calcChance(Config.ALT_PERFECT_SHLD_BLOCK, 100) ? SHIELD_DEFENSE_PERFECT_BLOCK
+				Rnd.calcChance(perfect, 100) ? SHIELD_DEFENSE_PERFECT_BLOCK
 						: SHIELD_DEFENSE_SUCCEED;
 		
 		if (sendSysMsg && target instanceof L2Player)
