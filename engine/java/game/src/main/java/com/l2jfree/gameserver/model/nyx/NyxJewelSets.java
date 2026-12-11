@@ -127,11 +127,11 @@ public final class NyxJewelSets
 	/** Paperdoll listener that refreshes the set bonuses whenever a jewel goes on or off. */
 	public static final class Listener implements Inventory.PaperdollListener
 	{
-		private final Inventory _inventory;
+		private final L2Player _player;
 
-		public Listener(Inventory inventory)
+		public Listener(L2Player player)
 		{
-			_inventory = inventory;
+			_player = player;
 		}
 
 		private void update(int slot)
