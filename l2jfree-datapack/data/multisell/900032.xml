@@ -5,128 +5,182 @@
   <!-- L2Nyx: Mysterious Merchant - Titanium Weapons -->
   <!-- Titanium Cutter -->
   <item id="1">
-    <ingredient id="4357" count="12400"/>
-    <ingredient id="4355" count="6150"/>
-    <ingredient id="4356" count="5"/>
+    <ingredient id="50024" count="1"/>
+    <ingredient id="-300" count="500"/>
+    <ingredient id="4356" count="10"/>
+    <ingredient id="13002" count="5"/>
+    <ingredient id="6673" count="200"/>
+    <ingredient id="50107" count="5"/>
     <production id="80177" count="1"/>
   </item>
   <!-- Titanium Destroyer -->
   <item id="2">
-    <ingredient id="4357" count="12400"/>
-    <ingredient id="4355" count="6150"/>
-    <ingredient id="4356" count="5"/>
+    <ingredient id="50024" count="1"/>
+    <ingredient id="-300" count="500"/>
+    <ingredient id="4356" count="10"/>
+    <ingredient id="13002" count="5"/>
+    <ingredient id="6673" count="200"/>
+    <ingredient id="50107" count="5"/>
     <production id="80181" count="1"/>
   </item>
   <!-- Titanium Phantom -->
   <item id="3">
-    <ingredient id="4357" count="12400"/>
-    <ingredient id="4355" count="6150"/>
-    <ingredient id="4356" count="5"/>
+    <ingredient id="50024" count="1"/>
+    <ingredient id="-300" count="500"/>
+    <ingredient id="4356" count="10"/>
+    <ingredient id="13002" count="5"/>
+    <ingredient id="6673" count="200"/>
+    <ingredient id="50107" count="5"/>
     <production id="80186" count="1"/>
   </item>
   <!-- Titanium Hawk -->
   <item id="4">
-    <ingredient id="4357" count="12400"/>
-    <ingredient id="4355" count="6150"/>
-    <ingredient id="4356" count="5"/>
+    <ingredient id="50024" count="1"/>
+    <ingredient id="-300" count="500"/>
+    <ingredient id="4356" count="10"/>
+    <ingredient id="13002" count="5"/>
+    <ingredient id="6673" count="200"/>
+    <ingredient id="50107" count="5"/>
     <production id="80187" count="1"/>
   </item>
   <!-- Titanium Dagger -->
   <item id="5">
-    <ingredient id="4357" count="12400"/>
-    <ingredient id="4355" count="6150"/>
-    <ingredient id="4356" count="5"/>
+    <ingredient id="50024" count="1"/>
+    <ingredient id="-300" count="500"/>
+    <ingredient id="4356" count="10"/>
+    <ingredient id="13002" count="5"/>
+    <ingredient id="6673" count="200"/>
+    <ingredient id="50107" count="5"/>
     <production id="80178" count="1"/>
   </item>
   <!-- Titanium Spear -->
   <item id="6">
-    <ingredient id="4357" count="12400"/>
-    <ingredient id="4355" count="6150"/>
-    <ingredient id="4356" count="5"/>
+    <ingredient id="50024" count="1"/>
+    <ingredient id="-300" count="500"/>
+    <ingredient id="4356" count="10"/>
+    <ingredient id="13002" count="5"/>
+    <ingredient id="6673" count="200"/>
+    <ingredient id="50107" count="5"/>
     <production id="80183" count="1"/>
   </item>
   <!-- Titanium Hammer -->
   <item id="7">
-    <ingredient id="4357" count="12400"/>
-    <ingredient id="4355" count="6150"/>
-    <ingredient id="4356" count="5"/>
+    <ingredient id="50024" count="1"/>
+    <ingredient id="-300" count="500"/>
+    <ingredient id="4356" count="10"/>
+    <ingredient id="13002" count="5"/>
+    <ingredient id="6673" count="200"/>
+    <ingredient id="50107" count="5"/>
     <production id="80179" count="1"/>
   </item>
   <!-- Titanium Baton -->
   <item id="8">
-    <ingredient id="4357" count="12400"/>
-    <ingredient id="4355" count="6150"/>
-    <ingredient id="4356" count="5"/>
+    <ingredient id="50024" count="1"/>
+    <ingredient id="-300" count="500"/>
+    <ingredient id="4356" count="10"/>
+    <ingredient id="13002" count="5"/>
+    <ingredient id="6673" count="200"/>
+    <ingredient id="50107" count="5"/>
     <production id="80184" count="1"/>
   </item>
   <!-- Titanium Knuckles -->
   <item id="9">
-    <ingredient id="4357" count="12400"/>
-    <ingredient id="4355" count="6150"/>
-    <ingredient id="4356" count="5"/>
+    <ingredient id="50024" count="1"/>
+    <ingredient id="-300" count="500"/>
+    <ingredient id="4356" count="10"/>
+    <ingredient id="13002" count="5"/>
+    <ingredient id="6673" count="200"/>
+    <ingredient id="50107" count="5"/>
     <production id="80182" count="1"/>
   </item>
   <!-- Titanium Blades -->
   <item id="10">
-    <ingredient id="4357" count="12400"/>
-    <ingredient id="4355" count="6150"/>
-    <ingredient id="4356" count="5"/>
+    <ingredient id="50024" count="1"/>
+    <ingredient id="-300" count="500"/>
+    <ingredient id="4356" count="10"/>
+    <ingredient id="13002" count="5"/>
+    <ingredient id="6673" count="200"/>
+    <ingredient id="50107" count="5"/>
     <production id="80176" count="1"/>
   </item>
   <!-- Titanium Cane -->
   <item id="11">
-    <ingredient id="4357" count="12400"/>
-    <ingredient id="4355" count="6150"/>
-    <ingredient id="4356" count="5"/>
+    <ingredient id="50024" count="1"/>
+    <ingredient id="-300" count="500"/>
+    <ingredient id="4356" count="10"/>
+    <ingredient id="13002" count="5"/>
+    <ingredient id="6673" count="200"/>
+    <ingredient id="50107" count="5"/>
     <production id="80185" count="1"/>
   </item>
   <!-- Titanium Maul -->
   <item id="12">
-    <ingredient id="4357" count="12400"/>
-    <ingredient id="4355" count="6150"/>
-    <ingredient id="4356" count="5"/>
+    <ingredient id="50024" count="1"/>
+    <ingredient id="-300" count="500"/>
+    <ingredient id="4356" count="10"/>
+    <ingredient id="13002" count="5"/>
+    <ingredient id="6673" count="200"/>
+    <ingredient id="50107" count="5"/>
     <production id="80180" count="1"/>
   </item>
   <!-- Titanium Saber -->
   <item id="13">
-    <ingredient id="4357" count="12400"/>
-    <ingredient id="4355" count="6150"/>
-    <ingredient id="4356" count="5"/>
+    <ingredient id="50024" count="1"/>
+    <ingredient id="-300" count="500"/>
+    <ingredient id="4356" count="10"/>
+    <ingredient id="13002" count="5"/>
+    <ingredient id="6673" count="200"/>
+    <ingredient id="50107" count="5"/>
     <production id="80188" count="1"/>
   </item>
   <!-- Titanium Charger -->
   <item id="14">
-    <ingredient id="4357" count="12400"/>
-    <ingredient id="4355" count="6150"/>
-    <ingredient id="4356" count="5"/>
+    <ingredient id="50024" count="1"/>
+    <ingredient id="-300" count="500"/>
+    <ingredient id="4356" count="10"/>
+    <ingredient id="13002" count="5"/>
+    <ingredient id="6673" count="200"/>
+    <ingredient id="50107" count="5"/>
     <production id="80189" count="1"/>
   </item>
   <!-- Titanium Raven -->
   <item id="15">
-    <ingredient id="4357" count="12400"/>
-    <ingredient id="4355" count="6150"/>
-    <ingredient id="4356" count="5"/>
+    <ingredient id="50024" count="1"/>
+    <ingredient id="-300" count="500"/>
+    <ingredient id="4356" count="10"/>
+    <ingredient id="13002" count="5"/>
+    <ingredient id="6673" count="200"/>
+    <ingredient id="50107" count="5"/>
     <production id="80190" count="1"/>
   </item>
   <!-- Titanium Razors -->
   <item id="16">
-    <ingredient id="4357" count="12400"/>
-    <ingredient id="4355" count="6150"/>
-    <ingredient id="4356" count="5"/>
+    <ingredient id="50024" count="1"/>
+    <ingredient id="-300" count="500"/>
+    <ingredient id="4356" count="10"/>
+    <ingredient id="13002" count="5"/>
+    <ingredient id="6673" count="200"/>
+    <ingredient id="50107" count="5"/>
     <production id="80175" count="1"/>
   </item>
   <!-- Titanium Shield -->
   <item id="17">
-    <ingredient id="4357" count="12400"/>
-    <ingredient id="4355" count="6150"/>
-    <ingredient id="4356" count="5"/>
+    <ingredient id="50024" count="1"/>
+    <ingredient id="-300" count="500"/>
+    <ingredient id="4356" count="10"/>
+    <ingredient id="13002" count="5"/>
+    <ingredient id="6673" count="200"/>
+    <ingredient id="50107" count="5"/>
     <production id="80232" count="1"/>
   </item>
   <!-- Titanium Sigil -->
   <item id="18">
-    <ingredient id="4357" count="12400"/>
-    <ingredient id="4355" count="6150"/>
-    <ingredient id="4356" count="5"/>
+    <ingredient id="50024" count="1"/>
+    <ingredient id="-300" count="500"/>
+    <ingredient id="4356" count="10"/>
+    <ingredient id="13002" count="5"/>
+    <ingredient id="6673" count="200"/>
+    <ingredient id="50107" count="5"/>
     <production id="80230" count="1"/>
   </item>
 </list>

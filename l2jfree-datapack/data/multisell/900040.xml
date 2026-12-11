@@ -33,4 +33,9 @@
     <ingredient id="6673" count="1"/>
     <production id="57" count="1000000000"/>
   </item>
+  <!-- Essence of Kamaloka (Morpheus: 3 Medal of Victory + 3 Gold + 1 Glittering Medal; L2Nyx has no event medals) -->
+  <item id="5">
+    <ingredient id="4356" count="3"/>
+    <production id="13002" count="1"/>
+  </item>
 </list>
