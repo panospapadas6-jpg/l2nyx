@@ -29,3 +29,4 @@ id,display_item_id,name,is_crystallizable,is_sellable,is_droppable,is_destroyabl
 50024,50024,"Titanium Rune",false,true,true,true,true,true,"material",2,"stackable","liquid","none",,,0,0,,""
 96001,96001,"Clan Skill Aquisition",false,false,true,true,true,true,"none",1,"stackable","paper","none",,,0,0,"NyxConsumable",""
 99991,99991,"Divine Tome of Level",false,false,true,true,true,true,"none",10,"stackable","paper","none",,,0,0,"NyxConsumable",""
+99948,99948,"Event Kill Token",false,true,true,true,true,true,"none",0,"stackable","paper","none",,,0,0,,""

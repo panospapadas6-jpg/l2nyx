@@ -51,6 +51,16 @@ public final class NyxBoardManager extends BaseBBSManager
 			separateAndSend(online(parts.length > 2 ? parsePage(parts[2]) : 1), activeChar);
 		else if ("events".equals(page))
 			separateAndSend(events(), activeChar);
+		else if ("eventjoin".equals(page))
+		{
+			AutomatedTvT.getInstance().registerPlayer(activeChar);
+			separateAndSend(events(), activeChar);
+		}
+		else if ("eventleave".equals(page))
+		{
+			AutomatedTvT.getInstance().cancelRegistration(activeChar);
+			separateAndSend(events(), activeChar);
+		}
 		else if ("pvp".equals(page))
 			separateAndSend(pvpRanking(), activeChar);
 		else if ("cp".equals(page))
@@ -201,8 +211,8 @@ public final class NyxBoardManager extends BaseBBSManager
 		final StringBuilder sb = new StringBuilder(2048);
 		sb.append(header("Events"));
 		sb.append("<table width=500 bgcolor=000000>");
-		sb.append("<tr><td width=200><font color=\"LEVEL\">Team vs Team</font></td><td>")
-				.append(AutomatedTvT.getStatusText()).append("</td></tr>");
+		sb.append("<tr><td width=200><font color=\"LEVEL\">").append(AutomatedTvT.getRoundName())
+				.append("</font></td><td>").append(AutomatedTvT.getStatusText()).append("</td></tr>");
 		sb.append("<tr><td>Players registered</td><td>").append(AutomatedTvT.getParticipantCount()).append("</td></tr>");
 		if (Config.AUTO_TVT_ENABLED)
 		{
@@ -212,9 +222,14 @@ public final class NyxBoardManager extends BaseBBSManager
 					.append(Config.AUTO_TVT_LEVEL_MAX).append("</td></tr>");
 		}
 		sb.append("</table><br>");
-		sb.append("Join with <font color=\"LEVEL\">.jointvt</font> while registration is open.<br>");
-		sb.append("Every kill in an event gives a PvP Token, like any PvP kill.<br><br>");
-		sb.append("<font color=\"808080\">Coming next: Capture The Flag, Domination, Deathmatch.</font>");
+		sb.append("<table width=300><tr>").append(tab("Register", "_bbsnyx;eventjoin"))
+				.append(tab("Unregister", "_bbsnyx;eventleave")).append("</tr></table><br>");
+		sb.append("Or type <font color=\"LEVEL\">.jointvt</font> while registration is open.<br><br>");
+		sb.append("The rounds rotate: <font color=\"LEVEL\">Team vs Team</font>, ");
+		sb.append("<font color=\"LEVEL\">Capture the Flag</font> (walk onto the enemy flag, bring it to yours), ");
+		sb.append("<font color=\"LEVEL\">Siege</font> (Team 1 defends the Siege Crystal, the rest destroy it).<br>");
+		sb.append("Every enemy kill: 1 Event Kill Token and double PvP Tokens. A captured flag: 3 Event Kill Tokens.<br>");
+		sb.append("The winner team gets PvP Tokens, a Medal of Victory and a Glittering Medal.");
 		sb.append(footer());
 		return sb.toString();
 	}

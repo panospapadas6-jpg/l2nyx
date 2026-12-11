@@ -55,7 +55,15 @@ public final class AutomatedTvT
 	
 	private static final Logger _log = LoggerFactory.getLogger(AutomatedTvT.class);
 	
-	private static final String evtName = "Team versus team";
+	/** L2Nyx: the name of the running round (Team vs Team, Capture the Flag or Siege). */
+	private volatile String evtName = NyxEventObjectives.NAMES[NyxEventObjectives.MODE_TVT];
+	/** L2Nyx: rounds rotate Team vs Team, Capture the Flag, Siege. */
+	private int nyxRound = -1;
+	private volatile NyxEventObjectives objectives;
+	private ScheduledFuture<?> objectiveTask;
+	/** L2Nyx: every kill of an enemy in an event pays one Event Kill Token and a second PvP Token. */
+	public static final int EVENT_KILL_TOKEN = 99948;
+	public static final int PVP_TOKEN = 4356;
 	
 	//when the event has ended and not yet started
 	private static final int STATUS_NOT_IN_PROGRESS = 0;
@@ -183,6 +191,9 @@ public final class AutomatedTvT
 	private final void registrationStart()
 	{
 		status = STATUS_REGISTRATION;
+		nyxRound = (nyxRound + 1) % NyxEventObjectives.MODES;
+		evtName = NyxEventObjectives.NAMES[nyxRound];
+		Announcements.getInstance().announceToAll("Event Engine: registration for " + evtName + " is open!");
 		Announcements.getInstance().announceToAll(SystemMessageId.REGISTRATION_PERIOD);
 		SystemMessage time = new SystemMessage(SystemMessageId.REGISTRATION_TIME_S1_S2_S3);
 		long timeLeft = Config.AUTO_TVT_PERIOD_LENGHT_REGISTRATION / 1000;
@@ -190,7 +201,8 @@ public final class AutomatedTvT
 		time.addNumber((int)(timeLeft % 3600 / 60));
 		time.addNumber((int)(timeLeft % 3600 % 60));
 		Broadcast.toAllOnlinePlayers(time);
-		Announcements.getInstance().announceToAll("To join the " + evtName + " you must type .jointvt");
+		Announcements.getInstance().announceToAll("To join the " + evtName
+				+ " type .jointvt or use Community Board (ALT+B) > Events");
 		tpm.scheduleGeneral(task, Config.AUTO_TVT_PERIOD_LENGHT_REGISTRATION
 				/ (Config.AUTO_TVT_REGISTRATION_ANNOUNCEMENT_COUNT + 2));
 	}
@@ -206,7 +218,8 @@ public final class AutomatedTvT
 		time.addNumber((int)(timeLeft % 3600 / 60));
 		time.addNumber((int)(timeLeft % 3600 % 60));
 		Broadcast.toAllOnlinePlayers(time);
-		Announcements.getInstance().announceToAll("To join the " + evtName + " you must type .jointvt");
+		Announcements.getInstance().announceToAll("To join the " + evtName
+				+ " type .jointvt or use Community Board (ALT+B) > Events");
 		announced++;
 		tpm.scheduleGeneral(task, Config.AUTO_TVT_PERIOD_LENGHT_REGISTRATION
 				/ (Config.AUTO_TVT_REGISTRATION_ANNOUNCEMENT_COUNT + 2));
@@ -322,6 +335,66 @@ public final class AutomatedTvT
 		}
 		reviver = tpm.scheduleAtFixedRate(taskDuring, Config.AUTO_TVT_REVIVE_DELAY, Config.AUTO_TVT_REVIVE_DELAY);
 		event = tpm.scheduleGeneral(task, Config.AUTO_TVT_PERIOD_LENGHT_EVENT);
+		
+		objectives = new NyxEventObjectives(nyxRound, Config.AUTO_TVT_TEAM_LOCATIONS);
+		objectives.start();
+		if (nyxRound == NyxEventObjectives.MODE_CTF)
+			objectives.announce("Take the enemy flag and bring it to your own flag!");
+		else if (nyxRound == NyxEventObjectives.MODE_SIEGE)
+			objectives.announce("Team 1 defends the Siege Crystal, the others must destroy it!");
+		objectiveTask = tpm.scheduleAtFixedRate(new Runnable() {
+			@Override
+			public void run()
+			{
+				final NyxEventObjectives obj = objectives;
+				if (obj == null || status != STATUS_COMBAT)
+					return;
+				try
+				{
+					if (obj.tick(AutomatedTvT.this))
+					{
+						obj.announce("The Siege Crystal has fallen!");
+						eventEnd();
+					}
+				}
+				catch (Exception e)
+				{
+					_log.warn("AutomatedTvT: objective tick", e);
+				}
+			}
+		}, 1000, 1000);
+	}
+	
+	/** L2Nyx: the players fighting right now. */
+	final java.util.List<L2Player> getCombatants()
+	{
+		final java.util.List<L2Player> list = new java.util.ArrayList<L2Player>();
+		for (Participant p : eventPlayers.values())
+			if (p.getPlayer() != null)
+				list.add(p.getPlayer());
+		return list;
+	}
+	
+	/** L2Nyx: points for a captured flag. */
+	final void addTeamPoints(int team, int points)
+	{
+		if (eventTeams == null || team < 0 || team >= eventTeams.length)
+			return;
+		for (int i = 0; i < points; i++)
+			eventTeams[team].addPoint();
+	}
+	
+	/** L2Nyx: the reward of a captured flag. */
+	final void rewardObjective(L2Player player)
+	{
+		player.addItem("EventObjective", EVENT_KILL_TOKEN, 3, null, true);
+	}
+	
+	final void refreshTitle(L2Player player)
+	{
+		final Participant p = eventPlayers.get(player.getObjectId());
+		if (p != null)
+			updatePlayerTitle(p);
 	}
 	
 	private final void eventEnd()
@@ -332,8 +405,14 @@ public final class AutomatedTvT
 		reviver.cancel(true);
 		if (!event.cancel(false))
 			return;
+		if (objectiveTask != null)
+			objectiveTask.cancel(false);
 		
-		int winnerTeam = getWinnerTeam();
+		final NyxEventObjectives obj = objectives;
+		final int siegeWinner = obj != null ? obj.siegeWinner(eventTeams.length) : -1;
+		if (obj != null && obj.getMode() == NyxEventObjectives.MODE_SIEGE && siegeWinner == 0)
+			obj.announce("The defenders held the Siege Crystal!");
+		int winnerTeam = siegeWinner >= 0 ? siegeWinner : getWinnerTeam();
 		if (winnerTeam != -1)
 		{
 			Announcements.getInstance().announceToAll(evtName + ": Team " + (winnerTeam + 1) + " wins!");
@@ -357,6 +436,9 @@ public final class AutomatedTvT
 			removeFromEvent(player, p);
 		}
 		eventPlayers.clear();
+		if (obj != null)
+			obj.cleanup();
+		objectives = null;
 		tpm.scheduleGeneral(task, Config.AUTO_TVT_PERIOD_LENGHT_REWARDS);
 	}
 	
@@ -449,6 +531,12 @@ public final class AutomatedTvT
 			default:
 				return "Waiting for the next round";
 		}
+	}
+	
+	/** L2Nyx: the name of the current or next round. */
+	public static final String getRoundName()
+	{
+		return getInstance().evtName;
 	}
 	
 	/** L2Nyx: how many players are registered or fighting. */
@@ -593,6 +681,9 @@ public final class AutomatedTvT
 		{
 			kp.increaseScore();
 			eventTeams[kp.getTeam()].addPoint();
+			// L2Nyx: Event Kill Token and double PvP Tokens during the event
+			killer.addItem("EventKill", EVENT_KILL_TOKEN, 1, victim, true);
+			killer.addItem("EventKill", PVP_TOKEN, 1, victim, true);
 			if (kp.isGodlike() && Config.AUTO_TVT_GODLIKE_ANNOUNCE)
 			{
 				CreatureSay cs =
