@@ -129,7 +129,6 @@
       <mul order="0x30" stat="cAtk" val="1.05"/>
       <mul order="0x30" stat="sleepVuln" val="0.3"/>
       <mul order="0x30" stat="swordWpnVuln" val="0.9"/>
-      <add order="0x40" stat="absorbCpPercent" val="4"/>
       <add order="0x40" stat="mCritRate" val="65"/>
       <mul order="0x30" stat="cAtk" val="1.2"><player hp="50"/></mul>
       <add order="0x10" stat="rEvas" val="12"><player hp="35"/></add>

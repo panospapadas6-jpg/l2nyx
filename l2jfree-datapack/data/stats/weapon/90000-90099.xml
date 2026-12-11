@@ -78,7 +78,6 @@
       <mul order="0x30" stat="pReuse" val="0.85"/>
       <mul order="0x30" stat="pAtk" val="1.6"/>
       <mul order="0x30" stat="runSpd" val="1.05"/>
-      <add order="0x40" stat="absorbCpPercent" val="15"/>
     </for>
   </item>
   <item id="90004" name="Dread Lance">
