@@ -1541,6 +1541,8 @@ public final class Formulas
 		final double cap = target.calcStat(Stats.MAX_DAMAGE_TAKEN, 0, attacker, skill);
 		if (cap > 0 && damage > cap)
 			damage = cap;
+		// L2Nyx: class balance
+		damage *= com.l2jfree.gameserver.model.nyx.NyxClassBalance.physical(attacker, target, skill, crit);
 		if (damage < 1)
 			damage = 1;
 		
@@ -1685,6 +1687,8 @@ public final class Formulas
 			damage += attacker.calcStat(Stats.MAGIC_TRUE_DAMAGE, 0, target, skill);
 			damage = Math.max(1, damage - target.calcStat(Stats.DAMAGE_TAKEN_REDUCE, 0, attacker, skill));
 		}
+		// L2Nyx: class balance
+		damage = Math.max(1, damage * com.l2jfree.gameserver.model.nyx.NyxClassBalance.magic(attacker, target));
 		
 		return GlobalRestrictions.calcDamage(attacker, target, damage, skill);
 	}

@@ -92,6 +92,7 @@ public final class Config
 		registerConfig(new VitalityConfig());
 		registerConfig(new WeddingConfig());
 		registerConfig(new CustomConfig());
+		registerConfig(new ClassBalanceConfig());
 	}
 	
 	// *******************************************************************************************
@@ -3821,6 +3822,22 @@ public final class Config
 	
 	// *******************************************************************************************
 	public static final String CUSTOM_FILE = "./config/custom.properties";
+	
+	/** L2Nyx: per class damage multipliers, see NyxClassBalance. */
+	private static final class ClassBalanceConfig extends ConfigPropertiesLoader
+	{
+		@Override
+		protected String getName()
+		{
+			return "classbalance";
+		}
+		
+		@Override
+		protected void loadImpl(L2Properties properties)
+		{
+			com.l2jfree.gameserver.model.nyx.NyxClassBalance.load(properties);
+		}
+	}
 	
 	// *******************************************************************************************
 	// FOR YOUR PRIVATE CONFIGS
