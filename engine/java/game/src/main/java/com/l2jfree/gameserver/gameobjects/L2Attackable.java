@@ -570,6 +570,8 @@ public class L2Attackable extends L2Npc
 						drops.add(new HuntRewards.Drop(item.getItemId(), 1));
 			}
 			HuntRewards.Result result = HuntRewards.calculate(snapshot, drops);
+			// L2Nyx: TEMPORARY drop diagnostics, remove once drops are confirmed in game
+			_log.info("NyxDropCheck npc=" + getNpcId() + " killer=" + lastAttacker + " sides=" + sides + " dropData=" + (getTemplate().getDropData() == null ? "null" : String.valueOf(getTemplate().getDropData().length)) + " table=" + table.size() + " items=" + result.items());
 			// Several sides, or the one side that is a party, pay the snapshot taken at death.
 			// A party that is alone does not wait for a later pickup: a member who leaves still
 			// keeps the share, and a member who joins afterwards does not receive one.
