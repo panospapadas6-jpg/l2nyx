@@ -169,6 +169,10 @@
       <set val="371" order="0x08" stat="sDef"/>
       <set val="20" order="0x08" stat="rShld"/>
       <enchant val="0" order="0x0C" stat="sDef"/>
+      <mul order="0x30" stat="maxHp" val="1.15"/>
+      <mul order="0x30" stat="bowWpnVuln" val="0.9"/>
+      <mul order="0x30" stat="crossbowWpnVuln" val="0.9"/>
+      <add order="0x10" stat="reflectSkillPhysic" val="3"/>
     </for>
   </item>
 </list>

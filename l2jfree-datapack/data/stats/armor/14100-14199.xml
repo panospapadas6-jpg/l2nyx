@@ -112,6 +112,9 @@
       <add order="0x10" stat="mDef" val="94"/>
       <add order="0x40" stat="maxMp" val="37"/>
       <enchant order="0x0C" stat="mDef" val="0"/>
+      <mul order="0x30" stat="mDef" val="1.05"/>
+      <add order="0x10" stat="MEN" val="2"/>
+      <add order="0x10" stat="CON" val="2"/>
     </for>
   </item>
   <item id="14164" name="Vesper Necklace">
@@ -119,6 +122,9 @@
       <add order="0x10" stat="mDef" val="125"/>
       <add order="0x40" stat="maxMp" val="50"/>
       <enchant order="0x0C" stat="mDef" val="0"/>
+      <mul order="0x30" stat="mDef" val="1.07"/>
+      <add order="0x10" stat="INT" val="2"/>
+      <add order="0x10" stat="STR" val="2"/>
     </for>
   </item>
   <item id="14165" name="Vesper Ring">
@@ -126,6 +132,9 @@
       <add order="0x10" stat="mDef" val="62"/>
       <add order="0x40" stat="maxMp" val="25"/>
       <enchant order="0x0C" stat="mDef" val="0"/>
+      <mul order="0x30" stat="mDef" val="1.05"/>
+      <add order="0x10" stat="WIT" val="2"/>
+      <add order="0x10" stat="DEX" val="2"/>
     </for>
   </item>
 </list>

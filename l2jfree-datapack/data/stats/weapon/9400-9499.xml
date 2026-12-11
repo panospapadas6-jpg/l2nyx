@@ -7,6 +7,7 @@
       <set val="321" order="0x08" stat="sDef"/>
       <set val="20" order="0x08" stat="rShld"/>
       <enchant val="0" order="0x0C" stat="sDef"/>
+      <add order="0x10" stat="reflectSkillMagic" val="3"/>
     </for>
   </item>
   <item id="9442" name="Dynasty Sword">

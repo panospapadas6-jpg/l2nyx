@@ -11,6 +11,8 @@
       <add order="0x10" stat="pDef" val="19"/>
       <sub order="0x10" stat="rEvas" val="8"/>
       <enchant order="0x0C" stat="pDef" val="0"/>
+      <mul order="0x30" stat="mReuse" val="0.9"/>
+      <add order="0x10" stat="mAtk" val="1000"/>
     </for>
   </item>
 </list>

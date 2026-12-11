@@ -25,12 +25,12 @@
 
 <!-- Stat -->
 <!ATTLIST set     stat (pAtk|mAtk|rCrit|pAtkSpd|sDef|rShld|pAtkAngle|pAtkRange|soulShotCount|MpConsume) #REQUIRED>
-<!ATTLIST add     stat (pAtk|mAtk|accCombat) #REQUIRED>
-<!ATTLIST sub     stat (rEvas) #REQUIRED>
-<!ATTLIST mul     stat (bowReuse|MpConsume) #REQUIRED>
+<!ATTLIST add     stat CDATA #REQUIRED>
+<!ATTLIST sub     stat CDATA #REQUIRED>
+<!ATTLIST mul     stat CDATA #REQUIRED>
 <!ATTLIST enchant stat (pAtk|mAtk|sDef) #REQUIRED>
 <!ATTLIST set     order (0x08) #REQUIRED>
-<!ATTLIST add     order (0x10) #REQUIRED>
+<!ATTLIST add     order (0x10|0x40) #REQUIRED>
 <!ATTLIST sub     order (0x10) #REQUIRED>
 <!ATTLIST mul     order (0x08|0x30) #REQUIRED>
 <!ATTLIST enchant order (0x0C) #REQUIRED>

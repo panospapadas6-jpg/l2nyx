@@ -7,6 +7,7 @@
       <set val="482" order="0x08" stat="sDef"/>
       <set val="20" order="0x08" stat="rShld"/>
       <enchant val="0" order="0x0C" stat="sDef"/>
+      <mul order="0x30" stat="sDef" val="2.7"/>
     </for>
   </item>
 </list>

@@ -16199,3 +16199,6 @@ player_class_id,skill_id,skill_level,skill_name,sp,min_level
 136,538,1,"Final Form",80000000,79
 136,939,1,"Soul Rage",64000000,78
 136,1515,1,"Lightning Barrier",150000000,80
+93,923,1,"Dual Dagger Mastery",0,81
+101,923,1,"Dual Dagger Mastery",0,81
+108,923,1,"Dual Dagger Mastery",0,81

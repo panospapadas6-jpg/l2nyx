@@ -11,6 +11,9 @@
       <add order="0x10" stat="pDef" val="15"/>
       <sub order="0x10" stat="rEvas" val="8"/>
       <enchant order="0x0C" stat="pDef" val="0"/>
+      <mul order="0x30" stat="mAtkSpd" val="1.05"/>
+      <add order="0x10" stat="holyRes" val="10"/>
+      <add order="0x10" stat="darkRes" val="10"/>
     </for>
   </item>
   <item id="10120" name="Sealed Dynasty Sigil">
