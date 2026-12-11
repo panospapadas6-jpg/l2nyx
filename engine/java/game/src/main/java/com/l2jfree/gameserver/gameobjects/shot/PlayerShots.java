@@ -14,6 +14,7 @@
  */
 package com.l2jfree.gameserver.gameobjects.shot;
 
+import com.l2jfree.Config;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.Set;
@@ -174,9 +175,46 @@ public final class PlayerShots extends CreatureShots
 		return ShotState.getEmptyInstance();
 	}
 	
+	/** L2Nyx: with infinite shots every weapon except a fishing rod is always charged. */
+	private boolean infinite()
+	{
+		if (!Config.L2NYX_INFINITE_SHOTS)
+			return false;
+		L2Weapon weapon = getActiveChar().getActiveWeaponItem();
+		return weapon != null && weapon.getItemType() != L2WeaponType.ROD;
+	}
+	
+	@Override
+	public boolean isSoulshotCharged()
+	{
+		return infinite() || super.isSoulshotCharged();
+	}
+	
+	@Override
+	public boolean isSpiritshotCharged()
+	{
+		return !infinite() && super.isSpiritshotCharged();
+	}
+	
+	@Override
+	public boolean isBlessedSpiritshotCharged()
+	{
+		return infinite() || super.isBlessedSpiritshotCharged();
+	}
+	
+	@Override
+	public boolean isAnySpiritshotCharged()
+	{
+		return infinite() || super.isAnySpiritshotCharged();
+	}
+	
 	@Override
 	public void rechargeShots()
 	{
+		// L2Nyx: no shot items are used when every weapon is always charged
+		if (infinite())
+			return;
+		
 		/**
 		 * Clears shot state, if it was marked to be recharged.<br>
 		 * This has to be done to avoid being charged forever, because we don't call the recharge directly.<br>
