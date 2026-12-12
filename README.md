@@ -109,3 +109,10 @@ Lineage 2 **Gracia Final (CT2.3)** PvP server, σε στυλ «Pride» (σαν �
 - Custom γραφικά από community packs (armors, όπλα, cloaks, costumes, mounts, εφέ)
 - Πειραγμένα .dat: armorgrp, weapongrp, etcitemgrp, npcgrp, itemname, skillgrp, skillname
 - Custom interface: damage στην οθόνη, radar map, αναλυτικά εικονίδια, extra inventory slots
+
+## Πριν ανοίξει ο server στον κόσμο
+
+- `L2NyxFreeShop = False` στο config/custom.properties (τώρα τα shops είναι δωρεάν για δοκιμές).
+- Δικά μας Titanium/Dread (IDs, μοντέλα) και custom items στη θέση αυτών του Morpheus.
+- Έλεγχος του classbalance.properties μετά από δοκιμές PvP.
+- Kamaloka: αν θέλουμε όπως Morpheus, 200 PvP kills (NYX_MIN_PVP).
