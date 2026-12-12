@@ -28,6 +28,7 @@ Own icons for the Titanium (blue) and Dread (red) items, in our own texture pack
 ## L2Nyx weapon looks (`icons/wtex_build.py`)
 
 Titanium weapons keep the Vesper shapes, Dread weapons use the Dynasty shapes (`equip_map.json`); both get our
+Armor: Dread armor uses the darker `dreadarmor` scheme, Titanium armor `titanium`, built per race texture package (`L2NyxArm<Race>.utx`, `apply_armor_materials.py`).
 own recolored materials in `SysTextures/L2NyxWeaponTex.utx` (Titanium silver-blue, Dread black-crimson).
 
 1. `wtex_build.py <decoded LineageWeaponsTex.utx> jobs.json L2NyxWeaponTex.utx`: clones each listed retail material
