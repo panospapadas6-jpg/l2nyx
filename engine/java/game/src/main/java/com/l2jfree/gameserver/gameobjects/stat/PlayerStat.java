@@ -363,7 +363,8 @@ public class PlayerStat extends PlayableStat
 	public final int getMaxHp()
 	{
 		// Get the Max HP (base+modifier) of the L2Player
-		int val = super.getMaxHp();
+		int val = (int)(super.getMaxHp()
+				* com.l2jfree.gameserver.model.nyx.NyxClassBalance.pool(getActiveChar(), com.l2jfree.gameserver.model.nyx.NyxClassBalance.MAX_HP));
 		if (val != _oldMaxHp)
 		{
 			_oldMaxHp = val;
@@ -380,7 +381,8 @@ public class PlayerStat extends PlayableStat
 	public final int getMaxMp()
 	{
 		// Get the Max MP (base+modifier) of the L2Player
-		int val = super.getMaxMp();
+		int val = (int)(super.getMaxMp()
+				* com.l2jfree.gameserver.model.nyx.NyxClassBalance.pool(getActiveChar(), com.l2jfree.gameserver.model.nyx.NyxClassBalance.MAX_MP));
 		
 		if (val != _oldMaxMp)
 		{
@@ -398,7 +400,8 @@ public class PlayerStat extends PlayableStat
 	public final int getMaxCp()
 	{
 		// Get the Max CP (base+modifier) of the L2Player
-		int val = super.getMaxCp();
+		int val = (int)(super.getMaxCp()
+				* com.l2jfree.gameserver.model.nyx.NyxClassBalance.pool(getActiveChar(), com.l2jfree.gameserver.model.nyx.NyxClassBalance.MAX_CP));
 		
 		if (val != _oldMaxCp)
 		{

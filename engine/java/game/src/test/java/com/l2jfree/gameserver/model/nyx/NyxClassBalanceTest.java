@@ -13,8 +13,10 @@ class NyxClassBalanceTest
 	@Test
 	void parsesSixPositiveNumbers()
 	{
-		assertArrayEquals(new double[] { 1.0, 1.05, 0.9, 1.0, 0.95, 0.85 },
+		assertArrayEquals(new double[] { 1.0, 1.05, 0.9, 1.0, 0.95, 0.85, 1.0, 1.0, 1.0 },
 				NyxClassBalance.parse("1.00, 1.05, 0.90, 1.00, 0.95, 0.85"), 1e-9);
+		assertArrayEquals(new double[] { 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.1, 0.95, 1.2 },
+				NyxClassBalance.parse("1, 1, 1, 1, 1, 1, 1.10, 0.95, 1.20"), 1e-9);
 	}
 	
 	@Test

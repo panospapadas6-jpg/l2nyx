@@ -33,6 +33,7 @@ import com.l2jfree.gameserver.model.skills.templates.L2SkillType;
  * <li>Magic: magic skills</li>
  * <li>Critical: extra multiplier when a physical hit or skill is critical</li>
  * <li>Defense: damage the class takes (0.90 = takes 10% less)</li>
+ * <li>Max HP, Max MP, Max CP (optional; a line of six numbers keeps them at 1.00)</li>
  * </ol>
  * A class without a line, or a line that cannot be read, keeps 1.00 everywhere.
  */
@@ -44,7 +45,12 @@ public final class NyxClassBalance
 	public static final int MAGIC = 3;
 	public static final int CRITICAL = 4;
 	public static final int DEFENSE = 5;
-	public static final int FACTORS = 6;
+	public static final int MAX_HP = 6;
+	public static final int MAX_MP = 7;
+	public static final int MAX_CP = 8;
+	public static final int FACTORS = 9;
+	/** A line may stop after the damage factors. */
+	static final int DAMAGE_FACTORS = 6;
 	
 	private static final int MAX_CLASS_ID = 256;
 	
@@ -78,16 +84,17 @@ public final class NyxClassBalance
 		_factors = f;
 	}
 	
-	/** @return the six multipliers, or null when the line is not six positive numbers */
+	/** @return the nine multipliers, or null when the line is not six or nine positive numbers */
 	static double[] parse(String value)
 	{
 		final String[] parts = value.split(",");
-		if (parts.length != FACTORS)
+		if (parts.length != FACTORS && parts.length != DAMAGE_FACTORS)
 			return null;
 		final double[] row = new double[FACTORS];
+		Arrays.fill(row, 1.0);
 		try
 		{
-			for (int i = 0; i < FACTORS; i++)
+			for (int i = 0; i < parts.length; i++)
 			{
 				row[i] = Double.parseDouble(parts[i].trim());
 				if (!(row[i] > 0) || row[i] > 10)
@@ -124,6 +131,14 @@ public final class NyxClassBalance
 		if (crit)
 			f *= factor(a, CRITICAL);
 		return f * factor(classOf(target), DEFENSE);
+	}
+	
+	/** Multiplier for the max HP, MP or CP of a player. */
+	public static double pool(L2Player player, int kind)
+	{
+		if (player == null || player.getClassId() == null)
+			return 1.0;
+		return factor(player.getClassId().getId(), kind);
 	}
 	
 	/** Multiplier for magic damage. */
