@@ -3864,11 +3864,15 @@ public final class Config
 			L2NYX_INFINITE_SHOTS = Boolean.parseBoolean(customSettings.getProperty("L2NyxInfiniteShots", "false"));
 			L2NYX_SHOP_ENCHANT = Boolean.parseBoolean(customSettings.getProperty("L2NyxShopEnchant", "false"));
 			L2NYX_FREE_SHOP = Boolean.parseBoolean(customSettings.getProperty("L2NyxFreeShop", "false"));
+			L2NYX_ARMOR_AURA = com.l2jfree.gameserver.model.nyx.NyxArmorAura.parse(
+					customSettings.getProperty("L2NyxArmorAura", "Vesper:16;Titanium:12;Dread:8"));
 		}
 	}
 	
 	/** L2Nyx: items given for every PvP kill, as {itemId, count} pairs. */
 	public static int[][] L2NYX_PVP_REWARD_ITEMS = new int[0][];
+	/** L2Nyx: armor set name -> enchant level of every piece that lights the flame aura. */
+	public static java.util.Map<String, Integer> L2NYX_ARMOR_AURA = java.util.Collections.emptyMap();
 	/** L2Nyx: test mode, every multisell gives its products for nothing. */
 	public static boolean L2NYX_FREE_SHOP;
 	/** L2Nyx: Fame given for every PvP kill; 0 means none. */

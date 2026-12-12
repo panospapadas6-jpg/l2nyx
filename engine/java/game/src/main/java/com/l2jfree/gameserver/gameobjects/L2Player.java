@@ -2597,6 +2597,13 @@ public final class L2Player extends L2Playable
 	 * Return the PlayerInventory Inventory of the L2Player contained in _inventory.<BR><BR>
 	 */
 	@Override
+	/** L2Nyx: the flame aura of a whole armor set enchanted high enough. */
+	@Override
+	public int getAbnormalEffect()
+	{
+		return super.getAbnormalEffect() | com.l2jfree.gameserver.model.nyx.NyxArmorAura.mask(this);
+	}
+	
 	public PlayerInventory getInventory()
 	{
 		if (_inventory == null)
