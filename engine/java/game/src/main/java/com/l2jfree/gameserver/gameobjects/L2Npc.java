@@ -2717,8 +2717,8 @@ public class L2Npc extends L2Creature
 		_spawn = spawn;
 	}
 	
-	/** L2Nyx: the party farm mobs shown bigger, like bosses: Horror Knight (Oblivion Knight has the big Gordon model). */
-	private static final java.util.Set<Integer> NYX_GIANT_NPCS = java.util.Set.of(90101);
+	/** L2Nyx: mobs shown bigger with the Grow effect (none now: Horror and Oblivion Knight have big Death Knight models). */
+	private static final java.util.Set<Integer> NYX_GIANT_NPCS = java.util.Set.<Integer> of();
 	
 	@Override
 	public void onSpawn()
