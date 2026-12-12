@@ -24,3 +24,13 @@ Own icons for the Titanium (blue) and Dread (red) items, in our own texture pack
    `l2encdec -c encode -p 413`.
 
 `ue2.py`/`tex.py`/`dxt.py`: Unreal 2 package reader, texture properties, DXT1 decoder and encoder.
+
+## L2Nyx weapon looks (`icons/wtex_build.py`)
+
+Titanium weapons keep the Vesper shapes, Dread weapons use the Dynasty shapes (`equip_map.json`); both get our
+own recolored materials in `SysTextures/L2NyxWeaponTex.utx` (Titanium silver-blue, Dread black-crimson).
+
+1. `wtex_build.py <decoded LineageWeaponsTex.utx> jobs.json L2NyxWeaponTex.utx`: clones each listed retail material
+   (FinalBlend/Shader/TexEnvMap...) into our package; the diffuse textures are recolored (`dxtnp.py`: DXT1/3/5
+   decoder and encoder), every other texture stays an import of LineageWeaponsTex. Writes `<out>.map.json`.
+2. `apply_materials.py L2NyxWeaponTex.utx.map.json`: points the Titanium/Dread Weapongrp records at the new materials.
