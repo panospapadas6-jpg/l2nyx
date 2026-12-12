@@ -33,6 +33,8 @@ def recolor(img,scheme,mix=0.88,gain=1.12):
         res[skin]=img[skin]
     return res
 PROTECT_SKIN=os.environ.get('PROTECT_SKIN')=='1'
+FADE=[int(x) for x in os.environ['NYX_FADECOLOR'].split(',')] if os.environ.get('NYX_FADECOLOR') else None
+cur_cls=[None]
 TN={1:'byte',2:'int',3:'bool',4:'float',5:'obj',6:'name',10:'struct'}
 SIZEC={1:0,2:1,4:2,12:3,16:4}
 import os
@@ -96,6 +98,8 @@ def props_rewrite(d,p,fix_obj):
         if t==5:
             val=cidx(fix_obj(n,R(val).idx()))
         if t==6: val=cidx(nm(names[R(val).idx()]))
+        if t==10 and names[sname]=='Color' and FADE and cur_cls[0] in ('FadeColor','ConstantColor'):
+            val=bytes([FADE[2],FADE[1],FADE[0],FADE[3]])
         assert t not in (9,14,15,7,13), (n,t)
         L=len(val)
         if L in SIZEC: sc2=SIZEC[L]; szb=b''
@@ -106,7 +110,7 @@ def clone(i,prefix,scheme,role=None):
     key=(i,prefix)
     if key in done: return done[key]
     c=cls(i); e=E[i]; d=src[e['off']:e['off']+e['size']]
-    if c=='Texture' and role not in ('Diffuse','root'):
+    if c in ('Cubemap','Palette','ScriptedTexture','ShadowBitmapMaterial') or (c=='Texture' and role not in ('Diffuse','root')):
         done[key]=src_import(i); return done[key]
     newname=prefix+'_'+names[e['name']]
     slot=len(oexps); oexps.append(None); ref=slot+1; done[key]=ref
@@ -118,7 +122,9 @@ def clone(i,prefix,scheme,role=None):
             return r2
         if ix<0: return src_imp(ix)
         return 0
+    cur_cls[0]=c
     body,pend=props_rewrite(d,0,fix)
+    cur_cls[0]=None
     tail=d[pend:]
     if c=='Texture':
         body=(body,)+texture_tail(i,tail,pend,newname,scheme)
