@@ -30,6 +30,18 @@ def merge(fname, splitter, mor_file):
     OURS = {13100, 13150, 13151, 13152, 13153, 13154, 13155, 13156, 13157, 13160, 13161, 13162}
     ours = [(k, v) for k, v in mrecs if k[0] in OURS]
     allr = dict(recs); allr.update(ours)
+    # L2Nyx armor set skills: a retail passive set skill record with our id, name and description
+    import json
+    extra = json.load(open(os.path.join(HERE, 'set_skills.json')))
+    from l2dat import w_ascf
+    for sid, (name, desc) in extra.items():
+        sid = int(sid)
+        if fname.startswith('SkillName'):
+            allr[(sid, 1)] = w_u32(sid) + w_u32(1) + w_ascf(name) + w_ascf(desc) + w_ascf('') + w_ascf('')
+        else:
+            base = bytearray(allr[(3006, 1)] if (3006, 1) in allr else allr[(8302, 1)])
+            struct.pack_into('<II', base, 0, sid, 1)
+            allr[(sid, 1)] = bytes(base)
     keys = sorted(allr)
     out = w_u32(len(keys)) + b''.join(allr[k] for k in keys) + d[-13:]
     r2, e2 = splitter(out); assert e2 == len(out) - 13

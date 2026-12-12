@@ -58,6 +58,8 @@ for i in list(range(50100, 50111)):
 for i in (50020, 50021, 50023, 50033):
     DESC.setdefault(i, 'Essence dropped in the farm zones.')
 RENAME = {4356: 'Gold', 4357: 'Silver'}
+# L2Nyx: tooltips of the Titanium/Dread items (weapon texts as on L2Morpheus, armor set bonuses)
+DESC.update({int(k): v for k, v in json.load(open(os.path.join(HERE, 'item_desc.json'))).items()})
 
 
 def footer(data):

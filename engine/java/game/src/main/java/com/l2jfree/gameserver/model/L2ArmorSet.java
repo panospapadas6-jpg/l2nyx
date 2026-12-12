@@ -220,19 +220,22 @@ public final class L2ArmorSet
 		L2ItemInstance glovesItem = inv.getPaperdollItem(Inventory.PAPERDOLL_GLOVES);
 		L2ItemInstance feetItem = inv.getPaperdollItem(Inventory.PAPERDOLL_FEET);
 		
-		if (chestItem == null || chestItem.getEnchantLevel() < 6)
+		// L2Nyx: the level depends on the set (Titanium +12, Dread +8, others +6)
+		final int need = com.l2jfree.gameserver.model.nyx.NyxArmorAura.setEnchantLevel(chestItem == null ? null
+				: chestItem.getItem().getName());
+		if (chestItem == null || chestItem.getEnchantLevel() < need)
 			return false;
 		
-		if (_legs != 0 && (legsItem == null || legsItem.getEnchantLevel() < 6))
+		if (_legs != 0 && (legsItem == null || legsItem.getEnchantLevel() < need))
 			return false;
 		
-		if (_gloves != 0 && (glovesItem == null || glovesItem.getEnchantLevel() < 6))
+		if (_gloves != 0 && (glovesItem == null || glovesItem.getEnchantLevel() < need))
 			return false;
 		
-		if (_head != 0 && (headItem == null || headItem.getEnchantLevel() < 6))
+		if (_head != 0 && (headItem == null || headItem.getEnchantLevel() < need))
 			return false;
 		
-		if (_feet != 0 && (feetItem == null || feetItem.getEnchantLevel() < 6))
+		if (_feet != 0 && (feetItem == null || feetItem.getEnchantLevel() < need))
 			return false;
 		
 		return true;

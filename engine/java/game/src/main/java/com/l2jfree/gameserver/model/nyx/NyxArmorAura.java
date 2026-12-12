@@ -18,6 +18,10 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 import com.l2jfree.Config;
+import com.l2jfree.gameserver.datatables.ArmorSetsTable;
+import com.l2jfree.gameserver.datatables.SkillTable;
+import com.l2jfree.gameserver.model.L2ArmorSet;
+import com.l2jfree.gameserver.model.skills.L2Skill;
 import com.l2jfree.gameserver.gameobjects.L2Player;
 import com.l2jfree.gameserver.gameobjects.itemcontainer.Inventory;
 import com.l2jfree.gameserver.model.items.L2ItemInstance;
@@ -88,5 +92,40 @@ public final class NyxArmorAura
 	public static int mask(L2Player player)
 	{
 		return auraSet(player) != null ? SpecialEffect.S_AIR_ROOT.getMask() : 0;
+	}
+	/**
+	 * @return the enchant level every piece of the set whose chest is named so needs for the set's enchant bonus skill
+	 *         (L2NyxSetEnchantLevel, e.g. Titanium 12, Dread 8; 6 like retail for every other set)
+	 */
+	public static int setEnchantLevel(String chestName)
+	{
+		if (chestName != null)
+			for (Map.Entry<String, Integer> set : Config.L2NYX_SET_ENCHANT_LEVEL.entrySet())
+				if (chestName.startsWith(set.getKey() + " "))
+					return set.getValue();
+		return 6;
+	}
+
+	/** Gives or takes the enchant bonus skill of the worn armor set after an enchant changed a worn piece. */
+	public static void refreshSetEnchantSkill(L2Player player)
+	{
+		final L2ItemInstance chest = player.getInventory().getPaperdollItem(Inventory.PAPERDOLL_CHEST);
+		if (chest == null)
+			return;
+		final L2ArmorSet set = ArmorSetsTable.getInstance().getSet(chest.getItemId());
+		if (set == null || set.getEnchant6skillId() <= 0)
+			return;
+		final L2Skill skill = SkillTable.getInstance().getInfo(set.getEnchant6skillId(), 1);
+		if (skill == null)
+			return;
+		final boolean has = player.getKnownSkill(skill.getId()) != null;
+		final boolean should = set.containAll(player) && set.isEnchanted6(player);
+		if (should && !has)
+			player.addSkill(skill, false);
+		else if (!should && has)
+			player.removeSkill(skill, false);
+		else
+			return;
+		player.sendSkillList();
 	}
 }

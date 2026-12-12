@@ -195,4 +195,219 @@
       <mul order="0x30" stat="mReuse" val="0.88"/>
     </for>
   </skill>
+  <skill id="13170" levels="1" name="Dread Plate Set">
+    <!-- L2Nyx: armor set bonus as on L2Morpheus -->
+    <set name="target" val="TARGET_SELF"/>
+    <set name="skillType" val="BUFF"/>
+    <set name="operateType" val="OP_PASSIVE"/>
+    <for>
+      <add order="0x40" stat="STR" val="3"/>
+      <add order="0x40" stat="CON" val="2"/>
+      <add order="0x40" stat="DEX" val="1"/>
+      <mul order="0x30" stat="maxHp" val="1.12"/>
+      <mul order="0x30" stat="maxCp" val="1.15"/>
+      <mul order="0x30" stat="gainHp" val="0.85"/>
+      <mul order="0x30" stat="pAtk" val="1.4"/>
+      <mul order="0x30" stat="pAtkSpd" val="1.15"/>
+      <mul order="0x30" stat="rCrit" val="1.25"/>
+      <mul order="0x30" stat="cAtk" val="1.25"/>
+      <add order="0x40" stat="accCombat" val="5"/>
+      <mul order="0x30" stat="pDef" val="1.14"/>
+      <mul order="0x30" stat="mDef" val="1.05"/>
+      <add order="0x40" stat="pSkillEvas" val="3"/>
+      <add order="0x40" stat="runSpd" val="12"/>
+    </for>
+  </skill>
+  <skill id="13171" levels="1" name="Dread Plate Set +8">
+    <!-- L2Nyx: armor set bonus as on L2Morpheus -->
+    <set name="target" val="TARGET_SELF"/>
+    <set name="skillType" val="BUFF"/>
+    <set name="operateType" val="OP_PASSIVE"/>
+    <for>
+      <add order="0x40" stat="pAtk" val="900"/>
+      <add order="0x40" stat="pAtkSpd" val="20"/>
+      <add order="0x40" stat="pDef" val="70"/>
+      <add order="0x40" stat="mDef" val="70"/>
+      <add order="0x40" stat="accCombat" val="2"/>
+      <mul order="0x30" stat="maxHp" val="1.05"/>
+    </for>
+  </skill>
+  <skill id="13172" levels="1" name="Dread Light Set">
+    <!-- L2Nyx: armor set bonus as on L2Morpheus -->
+    <set name="target" val="TARGET_SELF"/>
+    <set name="skillType" val="BUFF"/>
+    <set name="operateType" val="OP_PASSIVE"/>
+    <for>
+      <add order="0x40" stat="STR" val="2"/>
+      <add order="0x40" stat="DEX" val="2"/>
+      <add order="0x40" stat="CON" val="1"/>
+      <mul order="0x30" stat="maxHp" val="1.12"/>
+      <mul order="0x30" stat="maxCp" val="1.15"/>
+      <mul order="0x30" stat="gainHp" val="0.85"/>
+      <mul order="0x30" stat="pAtk" val="1.4"/>
+      <mul order="0x30" stat="pAtkSpd" val="1.25"/>
+      <mul order="0x30" stat="rCrit" val="1.25"/>
+      <mul order="0x30" stat="cAtk" val="1.4"/>
+      <mul order="0x30" stat="bowReuse" val="0.88"/>
+      <add order="0x40" stat="rEvas" val="7"/>
+      <mul order="0x30" stat="pDef" val="1.09"/>
+      <mul order="0x30" stat="mDef" val="1.1"/>
+      <add order="0x40" stat="pSkillEvas" val="6"/>
+      <add order="0x40" stat="runSpd" val="15"/>
+    </for>
+  </skill>
+  <skill id="13173" levels="1" name="Dread Light Set +8">
+    <!-- L2Nyx: armor set bonus as on L2Morpheus -->
+    <set name="target" val="TARGET_SELF"/>
+    <set name="skillType" val="BUFF"/>
+    <set name="operateType" val="OP_PASSIVE"/>
+    <for>
+      <add order="0x40" stat="pAtk" val="800"/>
+      <add order="0x40" stat="pAtkSpd" val="30"/>
+      <add order="0x40" stat="pDef" val="80"/>
+      <add order="0x40" stat="mDef" val="80"/>
+      <add order="0x40" stat="accCombat" val="1"/>
+      <add order="0x40" stat="rEvas" val="1"/>
+      <add order="0x40" stat="runSpd" val="3"/>
+    </for>
+  </skill>
+  <skill id="13174" levels="1" name="Dread Robe Set">
+    <!-- L2Nyx: armor set bonus as on L2Morpheus -->
+    <set name="target" val="TARGET_SELF"/>
+    <set name="skillType" val="BUFF"/>
+    <set name="operateType" val="OP_PASSIVE"/>
+    <for>
+      <add order="0x40" stat="INT" val="2"/>
+      <add order="0x40" stat="WIT" val="2"/>
+      <add order="0x40" stat="MEN" val="1"/>
+      <mul order="0x30" stat="maxHp" val="1.12"/>
+      <mul order="0x30" stat="maxCp" val="1.15"/>
+      <mul order="0x30" stat="gainHp" val="0.85"/>
+      <mul order="0x30" stat="mAtk" val="1.8"/>
+      <mul order="0x30" stat="mAtkSpd" val="1.45"/>
+      <mul order="0x30" stat="mCritRate" val="1.2"/>
+      <mul order="0x30" stat="mCritDmg" val="1.25"/>
+      <mul order="0x30" stat="mReuse" val="0.7"/>
+      <mul order="0x30" stat="pDef" val="1.08"/>
+      <mul order="0x30" stat="mDef" val="1.1"/>
+      <mul order="0x30" stat="stunVuln" val="0.85"/>
+      <add order="0x40" stat="pSkillEvas" val="5"/>
+      <add order="0x40" stat="runSpd" val="16"/>
+    </for>
+  </skill>
+  <skill id="13175" levels="1" name="Dread Robe Set +8">
+    <!-- L2Nyx: armor set bonus as on L2Morpheus -->
+    <set name="target" val="TARGET_SELF"/>
+    <set name="skillType" val="BUFF"/>
+    <set name="operateType" val="OP_PASSIVE"/>
+    <for>
+      <add order="0x40" stat="mAtk" val="1600"/>
+      <add order="0x40" stat="mAtkSpd" val="40"/>
+      <add order="0x40" stat="pDef" val="75"/>
+      <add order="0x40" stat="mDef" val="75"/>
+      <mul order="0x30" stat="gainHp" val="1.03"/>
+    </for>
+  </skill>
+  <skill id="13176" levels="1" name="Titanium Plate Set">
+    <!-- L2Nyx: armor set bonus as on L2Morpheus -->
+    <set name="target" val="TARGET_SELF"/>
+    <set name="skillType" val="BUFF"/>
+    <set name="operateType" val="OP_PASSIVE"/>
+    <for>
+      <add order="0x40" stat="CON" val="2"/>
+      <add order="0x40" stat="STR" val="2"/>
+      <add order="0x40" stat="accCombat" val="5"/>
+      <add order="0x40" stat="runSpd" val="10"/>
+      <mul order="0x30" stat="pAtk" val="1.35"/>
+      <mul order="0x30" stat="pDef" val="1.15"/>
+      <mul order="0x30" stat="mDef" val="1.15"/>
+      <mul order="0x30" stat="pAtkSpd" val="1.15"/>
+      <mul order="0x30" stat="maxHp" val="1.12"/>
+      <mul order="0x30" stat="maxCp" val="1.12"/>
+      <mul order="0x30" stat="sleepVuln" val="0.5"/>
+      <mul order="0x30" stat="rootVuln" val="0.5"/>
+    </for>
+  </skill>
+  <skill id="13177" levels="1" name="Titanium Plate Set +12">
+    <!-- L2Nyx: armor set bonus as on L2Morpheus -->
+    <set name="target" val="TARGET_SELF"/>
+    <set name="skillType" val="BUFF"/>
+    <set name="operateType" val="OP_PASSIVE"/>
+    <for>
+      <add order="0x40" stat="pAtk" val="700"/>
+      <add order="0x40" stat="pAtkSpd" val="20"/>
+      <add order="0x40" stat="pDef" val="60"/>
+      <add order="0x40" stat="mDef" val="60"/>
+      <add order="0x40" stat="accCombat" val="2"/>
+      <mul order="0x30" stat="maxHp" val="1.05"/>
+    </for>
+  </skill>
+  <skill id="13178" levels="1" name="Titanium Light Set">
+    <!-- L2Nyx: armor set bonus as on L2Morpheus -->
+    <set name="target" val="TARGET_SELF"/>
+    <set name="skillType" val="BUFF"/>
+    <set name="operateType" val="OP_PASSIVE"/>
+    <for>
+      <add order="0x40" stat="STR" val="1"/>
+      <add order="0x40" stat="DEX" val="2"/>
+      <add order="0x40" stat="CON" val="1"/>
+      <mul order="0x30" stat="maxHp" val="1.1"/>
+      <mul order="0x30" stat="maxCp" val="1.12"/>
+      <mul order="0x30" stat="pAtk" val="1.35"/>
+      <mul order="0x30" stat="pAtkSpd" val="1.2"/>
+      <mul order="0x30" stat="rCrit" val="1.2"/>
+      <mul order="0x30" stat="cAtk" val="1.3"/>
+      <add order="0x40" stat="rEvas" val="5"/>
+      <mul order="0x30" stat="pDef" val="1.07"/>
+      <mul order="0x30" stat="mDef" val="1.08"/>
+      <add order="0x40" stat="pSkillEvas" val="4"/>
+      <add order="0x40" stat="runSpd" val="12"/>
+    </for>
+  </skill>
+  <skill id="13179" levels="1" name="Titanium Light Set +12">
+    <!-- L2Nyx: armor set bonus as on L2Morpheus -->
+    <set name="target" val="TARGET_SELF"/>
+    <set name="skillType" val="BUFF"/>
+    <set name="operateType" val="OP_PASSIVE"/>
+    <for>
+      <add order="0x40" stat="pAtk" val="600"/>
+      <add order="0x40" stat="pAtkSpd" val="25"/>
+      <add order="0x40" stat="pDef" val="65"/>
+      <add order="0x40" stat="mDef" val="65"/>
+      <add order="0x40" stat="rEvas" val="1"/>
+    </for>
+  </skill>
+  <skill id="13180" levels="1" name="Titanium Robe Set">
+    <!-- L2Nyx: armor set bonus as on L2Morpheus -->
+    <set name="target" val="TARGET_SELF"/>
+    <set name="skillType" val="BUFF"/>
+    <set name="operateType" val="OP_PASSIVE"/>
+    <for>
+      <add order="0x40" stat="INT" val="2"/>
+      <add order="0x40" stat="WIT" val="1"/>
+      <add order="0x40" stat="MEN" val="1"/>
+      <mul order="0x30" stat="maxHp" val="1.1"/>
+      <mul order="0x30" stat="maxCp" val="1.12"/>
+      <mul order="0x30" stat="mAtk" val="1.65"/>
+      <mul order="0x30" stat="mAtkSpd" val="1.35"/>
+      <mul order="0x30" stat="mCritRate" val="1.15"/>
+      <mul order="0x30" stat="mReuse" val="0.75"/>
+      <mul order="0x30" stat="pDef" val="1.07"/>
+      <mul order="0x30" stat="mDef" val="1.08"/>
+      <add order="0x40" stat="pSkillEvas" val="4"/>
+      <add order="0x40" stat="runSpd" val="12"/>
+    </for>
+  </skill>
+  <skill id="13181" levels="1" name="Titanium Robe Set +12">
+    <!-- L2Nyx: armor set bonus as on L2Morpheus -->
+    <set name="target" val="TARGET_SELF"/>
+    <set name="skillType" val="BUFF"/>
+    <set name="operateType" val="OP_PASSIVE"/>
+    <for>
+      <add order="0x40" stat="mAtk" val="1300"/>
+      <add order="0x40" stat="mAtkSpd" val="35"/>
+      <add order="0x40" stat="pDef" val="65"/>
+      <add order="0x40" stat="mDef" val="65"/>
+    </for>
+  </skill>
 </list>

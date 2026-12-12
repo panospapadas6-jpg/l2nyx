@@ -1,0 +1,50 @@
+{
+"13170": [
+"Dread Plate Set",
+"STR +3, CON +2, DEX +1. Max HP +12%, Max CP +15%. Healed amount -15%. P.Atk +40%. Atk. Spd. +15%. Critical rate +25%, Critical damage +25%. Accuracy +5. P.Def +14%, M.Def +5%. Physical skill evasion +3%. Speed +12."
+],
+"13171": [
+"Dread Plate Set +8",
+"All pieces +8: P.Atk +900, Atk. Spd. +20, P.Def/M.Def +70, Accuracy +2, Max HP +5%."
+],
+"13172": [
+"Dread Light Set",
+"STR +2, DEX +2, CON +1. Max HP +12%, Max CP +15%. Healed amount -15%. P.Atk +40%. Atk. Spd. +25%. Critical rate +25%, Critical damage +40%. Bow reuse -12%. Evasion +7. P.Def +9%, M.Def +10%. Physical skill evasion +6%. Speed +15."
+],
+"13173": [
+"Dread Light Set +8",
+"All pieces +8: P.Atk +800, Atk. Spd. +30, P.Def/M.Def +80, Accuracy +1, Evasion +1, Speed +3."
+],
+"13174": [
+"Dread Robe Set",
+"INT +2, WIT +2, MEN +1. Max HP +12%, Max CP +15%. Healed amount -15%. M.Atk +80%. Casting speed +45%. Magic critical rate +20%, Magic critical damage +25%. Magic reuse -30%. P.Def +8%, M.Def +10%. Stun resistance +15%. Physical skill evasion +5%. Speed +16."
+],
+"13175": [
+"Dread Robe Set +8",
+"All pieces +8: M.Atk +1600, Casting speed +40, P.Def/M.Def +75, Heal received +3%."
+],
+"13176": [
+"Titanium Plate Set",
+"CON +2, STR +2. Accuracy +5. Speed +10. P.Atk +35%. P.Def +15%, M.Def +15%. Atk. Spd. +15%. Max HP +12%, Max CP +12%. Sleep and root resistance +50%."
+],
+"13177": [
+"Titanium Plate Set +12",
+"All pieces +12: P.Atk +700, Atk. Spd. +20, P.Def/M.Def +60, Accuracy +2, Max HP +5%."
+],
+"13178": [
+"Titanium Light Set",
+"STR +1, DEX +2, CON +1. Max HP +10%, Max CP +12%. P.Atk +35%. Atk. Spd. +20%. Critical rate +20%, Critical damage +30%. Evasion +5. P.Def +7%, M.Def +8%. Physical skill evasion +4%. Speed +12."
+],
+"13179": [
+"Titanium Light Set +12",
+"All pieces +12: P.Atk +600, Atk. Spd. +25, P.Def/M.Def +65, Evasion +1."
+],
+"13180": [
+"Titanium Robe Set",
+"INT +2, WIT +1, MEN +1. Max HP +10%, Max CP +12%. M.Atk +65%. Casting speed +35%. Magic critical rate +15%. Magic reuse -25%. P.Def +7%, M.Def +8%. Physical skill evasion +4%. Speed +12."
+],
+"13181": [
+"Titanium Robe Set +12",
+"All pieces +12: M.Atk +1300, Casting speed +35, P.Def/M.Def +65."
+]
+}
