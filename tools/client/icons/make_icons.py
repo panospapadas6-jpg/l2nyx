@@ -26,7 +26,7 @@ plan={}
 os.makedirs('new',exist_ok=True)
 for k,v in icons.items():
     k=int(k)
-    if 80175<=k<=80232 and k!=80251: st,bd,pre=TI,(90,210,255),'titanium'
+    if (80175<=k<=80232 and k!=80251) or 71030<=k<=71054: st,bd,pre=TI,(90,210,255),'titanium'
     elif 90000<=k<=90017 or 71000<=k<=71024: st,bd,pre=DR,(230,30,30),'dread'
     else: continue
     for j,s in enumerate(v[1:]):

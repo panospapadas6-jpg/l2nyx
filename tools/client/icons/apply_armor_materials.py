@@ -10,7 +10,7 @@ p=os.path.join(HERE,'out','Armorgrp.dat'); d=open(p,'rb').read()
 recs,end=split(d,el); out=d[:recs[0][0]]; n=0
 for st,en,f in recs:
     r=d[st:en]
-    if 71001<=f['object_id']<=71024:
+    if 71001<=f["object_id"]<=71054:
         b=bytearray(); q=0
         while q<len(r):
             if q+4<=len(r):
