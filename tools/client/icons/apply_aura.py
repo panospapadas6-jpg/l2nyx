@@ -13,13 +13,20 @@ p=os.path.join(HERE,'out','Armorgrp.dat'); d=open(p,'rb').read()
 recs,end=split(d,el); by={f['object_id']:d[st:en] for st,en,f in recs}
 r=bytearray(by[BASE]); struct.pack_into('<I',r,4,AURA)
 r=bytes(r).replace(U('LineageAccessoryTex.hair_feeler_m000_a_t00'),U(MAT))
-by[AURA]=r; ids=sorted(by)
+by[AURA]=r
+# test twin 99951: the Cat Ear record with the same material, at the cat ears' own place
+r2=bytearray(by[6843]); struct.pack_into('<I',r2,4,99951)
+import re as _re
+for m in set(_re.findall(rb'LineageAccessoryTex\.[A-Za-z0-9_]+',bytes(r2).decode('utf-16-le','ignore').encode())):
+    r2=bytearray(bytes(r2).replace(U(m.decode()),U(MAT)))
+by[99951]=bytes(r2); ids=sorted(by)
 out=w_u32(len(ids))+b''.join(by[i] for i in ids)+d[end:]
-assert split(out,el)[1]==end+len(r) if AURA not in [f['object_id'] for _,_,f in recs] else True
+assert split(out,el)[1]==len(out)-(len(d)-end)
 open(p,'w+b').write(out)
 p=os.path.join(HERE,'out','ItemName-e.dat'); d=open(p,'rb').read()
 recs,end=parse_itemname(d); by={x[0]:d[x[4]:x[5]] for x in recs}
 by[AURA]=itemname_record(AURA,'Nyx Aura','The aura of a whole armor set enchanted high enough.')
+by[99951]=itemname_record(99951,'Nyx Aura Test','Test of the aura material.')
 ids=sorted(by); open(p,'wb').write(w_u32(len(ids))+b''.join(by[i] for i in ids)+d[end:])
 # chest position: Fairy Antennae meshes go down to the chest, cat ears back to retail
 el2=load_structure(XS+'hairaccessorylocgrp.xml','ScionsOfDestiny')

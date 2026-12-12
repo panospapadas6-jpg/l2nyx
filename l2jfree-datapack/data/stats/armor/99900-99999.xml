@@ -6,4 +6,9 @@
       <add order="0x10" stat="pDef" val="0"/>
     </for>
   </item>
+  <item id="99951" name="Nyx Aura Test">
+    <for>
+      <add order="0x10" stat="pDef" val="0"/>
+    </for>
+  </item>
 </list>
