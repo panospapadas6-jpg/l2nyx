@@ -22,10 +22,10 @@ import com.l2jfree.gameserver.gameobjects.L2Player;
 import com.l2jfree.gameserver.gameobjects.itemcontainer.Inventory;
 import com.l2jfree.gameserver.model.items.L2ItemInstance;
 import com.l2jfree.gameserver.model.items.templates.L2Item;
-import com.l2jfree.gameserver.model.skills.effects.AbnormalEffect;
+import com.l2jfree.gameserver.model.skills.effects.SpecialEffect;
 
 /**
- * L2Nyx: a flame aura around a player who wears a whole armor set enchanted high enough.
+ * L2Nyx: a red glow aura around a player who wears a whole armor set enchanted high enough.
  * <p>
  * The set is told by the name of the pieces: chest, legs (unless the chest is a full armor), gloves and boots must all
  * start with the same set name and all be enchanted to at least its level. Default: Vesper +16, Titanium +12, Dread +8.
@@ -84,9 +84,9 @@ public final class NyxArmorAura
 		return null;
 	}
 
-	/** @return the abnormal effect mask of the aura, 0 if the player has none */
+	/** @return the special effect mask of the aura (the client's red glow), 0 if the player has none */
 	public static int mask(L2Player player)
 	{
-		return auraSet(player) != null ? AbnormalEffect.FLAME.getMask() : 0;
+		return auraSet(player) != null ? SpecialEffect.S_AIR_ROOT.getMask() : 0;
 	}
 }

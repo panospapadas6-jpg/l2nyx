@@ -2593,11 +2593,11 @@ public final class L2Player extends L2Playable
 		_onlineBeginTime = System.currentTimeMillis();
 	}
 	
-	/** L2Nyx: the flame aura of a whole armor set enchanted high enough. */
+	/** L2Nyx: the red glow aura of a whole armor set enchanted high enough. */
 	@Override
-	public int getAbnormalEffect()
+	public int getSpecialEffect()
 	{
-		return super.getAbnormalEffect() | com.l2jfree.gameserver.model.nyx.NyxArmorAura.mask(this);
+		return super.getSpecialEffect() | com.l2jfree.gameserver.model.nyx.NyxArmorAura.mask(this);
 	}
 	
 	/**
