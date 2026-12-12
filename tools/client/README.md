@@ -11,3 +11,16 @@ Build the L2Nyx `system` files from a retail English Gracia Final system (decode
   (`dist/data/structure/dats`); `weapongrp_gf.xml` and `skillgrp_gf.xml` are its Epilogue layouts fixed for GF.
 
 No client data is kept in this repository: the inputs come from the client.
+
+## L2Nyx icons (`icons/`)
+
+Own icons for the Titanium (blue) and Dread (red) items, in our own texture package `SysTextures/L2NyxIcon.utx`.
+
+1. `make_icons.py`: recolors the retail base icons (exported to `base/*.png` from a decrypted `Icon.utx`) into
+   `new/*.png` and writes `plan.json` (item id -> icon slot -> new texture name).
+2. `build_pkg.py`: packs `new/*.png` as 32x32 DXT1 textures into `L2NyxIcon.utx` (Lineage2Ver121), using one
+   retail icon texture as the layout template.
+3. `apply_icons.py plan.json`: points the Weapongrp/Armorgrp records at `L2NyxIcon.<name>`; then encode with
+   `l2encdec -c encode -p 413`.
+
+`ue2.py`/`tex.py`/`dxt.py`: Unreal 2 package reader, texture properties, DXT1 decoder and encoder.
