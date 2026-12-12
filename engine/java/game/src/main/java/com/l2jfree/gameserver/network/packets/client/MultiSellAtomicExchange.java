@@ -332,7 +332,9 @@ final class MultiSellAtomicExchange
 			MultiSellIngredientReservation reservation = new MultiSellIngredientReservation(_inventory.getItems());
 			List<MultiSellIngredientReservation.Requirement> retained =
 					new ArrayList<MultiSellIngredientReservation.Requirement>();
-			for (MultiSellIngredient ingredient : _entry.getIngredients())
+			// L2Nyx: test mode, the shops take nothing
+			final boolean free = Config.L2NYX_FREE_SHOP;
+			for (MultiSellIngredient ingredient : free ? new ArrayList<MultiSellIngredient>() : _entry.getIngredients())
 			{
 				if (ingredient.getItemId() > 0 && !Config.ALT_BLACKSMITH_USE_RECIPES
 						&& ingredient.getMaintainIngredient())
@@ -345,7 +347,7 @@ final class MultiSellAtomicExchange
 
 			long reputationDebit = 0;
 			long fameDelta = 0;
-			for (MultiSellIngredient ingredient : _entry.getIngredients())
+			for (MultiSellIngredient ingredient : free ? new ArrayList<MultiSellIngredient>() : _entry.getIngredients())
 			{
 				long quantity = Math.multiplyExact(ingredient.getItemCount(), _amount);
 				if (quantity < 0)

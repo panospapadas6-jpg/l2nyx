@@ -3863,11 +3863,14 @@ public final class Config
 			L2NYX_HUNT_AUTO_LOOT = Boolean.parseBoolean(customSettings.getProperty("L2NyxHuntAutoLoot", "false"));
 			L2NYX_INFINITE_SHOTS = Boolean.parseBoolean(customSettings.getProperty("L2NyxInfiniteShots", "false"));
 			L2NYX_SHOP_ENCHANT = Boolean.parseBoolean(customSettings.getProperty("L2NyxShopEnchant", "false"));
+			L2NYX_FREE_SHOP = Boolean.parseBoolean(customSettings.getProperty("L2NyxFreeShop", "false"));
 		}
 	}
 	
 	/** L2Nyx: items given for every PvP kill, as {itemId, count} pairs. */
 	public static int[][] L2NYX_PVP_REWARD_ITEMS = new int[0][];
+	/** L2Nyx: test mode, every multisell gives its products for nothing. */
+	public static boolean L2NYX_FREE_SHOP;
 	/** L2Nyx: Fame given for every PvP kill; 0 means none. */
 	public static int L2NYX_PVP_REWARD_FAME;
 	/** L2Nyx: whether a kill between two players of the same IP address is rewarded. */

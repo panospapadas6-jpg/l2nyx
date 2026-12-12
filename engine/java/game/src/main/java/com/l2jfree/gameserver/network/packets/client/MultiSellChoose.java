@@ -221,7 +221,9 @@ public final class MultiSellChoose extends L2ClientPacket
 		// are possessed by the player
 		ArrayList<MultiSellIngredient> _ingredientsList = new ArrayList<MultiSellIngredient>();
 		boolean newIng = true;
-		for (MultiSellIngredient e : entry.getIngredients())
+		// L2Nyx: test mode, the shops take nothing
+		final boolean free = Config.L2NYX_FREE_SHOP;
+		for (MultiSellIngredient e : free ? new ArrayList<MultiSellIngredient>() : entry.getIngredients())
 		{
 			newIng = true;
 			
@@ -318,14 +320,14 @@ public final class MultiSellChoose extends L2ClientPacket
 		_ingredientsList.clear();
 		_ingredientsList = null;
 		if (!new MultiSellAtomicExchange(player, entry, _amount, maintainEnchantment,
-				merchant.getIsInTown() ? merchant.getCastle() : null, _transactionTax).execute())
+				merchant.getIsInTown() ? merchant.getCastle() : null, free ? 0 : _transactionTax).execute())
 		{
 			requestFailed(SystemMessageId.NOT_ENOUGH_REQUIRED_ITEMS);
 			return;
 		}
 
 		boolean fameChanged = false;
-		for (MultiSellIngredient ingredient : entry.getIngredients())
+		for (MultiSellIngredient ingredient : free ? new ArrayList<MultiSellIngredient>() : entry.getIngredients())
 		{
 			if (ingredient.getItemId() == -200)
 				sendPacket(new SystemMessage(SystemMessageId.S1_DEDUCTED_FROM_CLAN_REP)
