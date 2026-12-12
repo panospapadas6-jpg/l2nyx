@@ -1,7 +1,7 @@
 """Clones retail weapon materials into our own package with recolored diffuse textures.
 usage: wtex_build.py <decoded LineageWeaponsTex> <jobs.json> <out.utx>
 jobs.json: {"<source material name>": ["<new prefix>", "<scheme>"]}"""
-import sys,struct,json,uuid
+import sys,struct,json,uuid,os
 import numpy as np
 sys.path.insert(0,'.')
 from ue2 import R, parse
@@ -23,12 +23,29 @@ SCHEMES={
 def recolor(img,scheme,mix=0.88,gain=1.12):
     st=SCHEMES[scheme]; L=np.clip((0.3*img[...,0]+0.59*img[...,1]+0.11*img[...,2])/255*gain,0,1)
     xs=[s[0] for s in st]; out=np.stack([np.interp(L,xs,[s[1][k] for s in st]) for k in range(3)],-1)
-    res=img.copy(); res[...,:3]=out*mix+img[...,:3]*(1-mix); return res
+    res=img.copy(); res[...,:3]=out*mix+img[...,:3]*(1-mix)
+    if PROTECT_SKIN:
+        rgb=img[...,:3]/255; mx=rgb.max(-1); mn=rgb.min(-1); sat=np.where(mx>0,(mx-mn)/np.maximum(mx,1e-6),0)
+        r,g,b=rgb[...,0],rgb[...,1],rgb[...,2]
+        hue=np.degrees(np.arctan2(np.sqrt(3)*(g-b),2*r-g-b))%360
+        skin=(hue>8)&(hue<28)&(sat>0.2)&(sat<0.55)&(mx>0.4)&(r>g)&(g>b)
+        res[skin]=img[skin]
+    return res
+PROTECT_SKIN=os.environ.get('PROTECT_SKIN')=='1'
 TN={1:'byte',2:'int',3:'bool',4:'float',5:'obj',6:'name',10:'struct'}
 SIZEC={1:0,2:1,4:2,12:3,16:4}
-src=open(sys.argv[1],'rb').read()
+import os
+SRC_PATH,SRC_PKG,JOBS,OUT=sys.argv[1],sys.argv[2],sys.argv[3],sys.argv[4]
+OUT_PKG=os.path.splitext(os.path.basename(OUT))[0]
+_raw=open(SRC_PATH,'rb').read()
+if _raw[:4]==bytes.fromhex('c1832a9e'): src=_raw
+elif _raw[:28].decode('utf-16-le','ignore').startswith('Lineage2Ver1'):
+    _h=_raw[:28].decode('utf-16-le'); _k=0xAC if _h.startswith('Lineage2Ver111') else sum(ord(c) for c in os.path.basename(SRC_PATH).lower())&0xff
+    src=(np.frombuffer(_raw[28:],np.uint8)^_k).tobytes()
+else: src=_raw
+del _raw
 h,N,I,E=parse(src); names=[n[0] for n in N]
-jobs=json.load(open(sys.argv[2]))
+jobs=json.load(open(JOBS))
 def oname(ix): return I[-ix-1]['name'] if ix<0 else E[ix-1]['name'] if ix>0 else 0
 def cls(i): c=E[i]['cls']; return names[I[-c-1]['name']] if c<0 else names[E[c-1]['name']]
 # ---- output tables
@@ -36,13 +53,13 @@ onames=[]; oname_ix={}
 def nm(s):
     if s not in oname_ix: oname_ix[s]=len(onames); onames.append(s)
     return oname_ix[s]
-for s in ('None','Core','Engine','Package','Class','LineageWeaponsTex'): nm(s)
+for s in ('None','Core','Engine','Package','Class',SRC_PKG): nm(s)
 oimps=[]; imp_ix={}
 def imp(cpkg,cname,outer,name):
     key=(cpkg,cname,outer,name)
     if key not in imp_ix: oimps.append(key); imp_ix[key]=-len(oimps)
     return imp_ix[key]
-P_CORE=imp('Core','Package',0,'Core'); P_ENG=imp('Core','Package',0,'Engine'); P_WT=imp('Core','Package',0,'LineageWeaponsTex')
+P_CORE=imp('Core','Package',0,'Core'); P_ENG=imp('Core','Package',0,'Engine'); P_WT=imp('Core','Package',0,SRC_PKG)
 def class_imp(c): return imp('Core','Class',P_ENG,c)
 def src_import(i):  # import chain of source export i
     e=E[i]; outer=P_WT
@@ -143,9 +160,10 @@ bynm={}
 for i,e in enumerate(E): bynm.setdefault(names[e['name']].lower(),[]).append(i)
 result={}
 for mat,(prefix,scheme) in jobs.items():
+    if mat.lower() not in bynm: print('missing',mat); result[mat]=None; continue
     i=bynm[mat.lower()][0]
     r=clone(i,prefix,scheme,'root')
-    result[mat]='L2NyxWeaponTex.'+prefix+'_'+names[E[i]['name']] if r>0 else None
+    result[mat]=OUT_PKG+'.'+prefix+'_'+names[E[i]['name']] if r>0 else None
 # ---- write package
 for a,b,o,n in list(oimps): nm(a);nm(b);nm(n)
 NB=b''.join(cidx(len(x.encode('latin1'))+1)+x.encode('latin1')+b'\x00'+struct.pack('<I',0x70010) for x in onames)
@@ -169,7 +187,7 @@ EB=b''.join(cidx(c)+cidx(0)+struct.pack('<i',0)+cidx(n)+struct.pack('<I',0xf0004
 hdr=struct.pack('<IHHI',0x9E2A83C1,123,37,1)+struct.pack('<6I',len(onames),64,len(et),eoff,len(oimps),ioff)+uuid.uuid4().bytes+struct.pack('<iII',1,len(et),len(onames))
 pkg=hdr+NB+data+IB+EB
 h2,n2,i2,e2=parse(pkg); assert len(e2)==len(et)
-fn=sys.argv[3]; import os
+fn=OUT
 k=sum(ord(ch) for ch in os.path.basename(fn).lower())&0xff
 open(fn,'wb').write('Lineage2Ver121'.encode('utf-16-le')+(np.frombuffer(pkg,np.uint8)^k).tobytes())
 json.dump(result,open(fn+'.map.json','w'),indent=0)
