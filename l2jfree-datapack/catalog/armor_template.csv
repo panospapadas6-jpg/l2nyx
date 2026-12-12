@@ -2543,3 +2543,4 @@ id,name,body_part,is_crystallizable,is_sellable,is_droppable,is_destroyable,is_t
 71054,"Titanium Shoes","feet",false,false,true,true,true,true,"magic",1070,"cloth","s84",0,75,0,0,,,0,0,"",""
 80230,"Titanium Sigil","lhand",false,false,true,true,true,true,"sigil",920,"silver","s84",0,19,0,0,,,0,0,"",""
 90016,"Dread Sigil","lhand",false,false,true,true,true,true,"sigil",920,"silver","s84",0,21,0,0,,,0,0,"",""
+99950,"Nyx Aura","hair",false,false,false,true,false,false,"none",0,"wood","none",0,0,0,0,,,0,0,"",""
