@@ -3865,7 +3865,7 @@ public final class Config
 			L2NYX_SHOP_ENCHANT = Boolean.parseBoolean(customSettings.getProperty("L2NyxShopEnchant", "false"));
 			L2NYX_FREE_SHOP = Boolean.parseBoolean(customSettings.getProperty("L2NyxFreeShop", "false"));
 			L2NYX_ARMOR_AURA = com.l2jfree.gameserver.model.nyx.NyxArmorAura.parse(
-					customSettings.getProperty("L2NyxArmorAura", "Vesper:16;Titanium:12;Dread:8"));
+					customSettings.getProperty("L2NyxArmorAura", ""));
 			final String auraEffect = customSettings.getProperty("L2NyxArmorAuraEffect", "abnormal:4").trim();
 			L2NYX_ARMOR_AURA_SPECIAL = auraEffect.startsWith("special:");
 			L2NYX_ARMOR_AURA_MASK = (int)Long.parseLong(auraEffect.substring(auraEffect.indexOf(':') + 1).trim(), 16);
