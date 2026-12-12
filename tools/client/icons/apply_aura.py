@@ -6,7 +6,7 @@ from l2dat import parse_itemname, itemname_record, w_u32
 HERE=os.path.dirname(os.path.abspath(__file__))
 XS='/tmp/claude-0/s/607954101099/scratchpad/ext/L2ClientDat/dist/data/structure/dats/'
 AURA, BASE = 99950, 8189
-MAT='L2NyxAura.nyxaura_Aura000_Shader'
+MAT='L2NyxAura.nyxaura_dynasty_blade_t00_wp'
 def U(s): b=s.encode('utf-16-le'); return struct.pack('<I',len(b))+b
 el=load_structure(XS+'armorgrp.xml','Epilogue')
 p=os.path.join(HERE,'out','Armorgrp.dat'); d=open(p,'rb').read()
