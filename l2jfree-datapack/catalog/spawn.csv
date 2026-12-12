@@ -3099,3 +3099,4 @@ spawn_group,id,area_name,npc_count,npc_template_id,x,y,z,heading,respawn_delay_s
 "WORLD",81223,"l2nyx_giran",1,90004,83520,149500,-3400,32768,60,,"ALWAYS"
 "WORLD",81224,"l2nyx_giran",1,90005,83950,148600,-3400,0,60,,"ALWAYS"
 "WORLD",81225,"l2nyx_giran",1,90008,83950,149050,-3400,0,60,,"ALWAYS"
+"WORLD",81226,"l2nyx_giran",1,90015,83950,149500,-3400,0,60,,"ALWAYS"
