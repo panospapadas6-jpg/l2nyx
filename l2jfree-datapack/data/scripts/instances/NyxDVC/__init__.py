@@ -22,6 +22,7 @@ MALKION = 90015
 MOBS    = [90011, 90012, 90013]
 BOSS    = 90014
 DARION  = 90016
+DARION_GUARDS = [90017, 90017, 90018, 90018, 90019, 90019]  # Executioner, Faithful Servant, Enforcer
 
 TEMPLATE  = "DVC-Nyx.xml"
 REUSE     = 129600  # 36 hours
@@ -170,6 +171,8 @@ class NyxDVC(JQuest):
 			if not getattr(world, "darionOut", False):
 				world.darionOut = True
 				self.addSpawn(DARION, npc.getX(), npc.getY(), npc.getZ(), 0, False, 0, False, instanceId)
+				for guard in DARION_GUARDS:
+					self.addSpawn(guard, npc.getX() + Rnd.get(-200, 200), npc.getY() + Rnd.get(-200, 200), npc.getZ(), Rnd.get(65536), False, 0, False, instanceId)
 				screenMsg(world, "The Behemoth Dragon has fallen... Darion rises from the darkness!")
 			return
 		if npc.getNpcId() == DARION:
