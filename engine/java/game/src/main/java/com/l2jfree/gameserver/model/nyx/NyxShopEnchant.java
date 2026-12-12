@@ -26,7 +26,7 @@ import com.l2jfree.tools.random.Rnd;
  * <ul>
  * <li>Dynasty: +15, with a chance for each level up to +20.</li>
  * <li>Vesper: +11, with a chance for each level up to +15.</li>
- * <li>Titanium (the Titanium weapons and the Vesper Noble armor, which the client calls Titanium): +8, up to +11.</li>
+ * <li>Titanium (the Titanium weapons and the Titanium armor): +8, up to +11.</li>
  * </ul>
  * Upgrades that keep the enchant level of the old item are not touched.
  */
@@ -35,8 +35,8 @@ public final class NyxShopEnchant
 	/** Chance in percent to go one level higher, tried again after every success. */
 	static final int STEP_CHANCE = 40;
 	
-	private static final int[] TITANIUM_ARMOR = { 13140, 13141, 13142, 13435, 13436, 13437, 13448, 13449, 13450, 13451,
-			13452, 13453, 13454, 13455, 13456 };
+	private static final int[] TITANIUM_ARMOR = { 71030, 71040, 71050, 71031, 71041, 71051, 71032, 71033, 71034, 71042,
+			71043, 71044, 71052, 71053, 71054 };
 	
 	private NyxShopEnchant()
 	{

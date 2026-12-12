@@ -93,4 +93,94 @@
       <enchant order="0x0C" stat="pDef" val="0"/>
     </for>
   </item>
+  <item id="71030" name="Titanium Helmet">
+    <for>
+      <add order="0x10" stat="pDef" val="111"/>
+      <enchant order="0x0C" stat="pDef" val="0"/>
+    </for>
+  </item>
+  <item id="71031" name="Titanium Breastplate">
+    <for>
+      <add order="0x10" stat="pDef" val="275"/>
+      <enchant order="0x0C" stat="pDef" val="0"/>
+    </for>
+  </item>
+  <item id="71032" name="Titanium Gaiters">
+    <for>
+      <add order="0x10" stat="pDef" val="171"/>
+      <enchant order="0x0C" stat="pDef" val="0"/>
+    </for>
+  </item>
+  <item id="71033" name="Titanium Gauntlets">
+    <for>
+      <add order="0x10" stat="pDef" val="75"/>
+      <enchant order="0x0C" stat="pDef" val="0"/>
+    </for>
+  </item>
+  <item id="71034" name="Titanium Boots">
+    <for>
+      <add order="0x10" stat="pDef" val="75"/>
+      <enchant order="0x0C" stat="pDef" val="0"/>
+    </for>
+  </item>
+  <item id="71040" name="Titanium Leather Helmet">
+    <for>
+      <add order="0x10" stat="pDef" val="111"/>
+      <enchant order="0x0C" stat="pDef" val="0"/>
+    </for>
+  </item>
+  <item id="71041" name="Titanium Leather Breastplate">
+    <for>
+      <add order="0x10" stat="pDef" val="205"/>
+      <enchant order="0x0C" stat="pDef" val="0"/>
+    </for>
+  </item>
+  <item id="71042" name="Titanium Leather Leggings">
+    <for>
+      <add order="0x10" stat="pDef" val="128"/>
+      <enchant order="0x0C" stat="pDef" val="0"/>
+    </for>
+  </item>
+  <item id="71043" name="Titanium Leather Gloves">
+    <for>
+      <add order="0x10" stat="pDef" val="75"/>
+      <enchant order="0x0C" stat="pDef" val="0"/>
+    </for>
+  </item>
+  <item id="71044" name="Titanium Leather Boots">
+    <for>
+      <add order="0x10" stat="pDef" val="75"/>
+      <enchant order="0x0C" stat="pDef" val="0"/>
+    </for>
+  </item>
+  <item id="71050" name="Titanium Circlet">
+    <for>
+      <add order="0x10" stat="pDef" val="111"/>
+      <enchant order="0x0C" stat="pDef" val="0"/>
+    </for>
+  </item>
+  <item id="71051" name="Titanium Tunic">
+    <for>
+      <add order="0x10" stat="pDef" val="137"/>
+      <enchant order="0x0C" stat="pDef" val="0"/>
+    </for>
+  </item>
+  <item id="71052" name="Titanium Stockings">
+    <for>
+      <add order="0x10" stat="pDef" val="86"/>
+      <enchant order="0x0C" stat="pDef" val="0"/>
+    </for>
+  </item>
+  <item id="71053" name="Titanium Gloves">
+    <for>
+      <add order="0x10" stat="pDef" val="75"/>
+      <enchant order="0x0C" stat="pDef" val="0"/>
+    </for>
+  </item>
+  <item id="71054" name="Titanium Shoes">
+    <for>
+      <add order="0x10" stat="pDef" val="75"/>
+      <enchant order="0x0C" stat="pDef" val="0"/>
+    </for>
+  </item>
 </list>
