@@ -26,7 +26,6 @@ import com.l2jfree.gameserver.gameobjects.L2Player;
 import com.l2jfree.gameserver.gameobjects.itemcontainer.Inventory;
 import com.l2jfree.gameserver.model.items.L2ItemInstance;
 import com.l2jfree.gameserver.model.items.templates.L2Item;
-import com.l2jfree.gameserver.model.skills.effects.SpecialEffect;
 
 /**
  * L2Nyx: a red glow aura around a player who wears a whole armor set enchanted high enough.
@@ -88,11 +87,18 @@ public final class NyxArmorAura
 		return null;
 	}
 
-	/** @return the special effect mask of the aura (the client's red glow), 0 if the player has none */
-	public static int mask(L2Player player)
+	/** @return the abnormal effect mask of the aura when L2NyxArmorAuraEffect is "abnormal:hex", else 0 */
+	public static int abnormalMask(L2Player player)
 	{
-		return auraSet(player) != null ? SpecialEffect.S_AIR_ROOT.getMask() : 0;
+		return Config.L2NYX_ARMOR_AURA_SPECIAL || auraSet(player) == null ? 0 : Config.L2NYX_ARMOR_AURA_MASK;
 	}
+
+	/** @return the special effect mask of the aura when L2NyxArmorAuraEffect is "special:hex", else 0 */
+	public static int specialMask(L2Player player)
+	{
+		return !Config.L2NYX_ARMOR_AURA_SPECIAL || auraSet(player) == null ? 0 : Config.L2NYX_ARMOR_AURA_MASK;
+	}
+
 	/**
 	 * @return the enchant level every piece of the set whose chest is named so needs for the set's enchant bonus skill
 	 *         (L2NyxSetEnchantLevel, e.g. Titanium 12, Dread 8; 6 like retail for every other set)

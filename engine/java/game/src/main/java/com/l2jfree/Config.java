@@ -3866,6 +3866,9 @@ public final class Config
 			L2NYX_FREE_SHOP = Boolean.parseBoolean(customSettings.getProperty("L2NyxFreeShop", "false"));
 			L2NYX_ARMOR_AURA = com.l2jfree.gameserver.model.nyx.NyxArmorAura.parse(
 					customSettings.getProperty("L2NyxArmorAura", "Vesper:16;Titanium:12;Dread:8"));
+			final String auraEffect = customSettings.getProperty("L2NyxArmorAuraEffect", "abnormal:4").trim();
+			L2NYX_ARMOR_AURA_SPECIAL = auraEffect.startsWith("special:");
+			L2NYX_ARMOR_AURA_MASK = (int)Long.parseLong(auraEffect.substring(auraEffect.indexOf(':') + 1).trim(), 16);
 			L2NYX_SET_ENCHANT_LEVEL = com.l2jfree.gameserver.model.nyx.NyxArmorAura.parse(
 					customSettings.getProperty("L2NyxSetEnchantLevel", "Titanium:12;Dread:8"));
 		}
@@ -3875,6 +3878,9 @@ public final class Config
 	public static int[][] L2NYX_PVP_REWARD_ITEMS = new int[0][];
 	/** L2Nyx: armor set name -> enchant level of every piece that lights the flame aura. */
 	public static java.util.Map<String, Integer> L2NYX_ARMOR_AURA = java.util.Collections.emptyMap();
+	/** L2Nyx: whether the armor aura is a special effect (else an abnormal effect), and its mask. */
+	public static boolean L2NYX_ARMOR_AURA_SPECIAL;
+	public static int L2NYX_ARMOR_AURA_MASK = 0x4;
 	/** L2Nyx: armor set name -> enchant level of every piece for the set's enchant bonus skill (others +6). */
 	public static java.util.Map<String, Integer> L2NYX_SET_ENCHANT_LEVEL = java.util.Collections.emptyMap();
 	/** L2Nyx: test mode, every multisell gives its products for nothing. */
