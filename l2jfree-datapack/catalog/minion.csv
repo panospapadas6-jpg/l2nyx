@@ -472,3 +472,6 @@ boss_npc_template_id,minion_npc_template_id,min_count,max_count
 29062,29064,3,3
 29096,29097,2,2
 29096,29098,3,4
+90016,90017,2,2
+90016,90018,2,2
+90016,90019,2,2

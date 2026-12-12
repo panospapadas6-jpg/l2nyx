@@ -2,6 +2,8 @@
 # "The Dragon Valley Cave is filled with monsters! Clear them out as fast as you can."
 # Party of 7 to 9, level 80-85, every 36 hours, no time limit (3 hours), mobs do not respawn.
 # When every monster is dead, the Behemoth Dragon comes out of the deep.
+# When the Behemoth Dragon falls, Darion (Lv95) rises with his Executioners,
+# Faithful Servants and Enforcers - the final boss, like on L2Morpheus.
 # The monster positions are the Antharas' Lair spawns of the L2J High Five datapack.
 
 from java.lang                                     import System
@@ -19,6 +21,7 @@ qn = "NyxDVC"
 MALKION = 90015
 MOBS    = [90011, 90012, 90013]
 BOSS    = 90014
+DARION  = 90016
 
 TEMPLATE  = "DVC-Nyx.xml"
 REUSE     = 129600  # 36 hours
@@ -164,7 +167,13 @@ class NyxDVC(JQuest):
 			return
 		world = self.worlds[instanceId]
 		if npc.getNpcId() == BOSS:
-			screenMsg(world, "The Behemoth Dragon has fallen! DVC cleared!")
+			if not getattr(world, "darionOut", False):
+				world.darionOut = True
+				self.addSpawn(DARION, npc.getX(), npc.getY(), npc.getZ(), 0, False, 0, False, instanceId)
+				screenMsg(world, "The Behemoth Dragon has fallen... Darion rises from the darkness!")
+			return
+		if npc.getNpcId() == DARION:
+			screenMsg(world, "Darion has been defeated! DVC cleared!")
 			instance = InstanceManager.getInstance().getInstance(instanceId)
 			if instance != None:
 				instance.setDuration(300000)
@@ -185,3 +194,4 @@ QUEST.addTalkId(MALKION)
 for mob in MOBS:
 	QUEST.addKillId(mob)
 QUEST.addKillId(BOSS)
+QUEST.addKillId(DARION)
