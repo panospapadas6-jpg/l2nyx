@@ -34,7 +34,9 @@ own recolored materials in `SysTextures/L2NyxWeaponTex.utx` (Titanium silver-blu
 1. `wtex_build.py <decoded LineageWeaponsTex.utx> jobs.json L2NyxWeaponTex.utx`: clones each listed retail material
    (FinalBlend/Shader/TexEnvMap...) into our package; the diffuse textures are recolored (`dxtnp.py`: DXT1/3/5
    decoder and encoder), every other texture stays an import of LineageWeaponsTex. Writes `<out>.map.json`.
-2. `apply_materials.py L2NyxWeaponTex.utx.map.json`: points the Titanium/Dread Weapongrp records at the new materials.
+2. `apply_shapes.py` (after build_nyx_system): Dread records are cloned from Dynasty (enchant glow, grade) and
+   get the Infinity meshes/textures/icons, so they look like Infinity without the hero aura.
+3. `apply_materials.py L2NyxWeaponTex.utx.map.json`: points the Titanium/Dread Weapongrp records at the new materials.
 
 ### Farm-zone crash (Dec 2026): a damaged Sounds/ItemSound2.uax
 The client closed near the Cemetery and outside Giran, always in Engine.dll at FWaveModInfo::ReadWaveInfo
