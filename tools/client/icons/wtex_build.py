@@ -208,7 +208,8 @@ IB=b''.join(cidx(nm(a))+cidx(nm(b))+struct.pack('<i',o)+cidx(nm(n)) for a,b,o,n 
 assert pos==64+len(NB), 'names grew'
 eoff=ioff+len(IB)
 EB=b''.join(cidx(c)+cidx(0)+struct.pack('<i',0)+cidx(n)+struct.pack('<I',0xf0004)+cidx(sz)+cidx(off) for c,n,off,sz in et)
-hdr=struct.pack('<IHHI',0x9E2A83C1,123,37,1)+struct.pack('<6I',len(onames),64,len(et),eoff,len(oimps),ioff)+uuid.uuid4().bytes+struct.pack('<iII',1,len(et),len(onames))
+# same version/licensee as the source: the copied bodies were serialized for it
+hdr=struct.pack('<IHHI',0x9E2A83C1,*struct.unpack_from('<HH',src,4),1)+struct.pack('<6I',len(onames),64,len(et),eoff,len(oimps),ioff)+uuid.uuid4().bytes+struct.pack('<iII',1,len(et),len(onames))
 pkg=hdr+NB+data+IB+EB
 h2,n2,i2,e2=parse(pkg); assert len(e2)==len(et)
 fn=OUT
