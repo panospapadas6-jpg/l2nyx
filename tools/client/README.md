@@ -36,9 +36,9 @@ own recolored materials in `SysTextures/L2NyxWeaponTex.utx` (Titanium silver-blu
    decoder and encoder), every other texture stays an import of LineageWeaponsTex. Writes `<out>.map.json`.
 2. `apply_materials.py L2NyxWeaponTex.utx.map.json`: points the Titanium/Dread Weapongrp records at the new materials.
 
-### Known issue (Dec 2026): own weapon/armor materials crash the GF client in farm zones
-With our recolored materials (L2NyxWeaponTex / L2NyxArm*) the new client closed near the farm mobs
-(Cemetery), even for a character without gear; with the retail materials it does not. Texture-only
-packages (`NYX_TEXONLY=1 wtex_build.py ...`) did not fix it. The client currently ships the retail
-materials for Titanium/Dread (own icons, stats and names stay); the own looks are kept in
-`client-nyx/nyx_backup` until the cause is found.
+### Farm-zone crash (Dec 2026): a damaged Sounds/ItemSound2.uax
+The client closed near the Cemetery and outside Giran, always in Engine.dll at FWaveModInfo::ReadWaveInfo
+(offset 0x2ffc6b): a 124 KB block of zeros in ItemSound2.uax (memorial_1, castle_wall_falldown_4), made
+when the client was copied. The intact file from the Gracia Final download fixed it; our weapon/armor
+materials were not the cause. To check a client for this: look for long runs of 0x00 in the (XOR-encoded)
+packages, which never happen in an intact one.
