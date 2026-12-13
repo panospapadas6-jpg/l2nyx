@@ -1,0 +1,152 @@
+{
+"82000": {
+"mesh": "EisenAegisWeapons.aegis_shaper_m00_wp",
+"tex": [
+"EisenAegisWeapons.aegis_shaper.aegis_shaper_t00",
+"EisenAegisWeapons.aegis_shaper.aegis_shaper_t01"
+],
+"icon": "EisenAegisWeapons.Icons.aegis_shaper"
+},
+"82001": {
+"mesh": "EisenAegisWeapons.aegis_cutter_m00_wp",
+"tex": [
+"EisenAegisWeapons.aegis_cutter.aegis_cutter_t00",
+"EisenAegisWeapons.aegis_cutter.aegis_cutter_t01"
+],
+"icon": "EisenAegisWeapons.Icons.aegis_cutter"
+},
+"82002": {
+"mesh": "EisenAegisWeapons.aegis_avenger_m00_wp",
+"tex": [
+"EisenAegisWeapons.aegis_avenger.aegis_avenger_t00",
+"EisenAegisWeapons.aegis_avenger.aegis_avenger_t01"
+],
+"icon": "EisenAegisWeapons.Icons.aegis_avenger"
+},
+"82003": {
+"mesh": "EisenAegisWeapons.aegis_shaper_m00_wp",
+"tex": [
+"EisenAegisWeapons.aegis_shaper.aegis_shaper_t00"
+],
+"icon": "EisenAegisWeapons.Icons.aegis_dual_dagger"
+},
+"82004": {
+"mesh": "EisenAegisWeapons.aegis_cutter_m00_wp",
+"tex": [
+"EisenAegisWeapons.aegis_cutter.aegis_cutter_t00"
+],
+"icon": "EisenAegisWeapons.Icons.aegis_dual_sword"
+},
+"82005": {
+"mesh": "EisenAegisWeapons.aegis_avenger_m00_wp",
+"tex": [
+"EisenAegisWeapons.aegis_avenger.aegis_avenger_t00",
+"EisenAegisWeapons.aegis_cutter.aegis_avenger_t00"
+],
+"icon": "EisenAegisWeapons.Icons.aegis_dual_blunt"
+},
+"82006": {
+"mesh": "EisenAegisWeapons.aegis_burster_m00_wp",
+"tex": [
+"EisenAegisWeapons.aegis_burster.aegis_burster_t00",
+"EisenAegisWeapons.aegis_burster.aegis_burster_t01"
+],
+"icon": "EisenAegisWeapons.Icons.aegis_burster"
+},
+"82007": {
+"mesh": "EisenAegisWeapons.aegis_caster_m00_wp",
+"tex": [
+"EisenAegisWeapons.aegis_caster.aegis_caster_t00",
+"EisenAegisWeapons.aegis_caster.aegis_caster_t01"
+],
+"icon": "EisenAegisWeapons.Icons.aegis_caster"
+},
+"82008": {
+"mesh": "EisenAegisWeapons.aegis_retributer_m00_wp",
+"tex": [
+"EisenAegisWeapons.aegis_retributer.aegis_retributer_t00",
+"EisenAegisWeapons.aegis_retributer.aegis_retributer_t01"
+],
+"icon": "EisenAegisWeapons.Icons.aegis_retributer"
+},
+"82009": {
+"mesh": "EisenAegisWeapons.aegis_slasher_m00_wp",
+"tex": [
+"EisenAegisWeapons.aegis_slasher.aegis_slasher_t00",
+"EisenAegisWeapons.aegis_slasher.aegis_slasher_t01"
+],
+"icon": "EisenAegisWeapons.Icons.aegis_slasher"
+},
+"82010": {
+"mesh": "EisenAegisWeapons.aegis_crusher_m00_wp",
+"tex": [
+"EisenAegisWeapons.aegis_avenger.aegis_avenger_t00",
+"EisenAegisWeapons.aegis_avenger.aegis_avenger_t01"
+],
+"icon": "EisenAegisWeapons.Icons.aegis_crusher"
+},
+"82011": {
+"mesh": "EisenAegisWeapons.aegis_fighter_m00_wp",
+"tex": [
+"EisenAegisWeapons.aegis_fighter.aegis_fighter_t00",
+"EisenAegisWeapons.aegis_fighter.aegis_fighter_t01"
+],
+"icon": "EisenAegisWeapons.Icons.aegis_fighter"
+},
+"82012": {
+"mesh": "EisenAegisWeapons.aegis_stormer_m00_wp",
+"tex": [
+"EisenAegisWeapons.aegis_stormer.aegis_stormer_t00",
+"EisenAegisWeapons.aegis_stormer.aegis_stormer_t01"
+],
+"icon": "EisenAegisWeapons.Icons.aegis_stormer"
+},
+"82013": {
+"mesh": "EisenAegisWeapons.aegis_thrower_m00_wp",
+"tex": [
+"EisenAegisWeapons.aegis_thrower.aegis_thrower_t00",
+"EisenAegisWeapons.aegis_thrower.aegis_thrower_t01"
+],
+"icon": "EisenAegisWeapons.Icons.aegis_thrower"
+},
+"82014": {
+"mesh": "EisenAegisWeapons.aegis_ancient_sword_m00_wp",
+"tex": [
+"EisenAegisWeapons.aegis_slasher.aegis_slasher_t00",
+"EisenAegisWeapons.aegis_slasher.aegis_slasher_t01"
+],
+"icon": "EisenAegisWeapons.Icons.aegis_ancient_sword"
+},
+"82015": {
+"mesh": "EisenAegisWeapons.aegis_rapier_m00_wp",
+"tex": [
+"EisenAegisWeapons.aegis_cutter.aegis_cutter_t00",
+"EisenAegisWeapons.aegis_cutter.aegis_cutter_t01"
+],
+"icon": "EisenAegisWeapons.Icons.aegis_rapier"
+},
+"82016": {
+"mesh": "EisenAegisWeapons.aegis_schutze_m00_wp",
+"tex": [
+"EisenAegisWeapons.aegis_schutze.aegis_schutze_t00",
+"EisenAegisWeapons.aegis_schutze.aegis_schutze_t01"
+],
+"icon": "EisenAegisWeapons.Icons.aegis_schutze"
+},
+"82017": {
+"mesh": "EisenAegisWeapons.aegis_shield_m00_wp",
+"tex": [
+"EisenAegisWeapons.aegis_shield.aegis_shield_t00",
+"EisenAegisWeapons.aegis_shield.aegis_shield_t01"
+],
+"icon": "EisenAegisWeapons.Icons.aegis_shield"
+},
+"82018": {
+"mesh": "EisenAegisWeapons.aegis_sigil_m00_wp",
+"tex": [
+"EisenAegisWeapons.aegis_sigil.aegis_sigil_t00",
+"EisenAegisWeapons.aegis_sigil.aegis_sigil_t01"
+],
+"icon": "EisenAegisWeapons.Icons.aegis_sigil"
+}
+}
