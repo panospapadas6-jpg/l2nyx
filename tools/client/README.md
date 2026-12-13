@@ -35,3 +35,10 @@ own recolored materials in `SysTextures/L2NyxWeaponTex.utx` (Titanium silver-blu
    (FinalBlend/Shader/TexEnvMap...) into our package; the diffuse textures are recolored (`dxtnp.py`: DXT1/3/5
    decoder and encoder), every other texture stays an import of LineageWeaponsTex. Writes `<out>.map.json`.
 2. `apply_materials.py L2NyxWeaponTex.utx.map.json`: points the Titanium/Dread Weapongrp records at the new materials.
+
+### Known issue (Dec 2026): own weapon/armor materials crash the GF client in farm zones
+With our recolored materials (L2NyxWeaponTex / L2NyxArm*) the new client closed near the farm mobs
+(Cemetery), even for a character without gear; with the retail materials it does not. Texture-only
+packages (`NYX_TEXONLY=1 wtex_build.py ...`) did not fix it. The client currently ships the retail
+materials for Titanium/Dread (own icons, stats and names stay); the own looks are kept in
+`client-nyx/nyx_backup` until the cause is found.

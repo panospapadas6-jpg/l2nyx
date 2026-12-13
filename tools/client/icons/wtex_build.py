@@ -106,10 +106,25 @@ def props_rewrite(d,p,fix_obj):
         else: sc2=5; szb=bytes([L])
         out+=cidx(nm(n))+bytes([(info&0x8f)|(sc2<<4)])+(cidx(nm(names[sname])) if t==10 else b'')+szb+arrb+val
 def ustr(s): b=s.encode('latin1')+b'\x00'; return cidx(len(b))+b
+TEXONLY=os.environ.get('NYX_TEXONLY')=='1'
+def diffuse_of(i):
+    """local export behind a material's Diffuse/Material/Texture property (None if not local)"""
+    e=E[i]; d=src[e['off']:e['off']+e['size']]; found={}
+    def grab(pn,ix):
+        if ix>0: found.setdefault(pn,ix-1)
+        return 0
+    props_rewrite(d,0,grab)
+    for pn in ('Diffuse','Material','Texture','Material1','SelfIllumination'):
+        if pn in found: return found[pn]
+    return None
 def clone(i,prefix,scheme,role=None):
     key=(i,prefix)
     if key in done: return done[key]
     c=cls(i); e=E[i]; d=src[e['off']:e['off']+e['size']]
+    if TEXONLY and role=='root' and c!='Texture':
+        ch=diffuse_of(i)
+        r=clone(ch,prefix,scheme,'root') if ch is not None else 0
+        done[key]=r; return r
     if c in ('Cubemap','Palette','ScriptedTexture','ShadowBitmapMaterial') or (c=='Texture' and role not in ('Diffuse','root')):
         done[key]=src_import(i); return done[key]
     newname=prefix+'_'+names[e['name']]
@@ -170,7 +185,7 @@ for mat,(prefix,scheme) in jobs.items():
     if mat.lower() not in bynm: print('missing',mat); result[mat]=None; continue
     i=bynm[mat.lower()][0]
     r=clone(i,prefix,scheme,'root')
-    result[mat]=OUT_PKG+'.'+prefix+'_'+names[E[i]['name']] if r>0 else None
+    result[mat]=OUT_PKG+'.'+onames[oexps[r-1][1]] if r>0 else None
 # ---- write package
 for a,b,o,n in list(oimps): nm(a);nm(b);nm(n)
 NB=b''.join(cidx(len(x.encode('latin1'))+1)+x.encode('latin1')+b'\x00'+struct.pack('<I',0x70010) for x in onames)
