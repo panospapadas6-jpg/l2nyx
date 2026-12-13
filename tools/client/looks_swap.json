@@ -1,0 +1,222 @@
+{
+ "90000": {
+  "mesh": "EisenAegisWeapons.aegis_cutter_m00_wp",
+  "tex": [
+   "L2NyxDreadTex.nyxdr_aegis_cutter_t00",
+   "L2NyxDreadTex.nyxdr_aegis_cutter_t01"
+  ],
+  "icon": "EisenAegisWeapons.Icons.aegis_cutter"
+ },
+ "90001": {
+  "mesh": "EisenAegisWeapons.aegis_shaper_m00_wp",
+  "tex": [
+   "L2NyxDreadTex.nyxdr_aegis_shaper_t00",
+   "L2NyxDreadTex.nyxdr_aegis_shaper_t01"
+  ],
+  "icon": "EisenAegisWeapons.Icons.aegis_shaper"
+ },
+ "90002": {
+  "mesh": "EisenAegisWeapons.aegis_burster_m00_wp",
+  "tex": [
+   "L2NyxDreadTex.nyxdr_aegis_burster_t00",
+   "L2NyxDreadTex.nyxdr_aegis_burster_t01"
+  ],
+  "icon": "EisenAegisWeapons.Icons.aegis_burster"
+ },
+ "90003": {
+  "mesh": "EisenAegisWeapons.aegis_slasher_m00_wp",
+  "tex": [
+   "L2NyxDreadTex.nyxdr_aegis_slasher_t00",
+   "L2NyxDreadTex.nyxdr_aegis_slasher_t01"
+  ],
+  "icon": "EisenAegisWeapons.Icons.aegis_slasher"
+ },
+ "90004": {
+  "mesh": "EisenAegisWeapons.aegis_stormer_m00_wp",
+  "tex": [
+   "L2NyxDreadTex.nyxdr_aegis_stormer_t00",
+   "L2NyxDreadTex.nyxdr_aegis_stormer_t01"
+  ],
+  "icon": "EisenAegisWeapons.Icons.aegis_stormer"
+ },
+ "90005": {
+  "mesh": "EisenAegisWeapons.aegis_avenger_m00_wp",
+  "tex": [
+   "L2NyxDreadTex.nyxdr_aegis_avenger_t00",
+   "L2NyxDreadTex.nyxdr_aegis_avenger_t01"
+  ],
+  "icon": "EisenAegisWeapons.Icons.aegis_avenger"
+ },
+ "90006": {
+  "mesh": "EisenAegisWeapons.aegis_fighter_m00_wp",
+  "tex": [
+   "L2NyxDreadTex.nyxdr_aegis_fighter_t00",
+   "L2NyxDreadTex.nyxdr_aegis_fighter_t01"
+  ],
+  "icon": "EisenAegisWeapons.Icons.aegis_fighter"
+ },
+ "90007": {
+  "mesh": "EisenAegisWeapons.aegis_caster_m00_wp",
+  "tex": [
+   "L2NyxDreadTex.nyxdr_aegis_caster_t00",
+   "L2NyxDreadTex.nyxdr_aegis_caster_t01"
+  ],
+  "icon": "EisenAegisWeapons.Icons.aegis_caster"
+ },
+ "90008": {
+  "mesh": "EisenAegisWeapons.aegis_thrower_m00_wp",
+  "tex": [
+   "L2NyxDreadTex.nyxdr_aegis_thrower_t00",
+   "L2NyxDreadTex.nyxdr_aegis_thrower_t01"
+  ],
+  "icon": "EisenAegisWeapons.Icons.aegis_thrower"
+ },
+ "90009": {
+  "mesh": "EisenAegisWeapons.aegis_retributer_m00_wp",
+  "tex": [
+   "L2NyxDreadTex.nyxdr_aegis_retributer_t00",
+   "L2NyxDreadTex.nyxdr_aegis_retributer_t01"
+  ],
+  "icon": "EisenAegisWeapons.Icons.aegis_retributer"
+ },
+ "90010": {
+  "mesh": "EisenAegisWeapons.aegis_crusher_m00_wp",
+  "tex": [
+   "L2NyxDreadTex.nyxdr_aegis_avenger_t00",
+   "L2NyxDreadTex.nyxdr_aegis_avenger_t01"
+  ],
+  "icon": "EisenAegisWeapons.Icons.aegis_crusher"
+ },
+ "90011": {
+  "mesh": "EisenAegisWeapons.aegis_rapier_m00_wp",
+  "tex": [
+   "L2NyxDreadTex.nyxdr_aegis_cutter_t00",
+   "L2NyxDreadTex.nyxdr_aegis_cutter_t01"
+  ],
+  "icon": "EisenAegisWeapons.Icons.aegis_rapier"
+ },
+ "90012": {
+  "mesh": "EisenAegisWeapons.aegis_ancient_sword_m00_wp",
+  "tex": [
+   "L2NyxDreadTex.nyxdr_aegis_slasher_t00",
+   "L2NyxDreadTex.nyxdr_aegis_slasher_t01"
+  ],
+  "icon": "EisenAegisWeapons.Icons.aegis_ancient_sword"
+ },
+ "90013": {
+  "mesh": "EisenAegisWeapons.aegis_schutze_m00_wp",
+  "tex": [
+   "L2NyxDreadTex.nyxdr_aegis_schutze_t00",
+   "L2NyxDreadTex.nyxdr_aegis_schutze_t01"
+  ],
+  "icon": "EisenAegisWeapons.Icons.aegis_schutze"
+ },
+ "90015": {
+  "mesh": "EisenAegisWeapons.aegis_shield_m00_wp",
+  "tex": [
+   "L2NyxDreadTex.nyxdr_aegis_shield_t00",
+   "L2NyxDreadTex.nyxdr_aegis_shield_t01"
+  ],
+  "icon": "EisenAegisWeapons.Icons.aegis_shield"
+ },
+ "90014": {
+  "mesh": "EisenAegisWeapons.aegis_cutter_m00_wp",
+  "tex": [
+   "L2NyxDreadTex.nyxdr_aegis_cutter_t00",
+   "L2NyxDreadTex.nyxdr_aegis_cutter_t01"
+  ],
+  "icon": "EisenAegisWeapons.Icons.aegis_dual_sword"
+ },
+ "90017": {
+  "mesh": "EisenAegisWeapons.aegis_shaper_m00_wp",
+  "tex": [
+   "L2NyxDreadTex.nyxdr_aegis_shaper_t00",
+   "L2NyxDreadTex.nyxdr_aegis_shaper_t01"
+  ],
+  "icon": "EisenAegisWeapons.Icons.aegis_dual_dagger"
+ },
+ "80177": {
+  "mesh": "Lineage2WeaponAmon.R97_acris_m00_wp",
+  "tex": [
+   "AmonTextures.R97_acris_sh"
+  ]
+ },
+ "80186": {
+  "mesh": "Lineage2WeaponAmon.R97_fiera_m00_wp",
+  "tex": [
+   "AmonTextures.R97_fiera_t20_fb"
+  ]
+ },
+ "80181": {
+  "mesh": "Lineage2WeaponAmon.R97_IgusBlade_m00_wp",
+  "tex": [
+   "AmonTextures.R97_IgusBlade_t20_fb"
+  ]
+ },
+ "80183": {
+  "mesh": "Lineage2WeaponAmon.R97_callier_m00_wp",
+  "tex": [
+   "AmonTextures.R97_callier_t20_fb"
+  ]
+ },
+ "80178": {
+  "mesh": "Lineage2WeaponAmon.R97_fetron_m00_wp",
+  "tex": [
+   "AmonTextures.R97_fetron_t20_fb"
+  ]
+ },
+ "80184": {
+  "mesh": "Lineage2WeaponAmon.R97_flugel_m00_wp",
+  "tex": [
+   "AmonTextures.R97_flugel_t20_fb"
+  ]
+ },
+ "80185": {
+  "mesh": "Lineage2WeaponAmon.R97_naksian_m00_wp",
+  "tex": [
+   "AmonTextures.R97_naksian_t20_fb"
+  ]
+ },
+ "80179": {
+  "mesh": "Lineage2WeaponAmon.R97_rufen_m00_wp",
+  "tex": [
+   "AmonTextures.R97_rufen_t20_fb"
+  ]
+ },
+ "80187": {
+  "mesh": "Lineage2WeaponAmon.R95_castron_m00_wp",
+  "tex": [
+   "AmonTextures.R95_castron_t20_fb"
+  ]
+ },
+ "80180": {
+  "mesh": "Lineage2WeaponAmon.R97_ThirdeyeHammer_m00_wp",
+  "tex": [
+   "AmonTextures.R97_ThirdeyeHammer_t20_fb"
+  ]
+ },
+ "80188": {
+  "mesh": "Lineage2WeaponAmon.R95_ninfea_m02_wp",
+  "tex": [
+   "AmonTextures.R95_ninfea_fb"
+  ]
+ },
+ "80189": {
+  "mesh": "Lineage2WeaponAmon.R95_bauen_m00_wp",
+  "tex": [
+   "AmonTextures.R95_bauen_fb"
+  ]
+ },
+ "80190": {
+  "mesh": "Lineage2WeaponAmon.R97_grafe_m00_wp",
+  "tex": [
+   "AmonTextures.R97_grafe_t20_fb"
+  ]
+ },
+ "80182": {
+  "mesh": "Lineage2WeaponAmon.R97_durga_m00_wp",
+  "tex": [
+   "AmonTextures.R97_durga_t20_fb"
+  ]
+ }
+}
