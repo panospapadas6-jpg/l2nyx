@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns="http://www.l2jfree.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.l2jfree.com ../templates/exchange.xsd">
+  <!-- L2Nyx: Weapon Gallery (test) - Two-hand Swords: one weapon of every look in the client, for 1 adena -->
+  <!-- Dragon Slayer (A) -->
+  <item id="1">
+    <ingredient id="57" count="1"/>
+    <production id="81" count="1"/>
+  </item>
+  <!-- Heaven's Divider (S) -->
+  <item id="2">
+    <ingredient id="57" count="1"/>
+    <production id="6372" count="1"/>
+  </item>
+  <!-- Infinity Cleaver (S) -->
+  <item id="3">
+    <ingredient id="57" count="1"/>
+    <production id="6612" count="1"/>
+  </item>
+  <!-- Infernal Master (A) -->
+  <item id="4">
+    <ingredient id="57" count="1"/>
+    <production id="7884" count="1"/>
+  </item>
+  <!-- Sword of Ipos (A) -->
+  <item id="5">
+    <ingredient id="57" count="1"/>
+    <production id="8679" count="1"/>
+  </item>
+  <!-- Dynasty Blade (S80) -->
+  <item id="6">
+    <ingredient id="57" count="1"/>
+    <production id="9443" count="1"/>
+  </item>
+  <!-- Icarus Heavy Arms (S80) -->
+  <item id="7">
+    <ingredient id="57" count="1"/>
+    <production id="10218" count="1"/>
+  </item>
+  <!-- Ancient Legacy Sword (A) -->
+  <item id="8">
+    <ingredient id="57" count="1"/>
+    <production id="13042" count="1"/>
+  </item>
+  <!-- Vesper Slasher (S84) -->
+  <item id="9">
+    <ingredient id="57" count="1"/>
+    <production id="13458" count="1"/>
+  </item>
+</list>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns="http://www.l2jfree.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.l2jfree.com ../templates/exchange.xsd">
+  <!-- L2Nyx: Weapon Gallery (test) - One-hand Blunts: one weapon of every look in the client, for 1 adena -->
+  <!-- Elysian (A) -->
+  <item id="1">
+    <ingredient id="57" count="1"/>
+    <production id="164" count="1"/>
+  </item>
+  <!-- Yablonski's Hammer (S) -->
+  <item id="2">
+    <ingredient id="57" count="1"/>
+    <production id="165" count="1"/>
+  </item>
+  <!-- Meteor Shower (A) -->
+  <item id="3">
+    <ingredient id="57" count="1"/>
+    <production id="2504" count="1"/>
+  </item>
+  <!-- Arcana Mace (S) -->
+  <item id="4">
+    <ingredient id="57" count="1"/>
+    <production id="6579" count="1"/>
+  </item>
+  <!-- Infinity Axe (S) -->
+  <item id="5">
+    <ingredient id="57" count="1"/>
+    <production id="6613" count="1"/>
+  </item>
+  <!-- Infinity Rod (S) -->
+  <item id="6">
+    <ingredient id="57" count="1"/>
+    <production id="6614" count="1"/>
+  </item>
+  <!-- Spiritual Eye (A) -->
+  <item id="7">
+    <ingredient id="57" count="1"/>
+    <production id="7894" count="1"/>
+  </item>
+  <!-- Flaming Dragon Skull (A) -->
+  <item id="8">
+    <ingredient id="57" count="1"/>
+    <production id="7895" count="1"/>
+  </item>
+  <!-- Barakiel's Axe (A) -->
+  <item id="9">
+    <ingredient id="57" count="1"/>
+    <production id="8680" count="1"/>
+  </item>
+  <!-- Cabrio's Hand (A) -->
+  <item id="10">
+    <ingredient id="57" count="1"/>
+    <production id="8687" count="1"/>
+  </item>
+  <!-- Elrokian Trap (A) -->
+  <item id="11">
+    <ingredient id="57" count="1"/>
+    <production id="8763" count="1"/>
+  </item>
+  <!-- Dynasty Cudgel (S80) -->
+  <item id="12">
+    <ingredient id="57" count="1"/>
+    <production id="9448" count="1"/>
+  </item>
+  <!-- Dynasty Mace (S80) -->
+  <item id="13">
+    <ingredient id="57" count="1"/>
+    <production id="9449" count="1"/>
+  </item>
+  <!-- Icarus Hammer (S80) -->
+  <item id="14">
+    <ingredient id="57" count="1"/>
+    <production id="10220" count="1"/>
+  </item>
+  <!-- Icarus Hall (S80) -->
+  <item id="15">
+    <ingredient id="57" count="1"/>
+    <production id="10222" count="1"/>
+  </item>
+  <!-- Vesper Avenger (S84) -->
+  <item id="16">
+    <ingredient id="57" count="1"/>
+    <production id="13463" count="1"/>
+  </item>
+  <!-- Vesper Caster (S84) -->
+  <item id="17">
+    <ingredient id="57" count="1"/>
+    <production id="13465" count="1"/>
+  </item>
+</list>

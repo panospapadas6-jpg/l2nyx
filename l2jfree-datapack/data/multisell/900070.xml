@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns="http://www.l2jfree.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.l2jfree.com ../templates/exchange.xsd">
+  <!-- L2Nyx: Weapon Gallery (test) - Rapiers: one weapon of every look in the client, for 1 adena -->
+  <!-- White Lightning (A) -->
+  <item id="1">
+    <ingredient id="57" count="1"/>
+    <production id="9328" count="1"/>
+  </item>
+  <!-- Lacerator (A) -->
+  <item id="2">
+    <ingredient id="57" count="1"/>
+    <production id="9340" count="1"/>
+  </item>
+  <!-- Laevateinn (S) -->
+  <item id="3">
+    <ingredient id="57" count="1"/>
+    <production id="9364" count="1"/>
+  </item>
+  <!-- Dynasty Rapier (S80) -->
+  <item id="4">
+    <ingredient id="57" count="1"/>
+    <production id="9376" count="1"/>
+  </item>
+  <!-- Infinity Rapier (S) -->
+  <item id="5">
+    <ingredient id="57" count="1"/>
+    <production id="9388" count="1"/>
+  </item>
+  <!-- Icarus Stinger (S80) -->
+  <item id="6">
+    <ingredient id="57" count="1"/>
+    <production id="10224" count="1"/>
+  </item>
+  <!-- Vesper Pincer (S84) -->
+  <item id="7">
+    <ingredient id="57" count="1"/>
+    <production id="13468" count="1"/>
+  </item>
+</list>

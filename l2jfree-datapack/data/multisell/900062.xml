@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns="http://www.l2jfree.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.l2jfree.com ../templates/exchange.xsd">
+  <!-- L2Nyx: Weapon Gallery (test) - Dual Swords: one weapon of every look in the client, for 1 adena -->
+  <!-- Vesper Dual Sword (S84) -->
+  <item id="1">
+    <ingredient id="57" count="1"/>
+    <production id="52" count="1"/>
+  </item>
+  <!-- Keshanberk*Keshanberk (A) -->
+  <item id="2">
+    <ingredient id="57" count="1"/>
+    <production id="5233" count="1"/>
+  </item>
+  <!-- Keshanberk*Damascus (A) -->
+  <item id="3">
+    <ingredient id="57" count="1"/>
+    <production id="5705" count="1"/>
+  </item>
+  <!-- Infinity Wing (S) -->
+  <item id="4">
+    <ingredient id="57" count="1"/>
+    <production id="6620" count="1"/>
+  </item>
+</list>

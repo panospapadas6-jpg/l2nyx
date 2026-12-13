@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns="http://www.l2jfree.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.l2jfree.com ../templates/exchange.xsd">
+  <!-- L2Nyx: Weapon Gallery (test) - Shields: one weapon of every look in the client, for 1 adena -->
+  <!-- Dragon Shield (S) -->
+  <item id="1">
+    <ingredient id="57" count="1"/>
+    <production id="634" count="1"/>
+  </item>
+  <!-- Dark Crystal Shield (A) -->
+  <item id="2">
+    <ingredient id="57" count="1"/>
+    <production id="641" count="1"/>
+  </item>
+  <!-- Imperial Crusader Shield (S) -->
+  <item id="3">
+    <ingredient id="57" count="1"/>
+    <production id="6377" count="1"/>
+  </item>
+  <!-- Dynasty Shield (S80) -->
+  <item id="4">
+    <ingredient id="57" count="1"/>
+    <production id="9441" count="1"/>
+  </item>
+  <!-- Vesper Shield (S84) -->
+  <item id="5">
+    <ingredient id="57" count="1"/>
+    <production id="13471" count="1"/>
+  </item>
+  <!-- Forgotten Tome (A) -->
+  <item id="6">
+    <ingredient id="57" count="1"/>
+    <production id="341" count="1"/>
+  </item>
+  <!-- Cygnus Pole (A) -->
+  <item id="7">
+    <ingredient id="57" count="1"/>
+    <production id="6533" count="1"/>
+  </item>
+</list>
