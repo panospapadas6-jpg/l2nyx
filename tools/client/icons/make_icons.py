@@ -2,6 +2,7 @@ import json,os
 from PIL import Image
 icons=json.load(open('item_icons.json'))
 TI=[(0,(8,14,30)),(0.35,(30,70,130)),(0.65,(80,170,230)),(0.85,(170,230,255)),(1,(255,255,255))]
+BK=[(0,(4,4,6)),(0.4,(26,26,31)),(0.7,(75,75,85)),(0.88,(170,35,35)),(1,(245,130,100))]
 DR=[(0,(6,0,0)),(0.35,(70,0,8)),(0.6,(170,20,20)),(0.85,(255,110,40)),(1,(255,235,190))]
 def grad(stops,t):
     for (a,ca),(b,cb) in zip(stops,stops[1:]):
@@ -27,7 +28,8 @@ os.makedirs('new',exist_ok=True)
 for k,v in icons.items():
     k=int(k)
     if (80175<=k<=80232 and k!=80251) or 71030<=k<=71054: st,bd,pre=TI,(90,210,255),'titanium'
-    elif 90000<=k<=90017 or 71000<=k<=71024: st,bd,pre=DR,(230,30,30),'dread'
+    elif 90000<=k<=90017: st,bd,pre=BK,(230,30,30),'dread'
+    elif 71000<=k<=71024: st,bd,pre=DR,(230,30,30),'dread'
     else: continue
     for j,s in enumerate(v[1:]):
         if not s: continue
