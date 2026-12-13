@@ -410,4 +410,39 @@
       <add order="0x40" stat="mDef" val="65"/>
     </for>
   </skill>
+  <skill id="13182" levels="1" name="Dynasty Jewelry Set +17">
+    <!-- L2Nyx: jewelry set bonus as on L2Morpheus (NyxJewelSet) -->
+    <set name="target" val="TARGET_SELF"/>
+    <set name="skillType" val="BUFF"/>
+    <set name="operateType" val="OP_PASSIVE"/>
+    <for>
+      <mul order="0x30" stat="gainHp" val="1.15"/>
+      <mul order="0x30" stat="runSpd" val="1.06"/>
+      <mul order="0x30" stat="pAtkSpd" val="1.07"/>
+      <mul order="0x30" stat="mAtkSpd" val="1.07"/>
+      <mul order="0x30" stat="debuffVuln" val="0.4"/>
+      <add order="0x40" stat="STR" val="1"/>
+      <add order="0x40" stat="INT" val="1"/>
+      <mul order="0x30" stat="pReuse" val="0.88"/>
+      <mul order="0x30" stat="mReuse" val="0.88"/>
+    </for>
+  </skill>
+  <skill id="13183" levels="1" name="Vesper Jewelry Set">
+    <!-- L2Nyx: jewelry set bonus as on L2Morpheus (NyxJewelSet) -->
+    <set name="target" val="TARGET_SELF"/>
+    <set name="skillType" val="BUFF"/>
+    <set name="operateType" val="OP_PASSIVE"/>
+    <for>
+      <add order="0x40" stat="reflectDam" val="10"/>
+    </for>
+  </skill>
+  <skill id="13184" levels="1" name="Vesper Jewelry Set +15">
+    <!-- L2Nyx: jewelry set bonus as on L2Morpheus (NyxJewelSet) -->
+    <set name="target" val="TARGET_SELF"/>
+    <set name="skillType" val="BUFF"/>
+    <set name="operateType" val="OP_PASSIVE"/>
+    <for>
+      <add order="0x40" stat="dmgReduce" val="50"/>
+    </for>
+  </skill>
 </list>

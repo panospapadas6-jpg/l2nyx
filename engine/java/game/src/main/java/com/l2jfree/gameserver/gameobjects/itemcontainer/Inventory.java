@@ -631,6 +631,34 @@ public abstract class Inventory extends ItemContainer
 		}
 	}
 	
+	/** L2Nyx: jewelry set bonuses (Dynasty +17, Vesper, Vesper +15). */
+	final class JewelSetListener implements PaperdollListener
+	{
+		private void refresh(int slot)
+		{
+			if (com.l2jfree.gameserver.model.nyx.NyxJewelSet.isJewelSlot(slot) && getOwner() instanceof L2Player)
+				com.l2jfree.gameserver.model.nyx.NyxJewelSet.refresh((L2Player)getOwner());
+		}
+		
+		@Override
+		public void notifyUnequiped(int slot, L2ItemInstance item, boolean noChange)
+		{
+			refresh(slot);
+		}
+		
+		@Override
+		public void notifyUnequiped(int slot, L2ItemInstance item)
+		{
+			refresh(slot);
+		}
+		
+		@Override
+		public void notifyEquiped(int slot, L2ItemInstance item)
+		{
+			refresh(slot);
+		}
+	}
+	
 	/**
 	 * Constructor of the inventory
 	 */
@@ -644,6 +672,7 @@ public abstract class Inventory extends ItemContainer
 		addPaperdollListener(new ArmorSetListener());
 		addPaperdollListener(new FormalWearListener());
 		addPaperdollListener(new BraceletListener());
+		addPaperdollListener(new JewelSetListener());
 	}
 	
 	protected abstract ItemLocation getEquipLocation();

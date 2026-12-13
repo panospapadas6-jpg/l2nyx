@@ -310,7 +310,10 @@ public class RequestEnchantItem extends AbstractEnchantPacket
 		
 		activeChar.getInventory().updateInventory(item);
 		if (item.isEquipped()) // L2Nyx: the set enchant bonus follows the new level
+		{
 			com.l2jfree.gameserver.model.nyx.NyxArmorAura.refreshSetEnchantSkill(activeChar);
+			com.l2jfree.gameserver.model.nyx.NyxJewelSet.refresh(activeChar);
+		}
 		activeChar.broadcastUserInfo();
 		activeChar.setActiveEnchantItem(null);
 		

@@ -6,6 +6,11 @@
       <add order="0x10" stat="mDef" val="71"/>
       <add order="0x40" stat="maxMp" val="31"/>
       <enchant order="0x0C" stat="mDef" val="0"/>
+      <!-- L2Nyx: as on L2Morpheus -->
+      <add order="0x40" stat="maxHp" val="800"/>
+      <add order="0x40" stat="pAtk" val="100"/>
+      <mul order="0x30" stat="pDef" val="1.07"/>
+      <mul order="0x30" stat="critVuln" val="0.95"/>
     </for>
   </item>
   <item id="6657" name="Necklace of Valakas">
@@ -27,6 +32,10 @@
       <add order="0x10" stat="mDef" val="71"/>
       <add order="0x40" stat="maxMp" val="31"/>
       <enchant order="0x0C" stat="mDef" val="0"/>
+      <!-- L2Nyx: as on L2Morpheus -->
+      <add order="0x40" stat="rEvas" val="5"/>
+      <add order="0x40" stat="runSpd" val="6"/>
+      <add order="0x40" stat="pSkillEvas" val="4"/>
     </for>
   </item>
   <item id="6660" name="Ring of Queen Ant">
@@ -41,6 +50,12 @@
       <add order="0x10" stat="mDef" val="71"/>
       <add order="0x40" stat="maxMp" val="31"/>
       <enchant order="0x0C" stat="mDef" val="0"/>
+      <!-- L2Nyx: as on L2Morpheus -->
+      <mul order="0x30" stat="pAtk" val="1.11">
+        <using kind="Bow,Crossbow"/>
+      </mul>
+      <add order="0x40" stat="runSpd" val="4"/>
+      <mul order="0x30" stat="mDef" val="1.05"/>
     </for>
   </item>
   <item id="6662" name="Ring of Core">
@@ -48,6 +63,10 @@
       <add order="0x10" stat="mDef" val="48"/>
       <add order="0x40" stat="maxMp" val="21"/>
       <enchant order="0x0C" stat="mDef" val="0"/>
+      <!-- L2Nyx: as on L2Morpheus -->
+      <add order="0x40" stat="accCombat" val="2"/>
+      <mul order="0x30" stat="maxHp" val="1.07"/>
+      <mul order="0x30" stat="mDef" val="1.06"/>
     </for>
   </item>
   <item id="6674" name="Sealed Imperial Crusader Breastplate">

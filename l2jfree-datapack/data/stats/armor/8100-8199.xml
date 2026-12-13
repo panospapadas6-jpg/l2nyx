@@ -104,6 +104,13 @@
       <add order="0x10" stat="mDef" val="95"/>
       <add order="0x40" stat="maxMp" val="42"/>
       <enchant order="0x0C" stat="mDef" val="0"/>
+      <!-- L2Nyx: as on L2Morpheus -->
+      <mul order="0x30" stat="mCritDmg" val="1.15"/>
+      <mul order="0x30" stat="rCrit" val="1.1"/>
+      <add order="0x40" stat="darkPower" val="10"/>
+      <add order="0x40" stat="darkRes" val="15"/>
+      <add order="0x40" stat="reflectSkillMagic" val="3"/>
+      <mul order="0x30" stat="magicDamVul" val="0.95"/>
     </for>
   </item>
 </list>
