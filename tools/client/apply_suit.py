@@ -10,7 +10,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 XS = os.environ.get('L2CLIENTDAT', '/tmp/claude-0/s/607954101099/scratchpad/ext/L2ClientDat/dist/data/structure/dats/')
 SUIT = json.load(open(sys.argv[1]))
 MAP = json.load(open(sys.argv[2])) if len(sys.argv) > 2 and sys.argv[2] != '-' else {}
-IDS = set(range(71000, 71025))
+IDS = set(int(x) for x in os.environ['SUIT_IDS'].split(',')) if os.environ.get('SUIT_IDS') else set(range(71000, 71025))
 el = load_structure(XS + 'armorgrp.xml', 'Epilogue')
 def U(s): b = s.encode('utf-16-le'); return struct.pack('<I', len(b)) + b
 def tex(t): return MAP.get(t.split('.')[-1], t)
