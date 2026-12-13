@@ -1,0 +1,100 @@
+{
+"MFighter": {
+"mesh": "Aegis_Custom_AS.MFighter_aegis_m010",
+"tex": [
+"Aegis_Customtex_AS.aegis.MFighter_aegis_t00"
+]
+},
+"FFighter": {
+"mesh": "Aegis_Custom_AS.FFighter_aegis_m010",
+"tex": [
+"Aegis_Customtex_AS.aegis.FFighter_aegis_t00"
+]
+},
+"MDarkElf": {
+"mesh": "Aegis_Custom_AS.MDarkElf_aegis_m010",
+"tex": [
+"Aegis_Customtex_AS.aegis.MDarkelf_aegis_t00"
+]
+},
+"FDarkElf": {
+"mesh": "Aegis_Custom_AS.FDarkElf_aegis_m010",
+"tex": [
+"Aegis_Customtex_AS.aegis.FDarkelf_aegis_t00"
+]
+},
+"MDwarf": {
+"mesh": "Aegis_Custom_AS.MDwarf_aegis_m010",
+"tex": [
+"Aegis_Customtex_AS.aegis.Mdwarf_aegis_t00"
+]
+},
+"FDwarf": {
+"mesh": "Aegis_Custom_AS.FDwarf_aegis_m010",
+"tex": [
+"Aegis_Customtex_AS.aegis.Fdwarf_aegis_t00"
+]
+},
+"MElf": {
+"mesh": "Aegis_Custom_AS.MElf_aegis_m010",
+"tex": [
+"Aegis_Customtex_AS.aegis.MElf_aegis_t00"
+]
+},
+"FElf": {
+"mesh": "Aegis_Custom_AS.FElf_aegis_m010",
+"tex": [
+"Aegis_Customtex_AS.aegis.FElf_aegis_t00"
+]
+},
+"MMagic": {
+"mesh": "Aegis_Custom_AS.MMagic_aegis_m010",
+"tex": [
+"Aegis_Customtex_AS.aegis.MMagic_aegis_t00"
+]
+},
+"FMagic": {
+"mesh": "Aegis_Custom_AS.FMagic_aegis_m010",
+"tex": [
+"Aegis_Customtex_AS.aegis.FMagic_aegis_t00"
+]
+},
+"MOrc": {
+"mesh": "Aegis_Custom_AS.MOrc_aegis_m010",
+"tex": [
+"Aegis_Customtex_AS.aegis.MOrc_aegis_t00"
+]
+},
+"FOrc": {
+"mesh": "Aegis_Custom_AS.FOrc_aegis_m010",
+"tex": [
+"Aegis_Customtex_AS.aegis.FOrc_aegis_t00"
+]
+},
+"MShaman": {
+"mesh": "Aegis_Custom_AS.MShaman_aegis_m010",
+"tex": [
+"Aegis_Customtex_AS.aegis.MShaman_aegis_t00"
+]
+},
+"FShaman": {
+"mesh": "Aegis_Custom_AS.FShaman_aegis_m010",
+"tex": [
+"Aegis_Customtex_AS.aegis.FShaman_aegis_t00"
+]
+},
+"MKamael": {
+"mesh": "Aegis_Custom_AS.MKamael_aegis_m010",
+"tex": [
+"Aegis_Customtex_AS.aegis.MKamael_aegis_t00",
+"Aegis_Customtex_AS.aegis.M_aegis_t02"
+]
+},
+"FKamael": {
+"mesh": "Aegis_Custom_AS.FKamael_aegis_m010",
+"tex": [
+"Aegis_Customtex_AS.aegis.FKamael_aegis_t00",
+"Aegis_Customtex_AS.aegis.F_aegis_t02"
+]
+}
+}

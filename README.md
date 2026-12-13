@@ -113,6 +113,7 @@ Lineage 2 **Gracia Final (CT2.3)** PvP server, σε στυλ «Pride» (σαν �
 ## Πριν ανοίξει ο server στον κόσμο
 
 - `L2NyxFreeShop = False` στο config/custom.properties (τώρα τα shops είναι δωρεάν για δοκιμές).
+- Τα πακέτα Aegis (όπλα, στολή), Amon και Aegis Full Set είναι shares χωρίς δημιουργό· το Aegis Full Set γράφει ότι φτιάχτηκε για τον server GAME LIFE. Πριν το άνοιγμα: μάθε από πού είναι και αν επιτρέπεται η χρήση, αλλιώς αντικατέστησέ τα.
 - Βγάλε το NPC Weapon Gallery (90020, spawn 81227, multisell 900060-900072): δίνει κάθε όπλο για 1 adena, μόνο για δοκιμές.
 - Δικά μας Titanium/Dread (IDs, μοντέλα) και custom items στη θέση αυτών του Morpheus.
 - Έλεγχος του classbalance.properties μετά από δοκιμές PvP.
